@@ -1,9 +1,38 @@
-count is 0
-
+-- Page 0, The Hook: read a whole app before anyone calls it code.
+-- The phone runs the same lines the card shows.
 Screen(Home)
-  Title("Hello!") {huge}
-  Text("Change this file (screens/Home.glide) and save. The page updates by itself.") {gray}
+  Title("Read these twelve lines out loud.") {huge}
+  Text("No course first, no setup. If you can read them, you can write them.") {gray}
 
-  Card {animate: slide-up}
-    Title("You tapped " count " times")
-    Button("Tap me") → count is count + 1
+  Card {row, clear}
+    Card {code}
+      Badge("water.glide") {gray}
+      Text("name: \"Water\"")
+      Text("glasses is 0")
+      Text("")
+      Text("Screen(Today)")
+      Text("  Title(\"Water\") {huge}")
+      Text("  Text(glasses \" of 8 glasses today\") {gray}")
+      Text("  Meter(glasses, of: 8) {blue}")
+      Text("  Button(\"I drank one\") → glasses is glasses + 1 if not glasses is 8")
+      Text("  Card if glasses is 8")
+      Text("    Title(\"Done for today\")")
+      Text("    Text(\"That's all eight. See you tomorrow.\") {gray}")
+      Text("  Button(\"Start over\") {ghost} → glasses is 0 if not glasses is 0")
+
+    Card {phone}
+      Title("Water") {huge}
+      Text(glasses " of 8 glasses today") {gray}
+      Meter(glasses, of: 8) {blue}
+      Button("I drank one") → glasses is glasses + 1 if not glasses is 8
+      Card if glasses is 8
+        Title("Done for today")
+        Text("That's all eight. See you tomorrow.") {gray}
+      Button("Start over") {ghost} → glasses is 0 if not glasses is 0
+
+  Text("Go on, tap I drank one. That phone is running those twelve lines.") {gray}
+
+  Card {depth}
+    Title("You just read your first Glide app.") {large}
+    Text("Now build one. Page 1 walks you through it: you type, it runs, nothing to install.") {gray}
+    Button("Build your first app") → /first

@@ -1,0 +1,5 @@
+-- Page 1, Your First App: they type, it runs. Being built next.
+Screen(First)
+  Title("Your first app") {huge}
+  Text("This page is being written. Soon you'll type an app here and watch it run beside you.") {gray}
+  Button("Back to the start") {ghost} → /

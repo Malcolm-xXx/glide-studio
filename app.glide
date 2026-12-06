@@ -5,6 +5,9 @@ name: "Glide Studio"
 about: "Learn Glide: write an app in plain English, see it run as you type, and put it in Drop."
 theme: dark
 
+-- The water app on Page 0 runs on this.
+glasses is 0
+
 Nav
-  Home → /
-  Settings → /settings
+  Start → /
+  Learn → /first
