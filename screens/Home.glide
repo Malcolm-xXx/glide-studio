@@ -106,6 +106,15 @@ Screen(Home)
       Card {phone}
         Image("shots/store-discover.jpg", about: "Drop's Discover screen: a search box, kinds of apps, and a list of apps with ratings")
 
+  -- Ray, Glide's manta ray: the friendly face of the language.
+  Title(site.rayTitle.text | "Meet Ray.") {huge}
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-wave.webp", about: "Ray, Glide's manta ray, waving hello") {whole}
+    Card {clear}
+      Title("Mantas don't flap. They glide.") {large}
+      Text(site.rayText.text | "Ray is Glide's manta ray, and writing an app should feel the way Ray swims: calm, smooth, no thrashing about. You'll meet Ray on these pages, cheering when your app runs.") {gray}
+
   Title(site.turnTitle.text | "Your turn.") {huge}
   Text(site.turnText.text | "Your first app is four lines, typed by you, running as you type them.") {gray}
   Card {row, clear}

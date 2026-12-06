@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Glide's manta ray">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3FB8C9"/>
+      <stop offset="1" stop-color="#7FE3C3"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B9F5DC"/>
+      <stop offset="1" stop-color="#E6FFF4"/>
+    </linearGradient>
+  </defs>
+  <!-- tail -->
+  <path d="M70 38 C 76 24, 86 18, 94 20" fill="none" stroke="#2E9FB3" stroke-width="4" stroke-linecap="round"/>
+  <!-- wings and body: a soft diamond with wings swept out -->
+  <path d="M64 36 C 74 36, 82 40, 90 44 C 102 48, 114 44, 124 36 C 122 50, 112 62, 96 70 C 90 80, 80 90, 64 90 C 48 90, 38 80, 32 70 C 16 62, 6 50, 4 36 C 14 44, 26 48, 38 44 C 46 40, 54 36, 64 36 Z" fill="url(#body)"/>
+  <!-- belly glow -->
+  <path d="M64 62 C 76 62, 84 70, 82 78 C 78 88, 50 88, 46 78 C 44 70, 52 62, 64 62 Z" fill="url(#belly)" opacity=".85"/>
+  <!-- head fins -->
+  <path d="M46 50 C 40 56, 40 64, 46 68" fill="none" stroke="#2E9FB3" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M82 50 C 88 56, 88 64, 82 68" fill="none" stroke="#2E9FB3" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- eyes -->
+  <circle cx="54" cy="56" r="7" fill="#0E1A2B"/>
+  <circle cx="74" cy="56" r="7" fill="#0E1A2B"/>
+  <circle cx="56.5" cy="53.5" r="2.4" fill="#fff"/>
+  <circle cx="76.5" cy="53.5" r="2.4" fill="#fff"/>
+  <!-- smile -->
+  <path d="M58 70 Q 64 75, 70 70" fill="none" stroke="#0E1A2B" stroke-width="3" stroke-linecap="round"/>
+</svg>

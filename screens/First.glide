@@ -36,6 +36,7 @@ Screen(First)
       Card {depth} if myApp has "waves + 1"
         Title("You built an app.") {large}
         Text("A screen, a title, a button and a value that changes. That's most of what every app does. Tap Wave and watch it count.") {gray}
+        Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
         Button("Start again") {ghost} → myApp is ""
 
       Input(myApp, hint: "Type here…") {code}
