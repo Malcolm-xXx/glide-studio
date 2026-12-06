@@ -3,7 +3,8 @@
 Screen(Symbols)
   Title(site.symbolsTitle.text | "Fifteen symbols. That's the whole language.") {giant}
   Text(site.symbolsText.text | "Everything else in Glide is a word you already know. Keep this page open while you build: each symbol, what it says out loud, and a line that uses it.") {gray}
-  Image(site.symbolsPicture.picture | "photos/notebook.jpg", about: "A notebook at night with pencil arrows and brackets sketched on the page")
+  Card {teal}
+    Image(site.symbolsPicture.picture | "mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole}
 
   Title("Doing things") {huge}
   Text("What happens when someone taps.") {gray}

@@ -48,5 +48,5 @@ Screen(First)
 
   Title("Next: the symbols.") {huge}
   Text("You just used four of them. There are fifteen in all, and they fit on one page.") {gray}
-  Image(site.firstPicture.picture | "photos/laptop-glow.jpg", about: "Hands on a laptop keyboard glowing in a dark room")
+  Image(site.firstPicture.picture | "shots/symbols.jpg", about: "The Symbols page: big cards for →, then: and catch:, each with a line of Glide")
   Button("See every symbol") → /symbols
