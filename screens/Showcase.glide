@@ -1,0 +1,44 @@
+-- Showcase: real apps made with Glide, straight from the Drop store. Only what anyone can see in Drop.
+Screen(Showcase)
+  Title(site.showcaseTitle.text | "Made with Glide.") {giant}
+  Text(site.showcaseText.text | "Real apps, written in plain English and running on phones today. Every one of them is in Drop, the store for Glide apps.") {gray}
+
+  -- The biggest Glide app so far is the store itself.
+  Card {row, clear}
+    Card {purple}
+      Card {phone}
+        Image(site.showcasePicture.picture | "shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
+    Card {clear}
+      Badge("Built with Glide") {teal}
+      Title("Drop, the store itself.") {huge}
+      Text("Home, search, app pages, installs, ratings and a builder's area: the whole store is written in Glide, the same words you're learning.") {gray}
+      Card {row, clear}
+        Card {clear}
+          Title("No app store") {normal}
+          Text("Apps install straight from the web.") {gray}
+        Card {clear}
+          Title("Works offline") {normal}
+          Text("Like every Glide app, by itself.") {gray}
+
+  Title("In Drop now") {huge}
+  Text("The most installed first. Tap one to try it.") {gray}
+  -- Drop's sample apps (example.app addresses) aren't real, so they stay out.
+  List(each app in showcase if not app.url has "example.app")
+    Card {row} → open[app]
+      Image(app.icon | "logo.png", about: app.name) {icon}
+      Title(app.name) {bold}
+      Text(app.tagline) {gray}
+      Stars(app.rating) if app.rating
+      Badge(app.category) {gray}
+    Otherwise
+      Card {clear}
+        Title("The first apps are on their way.") {large}
+        Text("Drop has just opened. Yours could be the first one here.") {gray}
+
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole}
+    Card {clear}
+      Title("Your app could be next.") {huge}
+      Text("Write it in Glide, put it online, and send its link to Drop.") {gray}
+      Button("Build your first app") → /first
