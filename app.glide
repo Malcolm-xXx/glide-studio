@@ -18,5 +18,11 @@ site is Data("site_words", by: id)
 glasses is 0
 -- What you type on Page 1.
 myApp is ""
+-- The live parts on Page 3.
+demoName is ""
+demoDark is true
+demoKind is "Games"
+demoStars is 4
+demoLevel is 60
 
-Nav(top, Start → /, Learn → /first if not site.pageLearn.hidden, Symbols → /symbols if not site.pageSymbols.hidden)
+Nav(top, Start → /, Learn → /first if not site.pageLearn.hidden, Symbols → /symbols if not site.pageSymbols.hidden, Components → /components if not site.pageComponents.hidden)

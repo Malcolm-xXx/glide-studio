@@ -1,0 +1,213 @@
+-- Page 3, Components: a gallery, not a list. Each card is the real part; tap it to turn it over and see the line that makes it.
+-- Buttons on a card do their own thing, and typing in a box doesn't turn the card.
+Screen(Components)
+  Title(site.componentsTitle.text | "Every part, the real thing.") {giant}
+  Text(site.componentsText.text | "These cards aren't pictures: each one is the part itself, made by Glide. Tap a card to turn it over and see the line that makes it.") {gray}
+
+  Title("Words") {huge}
+  Text("What your app says.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Title("Good morning") {huge}
+        Text("Title") {gray}
+      Card
+        Card {code}
+          Text("Title(\"Good morning\") {huge}")
+        Text("A heading. Size words make it bigger: small, normal, large, huge, giant.") {gray}
+    Card {flip}
+      Card
+        Text("Your water today: six glasses.")
+        Text("Text") {gray}
+      Card
+        Card {code}
+          Text("Text(\"Your water today: six glasses.\")")
+        Text("Any words. Values join in with no plus sign: Text(\"You waved \" waves \" times\").") {gray}
+    Card {flip}
+      Card
+        Badge("New")
+        Text("Badge") {gray}
+      Card
+        Card {code}
+          Text("Badge(\"New\") if app.isNew")
+        Text("A small label, here only when the app is new.") {gray}
+
+  Title("Taps") {huge}
+  Text("Things people press. They work right here.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Button("Say hello") → Toast("Hello back!")
+        Text("Button and Toast") {gray}
+      Card
+        Card {code}
+          Text("Button(\"Say hello\") → Toast(\"Hello back!\")")
+        Text("A button that pops up a short message, then it fades away by itself.") {gray}
+    Card {flip}
+      Card
+        Button("Open the drawer") {ghost} → Sheet
+          Title("A Sheet") {large}
+          Text("A drawer that slides up from the bottom. Swipe it down or tap outside to close it.") {gray}
+        Text("Sheet") {gray}
+      Card
+        Card {code}
+          Text("Button(\"Open the drawer\") → Sheet")
+          Text("  Title(\"A Sheet\") {large}")
+        Text("The lines indented under → Sheet are what's inside the drawer.") {gray}
+    Card {flip}
+      Card
+        Link("Your first app", to: "/first")
+        Text("Link") {gray}
+      Card
+        Card {code}
+          Text("Link(\"Your first app\", to: \"/first\")")
+        Text("Goes to a screen here, or a web address in a new tab. Named after a network, like GitHub or Instagram, it shows that network's logo.") {gray}
+
+  Title("Things to fill in") {huge}
+  Text("Each one keeps what's typed or picked in a value, ready for the rest of your app.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Input(demoName, hint: "Your name")
+        Text("Hi " demoName) {bold} if demoName
+        Text("Input") {gray}
+      Card
+        Card {code}
+          Text("Input(name, hint: \"Your name\")")
+          Text("Text(\"Hi \" name) if name")
+        Text("A box to type in. Add {private} for a PIN, and it shows dots.") {gray}
+    Card {flip}
+      Card
+        Toggle("Dark mode", demoDark)
+        Text("Toggle") {gray}
+      Card
+        Card {code}
+          Text("Toggle(\"Dark mode\", darkMode)")
+        Text("A switch. darkMode is true while it's on.") {gray}
+    Card {flip}
+      Card
+        Choice(demoKind, Games, Tools, Health)
+        Text("Choice") {gray}
+      Card
+        Card {code}
+          Text("Choice(kind, Games, Tools, Health)")
+        Text("Pick one. Add {tiles} for a grid when there are many.") {gray}
+    Card {flip}
+      Card
+        Stars(demoStars, pick)
+        Text("Stars") {gray}
+      Card
+        Card {code}
+          Text("Stars(myStars, pick)")
+        Text("Five stars to tap. Without pick, Stars(app.rating) just shows a rating.") {gray}
+
+  Title("How far along") {huge}
+  Text("Parts that show progress, or that something is on its way.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Steps(2, "Sign in", "Your app", Check)
+        Text("Steps") {gray}
+      Card
+        Card {code}
+          Text("Steps(2, \"Sign in\", \"Your app\", Check)")
+        Text("A bar of steps, lit up to the one you're on, by number or by name.") {gray}
+    Card {flip}
+      Card
+        Meter(demoLevel, of: 100) {teal}
+        Text("Meter") {gray}
+      Card
+        Card {code}
+          Text("Meter(balance, of: 100) {teal}")
+        Text("A bar filled by how much there is out of a whole. It glides when the value changes.") {gray}
+    Card {flip}
+      Card
+        Loader("Getting your apps")
+        Text("Loader") {gray}
+      Card
+        Card {code}
+          Text("Loader(\"Getting your apps\")")
+        Text("Something is on its way. Data(…) shows one by itself while it loads.") {gray}
+
+  Title("Pictures and shapes") {huge}
+  Text("What your app shows, and how it's laid out.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card {teal}
+        Image("mascot/ray-wave.webp", about: "Ray, Glide's manta ray, waving") {whole, small}
+        Text("Image") {gray}
+      Card
+        Card {code}
+          Text("Image(\"ray.webp\", about: \"Ray waving\") {whole}")
+        Text("A picture. about: says what's in it, for people who can't see it. {whole} shows all of it.") {gray}
+    Card {flip}
+      Card
+        Card {purple}
+          Title("A Card") {large}
+          Text("Glass that holds other parts.") {gray}
+        Text("Card") {gray}
+      Card
+        Card {code}
+          Text("Card {purple}")
+          Text("  Title(\"A Card\") {large}")
+        Text("Holds the parts indented under it. A color word tints the glass; {row} puts them side by side.") {gray}
+    Card {flip}
+      Card
+        Text("Above the line")
+        Divider()
+        Text("Below the line")
+        Text("Divider") {gray}
+      Card
+        Card {code}
+          Text("Divider()")
+        Text("A thin line between two parts.") {gray}
+
+  Title("Holding everything") {huge}
+  Text("The parts every app is made of, and the ones that bring in more.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Title("Screen") {large}
+        Text("A page of your app. Everything else goes inside one.") {gray}
+      Card
+        Card {code}
+          Text("Screen(Home)")
+          Text("  Title(\"Hi\")")
+        Text("Its name is where → goes: Button(\"Home\") → /home.") {gray}
+    Card {flip}
+      Card
+        Title("Nav") {large}
+        Text("The bar that moves between screens. Look up: this site has one.") {gray}
+      Card
+        Card {code}
+          Text("Nav(top, Start → /, Learn → /first)")
+        Text("On a phone it floats at the bottom with icons it picks from the words.") {gray}
+    Card {flip}
+      Card
+        Title("List") {large}
+        Text("One card for each thing in a list, and Otherwise when there's nothing.") {gray}
+      Card
+        Card {code}
+          Text("List(each app in apps)")
+          Text("  Card(Title(app.name))")
+          Text("  Otherwise")
+          Text("    Text(\"Nothing here yet\")")
+        Text("Add if to keep some: List(each app in apps if app.free).") {gray}
+    Card {flip}
+      Card
+        Title("Upload and Video") {large}
+        Text("Let people add a picture, or play a short clip.") {gray}
+      Card
+        Card {code}
+          Text("Upload(logo, to: \"pictures\")")
+          Text("Video(\"intro.mp4\", about: \"A quick look\")")
+        Text("Upload adds {many} or {video}. A Video plays muted on a loop while it's on screen.") {gray}
+
+  Title("Next: try one yourself.") {huge}
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+    Card {clear}
+      Title("Every line on this page works in your first app.") {large}
+      Text("Copy one from the back of a card and type it under your Screen. The phone runs it as you go.") {gray}
+      Button("Open your first app") → /first
