@@ -4,8 +4,40 @@ Screen(News)
   Title(site.newsTitle.text | "What's new in Glide.") {giant}
   Text(site.newsText.text | "Every new thing Glide learns, newest first, with the line that does it.") {gray}
 
+  -- The posts written in Drop Admin → Website, newest first.
+  List(each p in news if p.top) if news.count
+    Card {row, clear}
+      Card {teal}
+        Image(p.picture | "mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+      Card {clear}
+        Text(p.date) {gray}
+        Title(p.title) {huge}
+        Text(p.text) {gray}
+        Card {code} if p.code
+          Text(p.code)
+        Link(p.linkWords | "Read more", to: p.link)
+  Title("This week") {huge} if news.count
+  List(each p in news if p.recent and not p.top) if news.count
+    Card
+      Text(p.date) {gray}
+      Title(p.title) {large}
+      Text(p.text) {gray}
+      Card {code} if p.code
+        Text(p.code)
+      Link(p.linkWords | "Read more", to: p.link)
+  Title("Earlier") {huge} if news.count
+  List(each p in news if not p.recent and not p.top) if news.count
+    Card
+      Text(p.date) {gray}
+      Title(p.title) {large}
+      Text(p.text) {gray}
+      Card {code} if p.code
+        Text(p.code)
+      Link(p.linkWords | "Read more", to: p.link)
+
+  -- Today's posts, for when there's nothing in the table yet or no connection.
   -- The newest post, told big.
-  Card {row, clear}
+  Card {row, clear} if not news.count
     Card {teal}
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
     Card {clear}
@@ -14,8 +46,8 @@ Screen(News)
       Text("The Components page is open: twenty cards, each one the real part. Tap a card to turn it over and see the line that makes it. Cards that turn over now sit side by side in a row, and typing in a box on one no longer flips it.") {gray}
       Button("See the components") → /components
 
-  Title("This week") {huge}
-  Card {row, clear}
+  Title("This week") {huge} if not news.count
+  Card {row, clear} if not news.count
     Card
       Text("December 6") {gray}
       Title("Network logos, by name.") {large}
@@ -47,8 +79,8 @@ Screen(News)
       Text("Glide has a mascot: Ray, a manta ray. Mantas don't flap, they glide, and that's how writing an app should feel.") {gray}
       Button("Say hi to Ray") {ghost} → /
 
-  Title("Earlier") {huge}
-  Card {row, clear}
+  Title("Earlier") {huge} if not news.count
+  Card {row, clear} if not news.count
     Card
       Text("December 5") {gray}
       Title("Meter: a bar that fills.") {large}
