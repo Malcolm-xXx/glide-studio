@@ -119,7 +119,7 @@ Screen(Home)
   Text(site.turnText.text | "Your first app is four lines, typed by you, running as you type them.") {gray}
   Card {row, clear}
     Card {clear}
-      Image(site.turnPicture.picture | "photos/cafe.jpg", about: "A woman at a café table at night, typing on a laptop, her phone propped up beside it")
+      Image(site.turnPicture.picture | "shots/first-app.jpg", about: "The first page of the guide: four lines of Glide typed in, a phone running them, and Ray cheering")
     Card {clear}
       Title("No course first.") {large}
       Text("Open the next page, type a line, and watch it run beside you. Four lines take about as long as a cup of coffee.") {gray}
