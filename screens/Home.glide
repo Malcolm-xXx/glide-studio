@@ -116,15 +116,6 @@ Screen(Home)
       Text("Open the next page, type a line, and watch it run beside you. Four lines take about as long as a cup of coffee.") {gray}
       Button("Build your first app") → /first
 
-  Title("Made by Wellens Consulting.") {huge}
-  Card {row, clear}
-    Card {amber}
-      Image("brand/wellens.svg", about: "Wellens Consulting") {whole}
-    Card {clear}
-      Text("Glide is built and looked after by Wellens Consulting, a software company in Lagos. They make products that move people and businesses forward, and Glide is how they make apps anyone can write.") {gray}
-      Text("Rising Beyond.") {bold}
-      Link("wellensconsulting.com", to: "https://wellensconsulting.com")
-
   Divider
   Card {row, clear}
     Text("Glide Studio") {bold}
@@ -141,3 +132,8 @@ Screen(Home)
     Button("TikTok") {small, ghost} → Toast("Our TikTok is coming soon.") if not site.linkTiktok.text and not site.linkTiktok.hidden
     Link("GitHub", to: site.linkGithub.text) if not site.linkGithub.hidden
     Button("GitHub") {small, ghost} → Toast("Our GitHub is coming soon.") if not site.linkGithub.text and not site.linkGithub.hidden
+  -- Who makes Glide: a small badge that opens their website.
+  Link(to: "https://wellensconsulting.com")
+    Card {clear}
+      Text("Made by") {small, gray}
+      Image("brand/wellens.svg", about: "Wellens Consulting")
