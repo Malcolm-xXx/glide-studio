@@ -7,6 +7,8 @@ theme: dark
 
 -- The water app on Page 0 runs on this.
 glasses is 0
+-- What you type on Page 1.
+myApp is ""
 
 Nav
   Start → /
