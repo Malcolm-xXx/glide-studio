@@ -21,7 +21,7 @@ Screen(Home)
       Text("    Text(\"That's all eight. See you tomorrow.\") {gray}")
       Text("  Button(\"Start over\") {ghost} → glasses is 0 if not glasses is 0")
 
-    Card {phone, animate: slide-up}
+    Card {phone, tilt, animate: slide-up}
       Title("Water") {huge}
       Text(glasses " of 8 glasses today") {gray}
       Meter(glasses, of: 8) {blue}
@@ -61,7 +61,7 @@ Screen(Home)
       Badge("Drag and drop") {gray}
       Title("Quick, but never yours.") {normal}
       Text("App builders get you started fast, but your app lives on their site, and you pay every month to keep it.") {gray}
-    Card {teal}
+    Card {teal, tilt}
       Badge("Glide") {teal}
       Title("Plain English, and all yours.") {normal}
       Text("Read it out loud and it makes sense. Free, the app is yours to put anywhere, and your first one takes minutes.") {gray}
@@ -107,7 +107,7 @@ Screen(Home)
   -- Ray, Glide's manta ray: the friendly face of the language.
   Title(site.rayTitle.text | "Meet Ray.") {huge}
   Card {row, clear}
-    Card {teal}
+    Card {teal, depth}
       Image("mascot/ray-wave.webp", about: "Ray, Glide's manta ray, waving hello") {whole}
     Card {clear}
       Title("Mantas don't flap. They glide.") {large}
