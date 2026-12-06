@@ -1,8 +1,9 @@
--- Page 0, The Hook: read a whole app before anyone calls it code. Then why Glide, a word to change, and what's built with it.
+-- Page 0, the front page: what Glide is, what you'll make, why it's different, then the journey.
 -- Every phone on this page runs the same lines its code card shows.
 Screen(Home)
-  Title(site.homeTitle.text | "Read these twelve lines out loud.") {giant}
-  Text(site.homeText.text | "That's a whole app. No course first, no setup: if you can read it, you can write it.") {gray}
+  Title(site.heroTitle.text | "If you can describe it, you can build it.") {giant}
+  Text(site.heroText.text | "Glide is a way to make phone apps by writing plain English. No coding course first: read the twelve lines below out loud, and you've read a whole app.") {gray}
+  Button("Start learning") → /learn
 
   Card {row, clear}
     Card {code}
@@ -35,24 +36,36 @@ Screen(Home)
     Text(site.readText.text | "Now build one. Go on, tap I drank one first: that phone is running those twelve lines.") {gray}
     Button(site.startButton.text | "Build your first app") → /first
 
-  Title(site.whyTitle.text | "Not like other code.") {huge} if not site.whyPart.hidden
-  Text(site.whyText.text | "Glide is a language you read out loud. Three things set it apart.") {gray} if not site.whyPart.hidden
-  Card {row, clear} if not site.whyPart.hidden
+  Title("What you'll make.") {huge}
+  Text("A real app that lives on your phone's home screen, next to all the others.") {gray}
+  Card {row, clear}
     Card
-      Title("It reads like a sentence") {normal}
-      Card {code}
-        Text("Button(\"Save\") → Toast(\"Saved\")")
-      Text("A button called Save, and tapping it says Saved. That's the whole line, and it's all there is to learn about it.") {gray}
+      Title("It installs from the web") {normal}
+      Text("No app store to get past. People open your app's address, tap Install, and its icon is on their home screen.") {gray}
     Card
-      Title("It runs while you type") {normal}
-      Card {code}
-        Text("Title(\"Hi, I'm Ada\") {huge}")
-      Text("No build to wait for. Change a word and the app beside your code changes with it, mistakes explained in plain English.") {gray}
+      Title("It works offline") {normal}
+      Text("No signal? It still opens, and catches up when the phone is back online.") {gray}
     Card
-      Title("It's a real app") {normal}
-      Card {code}
-        Text("glide build")
-      Text("Every Glide app installs on a phone or a computer, opens like any other app, and keeps working offline.") {gray}
+      Title("It runs on every phone") {normal}
+      Text("iPhone, Android, tablet or computer, all from the same few lines.") {gray}
+  Text("This kind of app is called a PWA, short for progressive web app: a website that installs like an app. Glide makes every app one by itself, so you never set it up.") {gray}
+
+  Title("Why Glide?") {huge}
+  Text("There are other ways to make an app. Here's how they compare.") {gray}
+  Card {row, clear}
+    Card
+      Badge("Coding languages") {gray}
+      Title("Powerful, but slow to learn.") {normal}
+      Text("Flutter, React or Swift can build anything, after months of lessons in words like function, object and class.") {gray}
+    Card
+      Badge("Drag and drop") {gray}
+      Title("Quick, but never yours.") {normal}
+      Text("App builders get you started fast, but your app lives on their site, and you pay every month to keep it.") {gray}
+    Card {teal}
+      Badge("Glide") {teal}
+      Title("Plain English, and all yours.") {normal}
+      Text("Read it out loud and it makes sense. Free, the app is yours to put anywhere, and your first one takes minutes.") {gray}
+  Text("Glide's mission is simple: everybody a developer.") {bold}
 
   Title(site.wordTitle.text | "Change one word.") {huge} if not site.wordPart.hidden
   Text(site.wordText.text | "Pick a color. The last line changes, and so does the button it makes.") {gray} if not site.wordPart.hidden
@@ -89,22 +102,7 @@ Screen(Home)
     Card {teal}
       Card {phone}
         Image("shots/store-home.jpg", about: "Drop's home screen: Orbit Run as app of the day, then apps new this week")
-  Card {row, clear} if not site.builtPart.hidden
-    Card {purple}
-      Card {phone}
-        Image("shots/store-app.jpg", about: "Orbit Run's page in Drop, with its rating, installs, pictures and an Install button")
-    Card {clear}
-      Badge("Every app") {purple}
-      Title("Every app gets its own page.") {large}
-      Text("Its icon, its maker, its rating, whether it works offline, and an Install button that puts it on your phone in one tap.") {gray}
-  Card {row, clear} if not site.builtPart.hidden
-    Card {clear}
-      Badge("Discover") {blue}
-      Title("Find anything by saying it.") {large}
-      Text("Search by name, by maker, or by what you want done. Or browse by kind: games, tools, health, learning, money.") {gray}
-    Card {blue}
-      Card {phone}
-        Image("shots/store-discover.jpg", about: "Drop's Discover screen: a search box, kinds of apps, and a list of apps with ratings")
+  Button("See what people make") {ghost} → /showcase if not site.builtPart.hidden
 
   -- Ray, Glide's manta ray: the friendly face of the language.
   Title(site.rayTitle.text | "Meet Ray.") {huge}
@@ -122,8 +120,8 @@ Screen(Home)
       Image(site.turnPicture.picture | "shots/first-app.jpg", about: "The first page of the guide: four lines of Glide typed in, a phone running them, and Ray cheering")
     Card {clear}
       Title("No course first.") {large}
-      Text("Open the next page, type a line, and watch it run beside you. Four lines take about as long as a cup of coffee.") {gray}
-      Button("Build your first app") → /first
+      Text("Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
+      Button("Start learning") → /learn
 
   Divider
   Card {row, clear}

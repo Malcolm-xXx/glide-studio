@@ -1,0 +1,64 @@
+-- Learn: the start of the journey. What an app is, what you need, and the ten lessons in order.
+Screen(Learn)
+  Title(site.learnTitle.text | "Learn Glide.") {giant}
+  Text(site.learnText.text | "Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
+  Button("Start lesson 1") → /first
+
+  Title("Before you start") {huge}
+  Card {row, clear}
+    Card
+      Title("An app is screens") {normal}
+      Text("Each screen has words, pictures and buttons. Tapping a button does something, like going to another screen.") {gray}
+    Card
+      Title("Code is instructions") {normal}
+      Text("Glide's are plain English. Button(\"Save\") is a button that says Save.") {gray}
+    Card
+      Title("You need nothing yet") {normal}
+      Text("The first lessons run right here in your browser. No download and no account.") {gray}
+
+  Title("The lessons") {huge}
+  Card {row} → /first
+    Title("1. Your first app") {bold}
+    Text("Four lines, running as you type them.") {gray}
+  Card {row} → /phone
+    Title("2. On your phone") {bold}
+    Text("Make it real: install it, and use it offline.") {gray}
+  Card {row} → /components
+    Title("3. The parts") {bold}
+    Text("Every piece an app is made of, ready to tap.") {gray}
+  Card {row}
+    Title("4. How it looks") {bold}
+    Text("Sizes, colors and motion.") {gray}
+    Badge("Soon") {gray}
+  Card {row}
+    Title("5. Real data") {bold}
+    Text("Lists from the internet, and your own tables.") {gray}
+    Badge("Soon") {gray}
+  Card {row}
+    Title("6. Screens") {bold}
+    Text("Moving between them, and taking things along.") {gray}
+    Badge("Soon") {gray}
+  Card {row}
+    Title("7. Actions") {bold}
+    Text("What happens when someone taps.") {gray}
+    Badge("Soon") {gray}
+  Card {row}
+    Title("8. Notifications") {bold}
+    Text("Messages that reach the phone.") {gray}
+    Badge("Soon") {gray}
+  Card {row}
+    Title("9. Plugins") {bold}
+    Text("Bring in charts, maps and more.") {gray}
+    Badge("Soon") {gray}
+  Card {row}
+    Title("10. Put it in Drop") {bold}
+    Text("Share your app with everyone.") {gray}
+    Badge("Soon") {gray}
+
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole, small}
+    Card {clear}
+      Title("Keep the cheat sheet open.") {large}
+      Text("Every symbol in Glide on one page, each with what it says out loud.") {gray}
+      Button("Open the cheat sheet") {ghost} → /symbols

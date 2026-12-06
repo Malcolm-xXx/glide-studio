@@ -1,6 +1,7 @@
 -- Page 2, Symbol Table: every symbol and joining word in Glide on one page, made to bookmark.
 -- Each card is the symbol, what it reads as out loud, one real line, and that line read as a sentence.
 Screen(Symbols)
+  Text("Cheat sheet") {gray}
   Title(site.symbolsTitle.text | "Fifteen symbols. That's the whole language.") {giant}
   Text(site.symbolsText.text | "Everything else in Glide is a word you already know. Keep this page open while you build: each symbol, what it says out loud, and a line that uses it.") {gray}
   Card {teal}
@@ -123,3 +124,5 @@ Screen(Symbols)
   Title("That's all of it.") {huge}
   Text("Fifteen symbols and the words you already speak. Now go and use them.") {gray}
   Button("Build your first app") → /first
+
+  Button("‹ Back to the lessons") {ghost} → /learn

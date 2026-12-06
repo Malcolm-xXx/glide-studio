@@ -29,4 +29,4 @@ demoKind is "Games"
 demoStars is 4
 demoLevel is 60
 
-Nav(top, Start → /, Learn → /first if not site.pageLearn.hidden, Symbols → /symbols if not site.pageSymbols.hidden, Components → /components if not site.pageComponents.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden)
+Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden)

@@ -1,6 +1,8 @@
 -- Page 3, Components: a gallery, not a list. Each card is the real part; tap it to turn it over and see the line that makes it.
 -- Buttons on a card do their own thing, and typing in a box doesn't turn the card.
 Screen(Components)
+  Text("Lesson 3 of 10: The parts") {gray}
+  Meter(3, of: 10) {teal}
   Title(site.componentsTitle.text | "Every part, the real thing.") {giant}
   Text(site.componentsText.text | "These cards aren't pictures: each one is the part itself, made by Glide. Tap a card to turn it over and see the line that makes it.") {gray}
 
@@ -203,11 +205,19 @@ Screen(Components)
           Text("Video(\"intro.mp4\", about: \"A quick look\")")
         Text("Upload adds {many} or {video}. A Video plays muted on a loop while it's on screen.") {gray}
 
-  Title("Next: try one yourself.") {huge}
   Card {row, clear}
     Card {teal}
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
     Card {clear}
       Title("Every line on this page works in your first app.") {large}
-      Text("Copy one from the back of a card and type it under your Screen. The phone runs it as you go.") {gray}
-      Button("Open your first app") → /first
+      Text("Copy one from the back of a card and type it under your Screen in lesson 1. The phone runs it as you go. Lesson 4, How it looks, is on its way.") {gray}
+  Divider
+  Card {row, clear}
+    Button("‹ Back: On your phone") {ghost} → /phone
+    Button("Next: All lessons") → /learn
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Read the words under the phone. They say what's wrong and on which line.") {gray}
+    Text("Check your line against the card, letter by letter. Quotes and brackets always come in pairs.") {gray}
+    Text("Lines inside a Screen start with two spaces. The box adds them when you press Enter.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

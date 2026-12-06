@@ -1,5 +1,7 @@
 -- Page 1, Your First App: you type, it runs. Each step shows once the one before is in your code.
 Screen(First)
+  Text("Lesson 1 of 10: Your first app") {gray}
+  Meter(1, of: 10) {teal}
   Title(site.firstTitle.text | "Your first app") {giant}
   Text(site.firstText.text | "Four lines, typed by you. The phone runs them as you go.") {gray}
 
@@ -46,7 +48,15 @@ Screen(First)
 
   Text("Stuck? A mistake shows under the phone in plain English, and the last working app stays put until you fix it.") {gray}
 
-  Title("Next: the symbols.") {huge}
-  Text("You just used four of them. There are fifteen in all, and they fit on one page.") {gray}
-  Image(site.firstPicture.picture | "shots/symbols.jpg", about: "The Symbols page: big cards for →, then: and catch:, each with a line of Glide")
-  Button("See every symbol") → /symbols
+  Title("Next: put it on your phone.") {huge}
+  Text("What you just typed is a real app. Lesson 2 shows how it gets onto a home screen and works with no signal.") {gray}
+  Divider
+  Card {row, clear}
+    Button("‹ Back: All lessons") {ghost} → /learn
+    Button("Next: On your phone") → /phone
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Read the words under the phone. They say what's wrong and on which line.") {gray}
+    Text("Check your line against the card, letter by letter. Quotes and brackets always come in pairs.") {gray}
+    Text("Lines inside a Screen start with two spaces. The box adds them when you press Enter.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

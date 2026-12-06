@@ -1,0 +1,59 @@
+-- Lesson 2, On your phone: from code to an app on the home screen that works offline.
+Screen(Phone)
+  Text("Lesson 2 of 10: On your phone") {gray}
+  Meter(2, of: 10) {teal}
+  Title(site.phoneTitle.text | "Put it on your phone.") {giant}
+  Text(site.phoneText.text | "The app you typed in lesson 1 can live on your home screen and open with no signal. Here's the whole trip, in four commands.") {gray}
+
+  Title("1. Make the app") {huge}
+  Card {row, clear}
+    Card {code}
+      Text("glide create water")
+    Card {clear}
+      Text("Makes a folder called water with your app inside: app.glide for its name and icon, and a screens folder for its screens.") {gray}
+
+  Title("2. Watch it as you work") {huge}
+  Card {row, clear}
+    Card {code}
+      Text("glide run")
+    Card {clear}
+      Text("Opens your app in the browser. Every time you save, it updates by itself, and any mistake shows on the page in plain English.") {gray}
+
+  Title("3. Finish it") {huge}
+  Card {row, clear}
+    Card {code}
+      Text("glide build")
+    Card {clear}
+      Text("Makes the finished app: tiny, with its icon, and everything a phone needs to install it and run it offline. You don't set any of that up.") {gray}
+
+  Title("4. Put it online, then install it") {huge}
+  Text("Upload the finished folder to any website host. Many are free. Then open its address on your phone.") {gray}
+  Card {row, clear}
+    Card
+      Title("On Android") {normal}
+      Text("A bar appears at the top of your app. Tap Install.") {gray}
+      Card {row}
+        Text("Install Water? It opens like an app and works offline.") {small}
+        Button("Install") {small}
+    Card
+      Title("On iPhone") {normal}
+      Text("Tap Share, then Add to Home Screen. Your app shows these two steps by itself.") {gray}
+
+  Title("Now try it with no signal.") {huge}
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
+    Card {clear}
+      Text("Turn on flight mode and tap your app's icon. It still opens and still works, because Glide saved it on the phone. That's what makes it a PWA: a website that installs like an app.") {gray}
+      Text("Glide's download opens soon. Until then, every lesson works right here in your browser.") {small, gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: Your first app") {ghost} → /first
+    Button("Next: The parts") → /components
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Read the words under the phone. They say what's wrong and on which line.") {gray}
+    Text("Check your line against the card, letter by letter. Quotes and brackets always come in pairs.") {gray}
+    Text("Lines inside a Screen start with two spaces. The box adds them when you press Enter.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")
