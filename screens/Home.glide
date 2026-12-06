@@ -1,8 +1,8 @@
 -- Page 0, The Hook: read a whole app before anyone calls it code.
 -- The phone runs the same lines the card shows.
 Screen(Home)
-  Title("Read these twelve lines out loud.") {huge}
-  Text("No course first, no setup. If you can read them, you can write them.") {gray}
+  Title("Read these twelve lines out loud.") {giant}
+  Text("That's a whole app. No course first, no setup: if you can read it, you can write it.") {gray}
 
   Card {row, clear}
     Card {code}
@@ -20,7 +20,7 @@ Screen(Home)
       Text("    Text(\"That's all eight. See you tomorrow.\") {gray}")
       Text("  Button(\"Start over\") {ghost} → glasses is 0 if not glasses is 0")
 
-    Card {phone}
+    Card {phone, animate: slide-up}
       Title("Water") {huge}
       Text(glasses " of 8 glasses today") {gray}
       Meter(glasses, of: 8) {blue}
@@ -33,6 +33,6 @@ Screen(Home)
   Text("Go on, tap I drank one. That phone is running those twelve lines.") {gray}
 
   Card {depth}
-    Title("You just read your first Glide app.") {large}
+    Title("You just read your first Glide app.") {huge}
     Text("Now build one. Page 1 walks you through it: you type, it runs, nothing to install.") {gray}
     Button("Build your first app") → /first

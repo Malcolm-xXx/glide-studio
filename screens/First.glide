@@ -1,6 +1,6 @@
 -- Page 1, Your First App: you type, it runs. Each step shows once the one before is in your code.
 Screen(First)
-  Title("Your first app") {huge}
+  Title("Your first app") {giant}
   Text("Four lines, typed by you. The phone runs them as you go.") {gray}
 
   Steps(1, "A screen", "A title", "A button", "A count") if not myApp has "Screen("
