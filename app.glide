@@ -13,6 +13,8 @@ supabaseKey: "sb_publishable__7qn2xxu3hMFNeexPrKlqg_NO-ToyGE"
 -- The site's words, pictures, links and switches, changed in Drop Admin → Website.
 -- Every place that reads it keeps its own words after |, for anything left empty or when there's no connection.
 site is Data("site_words", by: id)
+-- The apps live in Drop, best first, for the Showcase.
+showcase is Data("apps", sort: topRank)
 
 -- The water app on Page 0 runs on this.
 glasses is 0
