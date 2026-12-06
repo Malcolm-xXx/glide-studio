@@ -1,0 +1,11 @@
+{
+  "name": "glide-studio",
+  "private": true,
+  "description": "Glide Studio: the Glide website and docs, built with Glide itself. Private for now.",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "node ../Glide/packages/cli/bin/glide.mjs run",
+    "build": "node ../Glide/packages/cli/bin/glide.mjs build",
+    "preview": "node ../Glide/packages/cli/bin/glide.mjs preview"
+  }
+}

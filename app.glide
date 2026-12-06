@@ -1,0 +1,10 @@
+-- Glide Studio: the Glide website and docs, built with Glide itself.
+-- A journey, not a manual: you land as a stranger and leave as a builder.
+-- Each page lives in its own file in the screens folder.
+name: "Glide Studio"
+about: "Learn Glide: write an app in plain English, see it run as you type, and put it in Drop."
+theme: dark
+
+Nav
+  Home → /
+  Settings → /settings
