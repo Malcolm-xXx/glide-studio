@@ -44,3 +44,8 @@ Screen(First)
       Run(myApp)
 
   Text("Stuck? A mistake shows under the phone in plain English, and the last working app stays put until you fix it.") {gray}
+
+  Title("Next: the symbols.") {huge}
+  Text("You just used four of them. There are fifteen in all, and they fit on one page.") {gray}
+  Image("photos/laptop-glow.jpg", about: "Hands on a laptop keyboard glowing in a dark room")
+  Button("See every symbol") → /symbols

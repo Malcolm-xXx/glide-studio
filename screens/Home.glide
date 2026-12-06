@@ -80,26 +80,28 @@ Screen(Home)
       Button("Get the app") {coral} if shade is "Coral"
 
   Title("Built with Glide.") {huge}
-  Text("Drop is an app store for Glide apps, and every part of it is written in Glide: the store people browse, the desk where apps are checked, and the room where it's run.") {gray}
+  Text("Drop is an app store for Glide apps, and it's written in Glide from end to end.") {gray}
   Card {row, clear}
-    Card
+    Card {clear}
+      Image("photos/phone-night.jpg", about: "Someone on a bench at night, looking at their phone")
+    Card {clear}
       Badge("Drop") {teal}
-      Title("The store") {normal}
-      Text("Search, top charts, ratings, and apps that install in one tap.") {gray}
-    Card
-      Badge("Drop Desk") {blue}
-      Title("The review desk") {normal}
-      Text("Every app is scanned for trackers by itself, then checked by a person before it goes live.") {gray}
-    Card
-      Badge("Drop Admin") {purple}
-      Title("The admin room") {normal}
-      Text("Builders, reports, payments, and a log of every action taken.") {gray}
+      Title("Apps made by people, for people.") {large}
+      Text("Search, top charts, ratings, and apps that install in one tap. Every screen of it is a Glide file, written the same way as the lines on this page.") {gray}
 
   Title("Your turn.") {huge}
   Text("Your first app is four lines, typed by you, running as you type them.") {gray}
+  Image("photos/cafe.jpg", about: "A woman at a café table at night, typing on a laptop, her phone propped up beside it")
   Button("Build your first app") → /first
 
   Divider
   Card {row, clear}
     Text("Glide Studio") {bold}
     Text("Every page of this site is written in Glide, the same way as the apps on it.") {gray, small}
+  -- Socials: each says Coming soon until its link is added.
+  Card {row, clear}
+    Button("X (Twitter)") {small, ghost} → Toast("Our X page is coming soon.")
+    Button("Instagram") {small, ghost} → Toast("Our Instagram is coming soon.")
+    Button("YouTube") {small, ghost} → Toast("Our YouTube channel is coming soon.")
+    Button("TikTok") {small, ghost} → Toast("Our TikTok is coming soon.")
+    Button("GitHub") {small, ghost} → Toast("Our GitHub is coming soon.")

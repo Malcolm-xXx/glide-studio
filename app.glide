@@ -12,4 +12,4 @@ glasses is 0
 -- What you type on Page 1.
 myApp is ""
 
-Nav(top, Start → /, Learn → /first)
+Nav(top, Start → /, Learn → /first, Symbols → /symbols)

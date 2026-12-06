@@ -1,0 +1,124 @@
+-- Page 2, Symbol Table: every symbol and joining word in Glide on one page, made to bookmark.
+-- Each card is the symbol, what it reads as out loud, one real line, and that line read as a sentence.
+Screen(Symbols)
+  Title("Fifteen symbols. That's the whole language.") {giant}
+  Text("Everything else in Glide is a word you already know. Keep this page open while you build: each symbol, what it says out loud, and a line that uses it.") {gray}
+  Image("photos/notebook.jpg", about: "A notebook at night with pencil arrows and brackets sketched on the page")
+
+  Title("Doing things") {huge}
+  Text("What happens when someone taps.") {gray}
+  Card {row, clear}
+    Card
+      Title("→") {giant}
+      Text("goes to, or does") {bold}
+      Card {code}
+        Text("Button(\"Apps\") → /apps")
+      Text("A button called Apps that goes to the Apps screen. Type -> and it turns into the arrow.") {gray}
+    Card
+      Title("then:") {giant}
+      Text("and after that worked") {bold}
+      Card {code}
+        Text("→ Save(\"notes\", text: note) then: Toast(\"Saved\")")
+      Text("Save the note, and once it's saved, say so.") {gray}
+    Card
+      Title("catch:") {giant}
+      Text("and if that failed") {bold}
+      Card {code}
+        Text("→ Save(\"notes\", text: note) catch: Toast(\"Try again\")")
+      Text("Save the note, and if it couldn't be saved, ask to try again.") {gray}
+
+  Title("Holding values") {huge}
+  Text("Values are what an app remembers: a count, a name, the app you tapped.") {gray}
+  Card {row, clear}
+    Card
+      Title("is") {giant}
+      Text("is, or becomes") {bold}
+      Card {code}
+        Text("count is 0")
+        Text("Button(\"Add\") → count is count + 1")
+      Text("Count starts at zero. Tapping Add makes it one more.") {gray}
+    Card
+      Title("|") {giant}
+      Text("or, if that's missing") {bold}
+      Card {code}
+        Text("Image(app.cover | \"blank.png\")")
+      Text("Show the app's cover, or the blank picture if it has none.") {gray}
+    Card
+      Title("[ ]") {giant}
+      Text("taking this along") {bold}
+      Card {code}
+        Text("→ /detail[app]")
+      Text("Go to the Detail screen and take this app with you.") {gray}
+    Card
+      Title(":") {giant}
+      Text("which is") {bold}
+      Card {code}
+        Text("Input(name, hint: \"Your name\")")
+      Text("A box for a name, whose hint is Your name. The word before the colon says what the value is for.") {gray}
+
+  Title("Deciding") {huge}
+  Text("Parts that show, or actions that happen, only when something is true.") {gray}
+  Card {row, clear}
+    Card
+      Title("if") {giant}
+      Text("only when") {bold}
+      Card {code}
+        Text("Badge(\"New\") if app.isNew")
+      Text("A New badge, only when the app is new.") {gray}
+    Card
+      Title("not") {giant}
+      Text("isn't") {bold}
+      Card {code}
+        Text("Button(\"Get\") if not app.installed")
+      Text("A Get button, only when the app isn't installed yet.") {gray}
+    Card
+      Title("and") {giant}
+      Text("both are true") {bold}
+      Card {code}
+        Text("Button(\"Get\") if signedIn and app.free")
+      Text("Get shows when you're signed in and the app is free.") {gray}
+    Card
+      Title("or") {giant}
+      Text("either is true") {bold}
+      Card {code}
+        Text("Text(\"Yours\") if app.free or app.owned")
+      Text("Yours shows when the app is free, or when you own it.") {gray}
+    Card
+      Title("has") {giant}
+      Text("holds") {bold}
+      Card {code}
+        Text("Card if app.name has search")
+      Text("Show the card when the app's name holds what was typed in search. Capitals don't matter.") {gray}
+
+  Title("Shaping a line") {huge}
+  Text("How parts hold things, look, repeat, and carry notes.") {gray}
+  Card {row, clear}
+    Card
+      Title("( )") {giant}
+      Text("containing") {bold}
+      Card {code}
+        Text("Nav(top, Home → /, Apps → /apps)")
+      Text("A bar across the top containing Home and Apps. Commas separate the things inside.") {gray}
+    Card
+      Title("{ }") {giant}
+      Text("looking like") {bold}
+      Card {code}
+        Text("Title(\"Hi\") {huge, teal}")
+      Text("A title that looks huge and teal.") {gray}
+    Card
+      Title("each") {giant}
+      Text("for every one, keeping some") {bold}
+      Card {code}
+        Text("List(each app in apps if app.free)")
+      Text("A list of each app in apps, if the app is free.") {gray}
+    Card
+      Title("--") {giant}
+      Text("a note for people") {bold}
+      Card {code}
+        Text("-- The shop's front page")
+        Text("Screen(Shop)")
+      Text("Anything after two dashes is a note. The app never sees it.") {gray}
+
+  Title("That's all of it.") {huge}
+  Text("Fifteen symbols and the words you already speak. Now go and use them.") {gray}
+  Button("Build your first app") → /first
