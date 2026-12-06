@@ -1,5 +1,5 @@
--- Page 0, The Hook: read a whole app before anyone calls it code.
--- The phone runs the same lines the card shows.
+-- Page 0, The Hook: read a whole app before anyone calls it code. Then why Glide, a word to change, and what's built with it.
+-- Every phone on this page runs the same lines its code card shows.
 Screen(Home)
   Title("Read these twelve lines out loud.") {giant}
   Text("That's a whole app. No course first, no setup: if you can read it, you can write it.") {gray}
@@ -30,9 +30,76 @@ Screen(Home)
         Text("That's all eight. See you tomorrow.") {gray}
       Button("Start over") {ghost} → glasses is 0 if not glasses is 0
 
-  Text("Go on, tap I drank one. That phone is running those twelve lines.") {gray}
-
   Card {depth}
     Title("You just read your first Glide app.") {huge}
-    Text("Now build one. Page 1 walks you through it: you type, it runs, nothing to install.") {gray}
+    Text("Now build one. Go on, tap I drank one first: that phone is running those twelve lines.") {gray}
     Button("Build your first app") → /first
+
+  Title("Not like other code.") {huge}
+  Text("Glide is a language you read out loud. Three things set it apart.") {gray}
+  Card {row, clear}
+    Card
+      Title("It reads like a sentence") {normal}
+      Card {code}
+        Text("Button(\"Save\") → Toast(\"Saved\")")
+      Text("A button called Save, and tapping it says Saved. That's the whole line, and it's all there is to learn about it.") {gray}
+    Card
+      Title("It runs while you type") {normal}
+      Card {code}
+        Text("Title(\"Hi, I'm Ada\") {huge}")
+      Text("No build to wait for. Change a word and the app beside your code changes with it, mistakes explained in plain English.") {gray}
+    Card
+      Title("It's a real app") {normal}
+      Card {code}
+        Text("glide build")
+      Text("Every Glide app installs on a phone or a computer, opens like any other app, and keeps working offline.") {gray}
+
+  Title("Change one word.") {huge}
+  Text("Pick a color. The last line changes, and so does the button it makes.") {gray}
+  Choice(shade, Teal, Blue, Purple, Coral)
+  Card {row, clear}
+    Card {code}
+      Badge("drop.glide") {gray}
+      Text("Screen(Store)")
+      Text("  Title(\"Drop\") {huge}")
+      Text("  Text(\"Apps made by people, checked by people.\") {gray}")
+      Text("  Stars(4.8)")
+      Text("  Text(\"Free, and it works offline.\") {small, gray}")
+      Text("  Button(\"Get the app\") {teal}") if shade is "Teal"
+      Text("  Button(\"Get the app\") {blue}") if shade is "Blue"
+      Text("  Button(\"Get the app\") {purple}") if shade is "Purple"
+      Text("  Button(\"Get the app\") {coral}") if shade is "Coral"
+    Card {phone}
+      Title("Drop") {huge}
+      Text("Apps made by people, checked by people.") {gray}
+      Stars(4.8)
+      Text("Free, and it works offline.") {small, gray}
+      Button("Get the app") {teal} if shade is "Teal"
+      Button("Get the app") {blue} if shade is "Blue"
+      Button("Get the app") {purple} if shade is "Purple"
+      Button("Get the app") {coral} if shade is "Coral"
+
+  Title("Built with Glide.") {huge}
+  Text("Drop is an app store for Glide apps, and every part of it is written in Glide: the store people browse, the desk where apps are checked, and the room where it's run.") {gray}
+  Card {row, clear}
+    Card
+      Badge("Drop") {teal}
+      Title("The store") {normal}
+      Text("Search, top charts, ratings, and apps that install in one tap.") {gray}
+    Card
+      Badge("Drop Desk") {blue}
+      Title("The review desk") {normal}
+      Text("Every app is scanned for trackers by itself, then checked by a person before it goes live.") {gray}
+    Card
+      Badge("Drop Admin") {purple}
+      Title("The admin room") {normal}
+      Text("Builders, reports, payments, and a log of every action taken.") {gray}
+
+  Title("Your turn.") {huge}
+  Text("Your first app is four lines, typed by you, running as you type them.") {gray}
+  Button("Build your first app") → /first
+
+  Divider
+  Card {row, clear}
+    Text("Glide Studio") {bold}
+    Text("Every page of this site is written in Glide, the same way as the apps on it.") {gray, small}
