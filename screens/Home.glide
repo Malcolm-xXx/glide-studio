@@ -80,19 +80,50 @@ Screen(Home)
       Button("Get the app") {coral} if shade is "Coral"
 
   Title(site.builtTitle.text | "Built with Glide.") {huge} if not site.builtPart.hidden
-  Text(site.builtText.text | "Drop is an app store for Glide apps, and it's written in Glide from end to end.") {gray} if not site.builtPart.hidden
+  Text(site.builtText.text | "Drop is an app store for Glide apps, and every screen of it is a Glide file, written the same way as the lines on this page.") {gray} if not site.builtPart.hidden
   Card {row, clear} if not site.builtPart.hidden
     Card {clear}
-      Image(site.builtPicture.picture | "photos/phone-night.jpg", about: "Someone on a bench at night, looking at their phone")
-    Card {clear}
       Badge("Drop") {teal}
-      Title("Apps made by people, for people.") {large}
-      Text("Search, top charts, ratings, and apps that install in one tap. Every screen of it is a Glide file, written the same way as the lines on this page.") {gray}
+      Title("A real store, front to back.") {large}
+      Text("App of the day, what's new this week, and what everyone is installing. The first screen people open is fifty lines of Glide.") {gray}
+    Card {teal}
+      Card {phone}
+        Image("shots/store-home.jpg", about: "Drop's home screen: Orbit Run as app of the day, then apps new this week")
+  Card {row, clear} if not site.builtPart.hidden
+    Card {purple}
+      Card {phone}
+        Image("shots/store-app.jpg", about: "Orbit Run's page in Drop, with its rating, installs, pictures and an Install button")
+    Card {clear}
+      Badge("Every app") {purple}
+      Title("Every app gets its own page.") {large}
+      Text("Its icon, its maker, its rating, whether it works offline, and an Install button that puts it on your phone in one tap.") {gray}
+  Card {row, clear} if not site.builtPart.hidden
+    Card {clear}
+      Badge("Discover") {blue}
+      Title("Find anything by saying it.") {large}
+      Text("Search by name, by maker, or by what you want done. Or browse by kind: games, tools, health, learning, money.") {gray}
+    Card {blue}
+      Card {phone}
+        Image("shots/store-discover.jpg", about: "Drop's Discover screen: a search box, kinds of apps, and a list of apps with ratings")
 
   Title(site.turnTitle.text | "Your turn.") {huge}
   Text(site.turnText.text | "Your first app is four lines, typed by you, running as you type them.") {gray}
-  Image(site.turnPicture.picture | "photos/cafe.jpg", about: "A woman at a café table at night, typing on a laptop, her phone propped up beside it")
-  Button("Build your first app") → /first
+  Card {row, clear}
+    Card {clear}
+      Image(site.turnPicture.picture | "photos/cafe.jpg", about: "A woman at a café table at night, typing on a laptop, her phone propped up beside it")
+    Card {clear}
+      Title("No course first.") {large}
+      Text("Open the next page, type a line, and watch it run beside you. Four lines take about as long as a cup of coffee.") {gray}
+      Button("Build your first app") → /first
+
+  Title("Made by Wellens Consulting.") {huge}
+  Card {row, clear}
+    Card {amber}
+      Image("brand/wellens.svg", about: "Wellens Consulting") {whole}
+    Card {clear}
+      Text("Glide is built and looked after by Wellens Consulting, a software company in Lagos. They make products that move people and businesses forward, and Glide is how they make apps anyone can write.") {gray}
+      Text("Rising Beyond.") {bold}
+      Link("wellensconsulting.com", to: "https://wellensconsulting.com")
 
   Divider
   Card {row, clear}
