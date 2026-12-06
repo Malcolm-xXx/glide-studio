@@ -1,7 +1,7 @@
 -- Page 1, Your First App: you type, it runs. Each step shows once the one before is in your code.
 Screen(First)
-  Title("Your first app") {giant}
-  Text("Four lines, typed by you. The phone runs them as you go.") {gray}
+  Title(site.firstTitle.text | "Your first app") {giant}
+  Text(site.firstText.text | "Four lines, typed by you. The phone runs them as you go.") {gray}
 
   Steps(1, "A screen", "A title", "A button", "A count") if not myApp has "Screen("
   Steps(2, "A screen", "A title", "A button", "A count") if myApp has "Screen(" and not myApp has "Title("
@@ -47,5 +47,5 @@ Screen(First)
 
   Title("Next: the symbols.") {huge}
   Text("You just used four of them. There are fifteen in all, and they fit on one page.") {gray}
-  Image("photos/laptop-glow.jpg", about: "Hands on a laptop keyboard glowing in a dark room")
+  Image(site.firstPicture.picture | "photos/laptop-glow.jpg", about: "Hands on a laptop keyboard glowing in a dark room")
   Button("See every symbol") → /symbols

@@ -7,9 +7,16 @@ icon: "logo.png"
 theme: dark
 layout: site
 
+supabase: "https://wbjzffycjdpsxbgmiflq.supabase.co"
+supabaseKey: "sb_publishable__7qn2xxu3hMFNeexPrKlqg_NO-ToyGE"
+
+-- The site's words, pictures, links and switches, changed in Drop Admin → Website.
+-- Every place that reads it keeps its own words after |, for anything left empty or when there's no connection.
+site is Data("site_words", by: id)
+
 -- The water app on Page 0 runs on this.
 glasses is 0
 -- What you type on Page 1.
 myApp is ""
 
-Nav(top, Start → /, Learn → /first, Symbols → /symbols)
+Nav(top, Start → /, Learn → /first if not site.pageLearn.hidden, Symbols → /symbols if not site.pageSymbols.hidden)
