@@ -1,0 +1,97 @@
+-- Lesson 9, Plugins: make your own part, then add parts other people made with one command.
+-- Everything on this page is live: the Weather cards come from parts/Weather.glide, and the buttons use the site's own plugins.
+Screen(Plugins)
+  Text("Lesson 9 of 10: Plugins") {gray}
+  Meter(9, of: 10) {teal}
+  Title(site.pluginsTitle.text | "Make a part once. Use it everywhere.") {giant}
+  Text(site.pluginsText.text | "When you write the same few lines again and again, give them a name. That's a part of your own. A plugin is the same idea, made by someone else and added with one command.") {gray}
+
+  Title("Your own part") {huge}
+  Text("Part( ) names it and what it takes. The lines under it are what it's made of.") {gray}
+  Card {row, clear}
+    Card {code}
+      Badge("parts/Weather.glide") {gray}
+      Text("Part(Weather, city, sky)")
+      Text("  Card {blue}")
+      Text("    Title(city) {large}")
+      Text("    Text(\"Today: \" sky) {gray}")
+      Text("")
+      Badge("screens/Home.glide") {gray}
+      Text("Screen(Home)")
+      Text("  Weather(\"Lagos\", \"Sunny\")")
+      Text("  Weather(\"Oslo\", \"Snow\")")
+      Text("  Weather(\"Tokyo\", \"Rain\")")
+    Card {phone}
+      Title("Weather") {huge}
+      Weather("Lagos", "Sunny")
+      Weather("Oslo", "Snow")
+      Weather("Tokyo", "Rain")
+  Text("Change the Card to purple in one place, and all three change. That's the whole point.") {gray}
+
+  Card {row, teal}
+    Card {clear}
+      Badge("A plugin") {teal}
+      Title("One command, one new action.") {huge}
+      Text("Type this in the folder of your app. Glide copies the plugin into plugins/confetti, and → Confetti works on every screen. Go on, press the button: this site has it too.") {gray}
+      Button("Throw confetti") → Confetti
+    Card {code}
+      Badge("In the terminal") {gray}
+      Text("glide add confetti")
+      Text("")
+      Badge("screens/Home.glide") {gray}
+      Text("Button(\"I did it\") → Confetti")
+
+  Title("The gallery") {huge}
+  Text("Plugins that come with Glide. Each one works on this page.") {gray}
+  Card {row, clear}
+    Card
+      Badge("confetti") {coral}
+      Title("A moment worth cheering.") {normal}
+      Text("Colored paper across the screen, for a few seconds.") {gray}
+      Text("Add it: glide add confetti") {small, gray}
+      Card {code}
+        Text("→ Confetti")
+      Button("Try it") {ghost} → Confetti
+    Card
+      Badge("share") {blue}
+      Title("Send it to a friend.") {normal}
+      Text("The phone's own share sheet. On a computer, it copies instead.") {gray}
+      Text("Add it: glide add share") {small, gray}
+      Card {code}
+        Text("→ Share(\"words\", \"link\")")
+      Button("Try it") {ghost} → Share("I'm learning to make apps in plain English with Glide.")
+    Card
+      Badge("cards") {purple}
+      Title("Cards, ready to use.") {normal}
+      Text("A number, a quote and a tip, made in plain Glide.") {gray}
+      Text("Add it: glide add cards") {small, gray}
+      Card {code}
+        Text("Stat(10, \"lessons\")")
+      Stat(10, "lessons")
+
+  Title("Good to know") {huge}
+  Card {row, clear}
+    Card
+      Title("A plugin is just a folder.") {normal}
+      Text("Open plugins/cards/cards.glide and you'll find Part( ) lines, like the one above. Change them to suit your app.") {gray}
+    Card
+      Title("Some use JavaScript.") {normal}
+      Text("For things plain Glide can't do yet, like confetti. That code runs in your app, so only add plugins you trust.") {gray}
+    Card
+      Title("glide add on its own lists them.") {normal}
+      Text("Every plugin says what it does and how to use it, right after you add it.") {gray}
+  Card {depth}
+    Badge("Coming to Glide") {gray}
+    Title("Share your own plugins.") {large}
+    Text("Made a part other people would like? Next, there'll be a place to share plugins and add other people's. It'll be in What's new when it lands.") {gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: Notifications") {ghost} → /notifications
+    Button("Next: Put it in Drop") → /publish
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("A part's name starts with a capital letter, like Weather. What it takes start with a small letter, like city.") {gray}
+    Text("Give a part as many values as it takes, in the same order. The words under the phone say which one is missing.") {gray}
+    Text("glide add works inside your app's folder, the one with app.glide in it.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

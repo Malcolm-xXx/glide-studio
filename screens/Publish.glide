@@ -63,12 +63,13 @@ Screen(Publish)
     Card {clear}
       Title("You're a developer now.") {giant}
       Text("You wrote an app in plain English, and it's on people's phones. That's all a developer is. Everybody a developer: that's what Glide is for.") {gray}
-      Button("See what others made") → /showcase
+      Button("I did it!") → Confetti
+      Button("See what others made") {ghost} → /showcase
       Button("Back to all lessons") {ghost} → /learn
 
   Divider
   Card {row, clear}
-    Button("‹ Back: Notifications") {ghost} → /notifications
+    Button("‹ Back: Plugins") {ghost} → /plugins
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Run glide build in your app's folder, the one with app.glide in it.") {gray}

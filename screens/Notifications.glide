@@ -51,7 +51,7 @@ Screen(Notifications)
   Divider
   Card {row, clear}
     Button("‹ Back: Actions") {ghost} → /actions
-    Button("Next: Put it in Drop") → /publish
+    Button("Next: Plugins") → /plugins
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Notify goes after →, like Toast. It can't sit on a line by itself.") {gray}

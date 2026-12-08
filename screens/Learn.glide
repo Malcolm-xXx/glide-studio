@@ -41,10 +41,9 @@ Screen(Learn)
   Card {row} → /notifications
     Title("8. Notifications") {bold}
     Text("Messages that reach the phone.") {gray}
-  Card {row}
+  Card {row} → /plugins
     Title("9. Plugins") {bold}
-    Text("Bring in charts, maps and more.") {gray}
-    Badge("Soon") {gray}
+    Text("Make your own parts, and add other people's.") {gray}
   Card {row} → /publish
     Title("10. Put it in Drop") {bold}
     Text("Share your app with everyone.") {gray}

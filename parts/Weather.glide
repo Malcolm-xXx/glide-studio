@@ -1,0 +1,5 @@
+-- Lesson 9's own part: written once here, used three times on the lesson's phone.
+Part(Weather, city, sky)
+  Card {blue}
+    Title(city) {large}
+    Text("Today: " sky) {gray}
