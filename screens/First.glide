@@ -1,5 +1,5 @@
 -- Page 1, Your First App: you type, it runs. Each step shows once the one before is in your code.
-Screen(First)
+Screen(First, in: Learn)
   Text("Lesson 1 of 10: Your first app") {gray}
   Meter(1, of: 10) {teal}
   Title(site.firstTitle.text | "Your first app") {giant}

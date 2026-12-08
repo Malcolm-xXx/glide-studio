@@ -1,5 +1,5 @@
 -- Lesson 7, Actions: → says what happens when someone taps. Change a value, show a message, open a drawer, and chain them.
-Screen(Actions)
+Screen(Actions, in: Learn)
   Text("Lesson 7 of 10: Actions") {gray}
   Meter(7, of: 10) {teal}
   Title(site.actionsTitle.text | "Make taps do things.") {giant}

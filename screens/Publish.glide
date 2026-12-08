@@ -1,5 +1,5 @@
 -- Lesson 10, Put it in Drop: build it, put it online, send the link. Then it's on people's phones.
-Screen(Publish)
+Screen(Publish, in: Learn)
   Text("Lesson 10 of 10: Put it in Drop") {gray}
   Meter(10, of: 10) {teal}
   Title(site.publishTitle.text | "Put your app on people's phones.") {giant}

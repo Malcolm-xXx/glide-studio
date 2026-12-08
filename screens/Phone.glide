@@ -1,5 +1,5 @@
 -- Lesson 2, On your phone: from code to an app on the home screen that works offline.
-Screen(Phone)
+Screen(Phone, in: Learn)
   Text("Lesson 2 of 10: On your phone") {gray}
   Meter(2, of: 10) {teal}
   Title(site.phoneTitle.text | "Put it on your phone.") {giant}

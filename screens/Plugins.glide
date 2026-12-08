@@ -1,6 +1,6 @@
 -- Lesson 9, Plugins: make your own part, then add parts other people made with one command.
 -- Everything on this page is live: the Weather cards come from parts/Weather.glide, and the buttons use the site's own plugins.
-Screen(Plugins)
+Screen(Plugins, in: Learn)
   Text("Lesson 9 of 10: Plugins") {gray}
   Meter(9, of: 10) {teal}
   Title(site.pluginsTitle.text | "Make a part once. Use it everywhere.") {giant}
