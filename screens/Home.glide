@@ -1,9 +1,29 @@
 -- Page 0, the front page: what Glide is, what you'll make, why it's different, then the journey.
 -- Every phone on this page runs the same lines its code card shows.
 Screen(Home)
-  Title(site.heroTitle.text | "If you can describe it, you can build it.") {giant}
-  Text(site.heroText.text | "Glide is a way to make phone apps by writing plain English. No coding course first: read the twelve lines below out loud, and you've read a whole app.") {gray}
-  Button("Start learning") → /learn
+  -- The words stay still; the picture beside them fades through what's on this site.
+  Card {row, clear}
+    Card {clear}
+      Title(site.heroTitle.text | "If you can describe it, you can build it.") {giant}
+      Text(site.heroText.text | "Glide is a way to make phone apps by writing plain English. No coding course first: read the twelve lines below out loud, and you've read a whole app.") {gray}
+      Button("Start learning") → /learn
+    Slides(every: 6)
+      Card {teal}
+        Image("shots/first-app.jpg", about: "Lesson 1: four lines of Glide typed in, a phone running them, and Ray cheering")
+        Title("Ten short lessons, starting with your first app.") {normal}
+        Link("Start learning", to: "/learn")
+      Card {blue}
+        Image("mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole}
+        Title("It installs on any phone and works offline.") {normal}
+        Link("See how", to: "/phone")
+      Card {purple}
+        Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week") {whole}
+        Title("Real apps, made with Glide.") {normal}
+        Link("See the showcase", to: "/showcase")
+      Card {coral}
+        Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+        Title("New things every week.") {normal}
+        Link("What's new", to: "/news")
 
   Card {row, clear}
     Card {code}

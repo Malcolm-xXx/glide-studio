@@ -155,6 +155,24 @@ Screen(Components)
         Text("Holds the parts indented under it. A color word tints the glass; {row} puts them side by side.") {gray}
     Card {flip}
       Card
+        Slides(every: 4)
+          Card {teal}
+            Title("One") {large}
+          Card {purple}
+            Title("Two") {large}
+          Card {coral}
+            Title("Three") {large}
+        Text("Slides") {gray}
+      Card
+        Card {code}
+          Text("Slides(every: 5)")
+          Text("  Card {teal}")
+          Text("    Title(\"One\")")
+          Text("  Card {purple}")
+          Text("    Title(\"Two\")")
+        Text("Cards that fade from one to the next by themselves. Dots jump to any of them, and it waits while your mouse is on it.") {gray}
+    Card {flip}
+      Card
         Text("Above the line")
         Divider()
         Text("Below the line")
