@@ -1,0 +1,77 @@
+-- Lesson 10, Put it in Drop: build it, put it online, send the link. Then it's on people's phones.
+Screen(Publish)
+  Text("Lesson 10 of 10: Put it in Drop") {gray}
+  Meter(10, of: 10) {teal}
+  Title(site.publishTitle.text | "Put your app on people's phones.") {giant}
+  Text(site.publishText.text | "Three steps: build it, put it online, and send its link to Drop. Then anyone can find it, tap Install, and have it on their home screen.") {gray}
+
+  Card {row, clear}
+    Card
+      Badge("1") {teal}
+      Title("Build it.") {large}
+      Text("One command turns your app into the finished one: small, quick to open, installable and working offline. It puts it all in a folder called dist.") {gray}
+      Card {code}
+        Text("glide build")
+    Card
+      Badge("2") {teal}
+      Title("Put it online.") {large}
+      Text("The dist folder is just files, so any web host can serve it, many of them free. Drag the folder in, and you get an address that starts with https://.") {gray}
+      Card {code}
+        Text("https://my-water.netlify.app")
+  Card {row, clear}
+    Card {clear}
+      Badge("3") {teal}
+      Title("Send it to Drop.") {huge}
+      Text("Drop is the store for Glide apps. Tap Put your app in Drop, sign in with your email, and paste the address. Drop reads your app's name, icon and screenshots by itself, and gives it a page like this one, with an Install button.") {gray}
+    Card {purple}
+      Card {phone}
+        Image("shots/store-app.jpg", about: "An app's page in Drop: its icon, Works offline and Checked by Drop badges, its rating and an Install button")
+
+  Title("What happens next") {huge}
+  Card {row, clear}
+    Card
+      Title("It's checked.") {normal}
+      Text("A safety scan, then a person looks at it, so everything in Drop is safe to install.") {gray}
+    Card
+      Title("You hear back.") {normal}
+      Text("Usually within two days, with what to fix if anything needs it.") {gray}
+    Card
+      Title("It goes live.") {normal}
+      Text("People find it in Drop and tap Install. When you change your app, they get the new version by themselves.") {gray}
+
+  Title("Before you send it") {huge}
+  Card {row, clear}
+    Card
+      Title("A good icon") {normal}
+      Text("A square picture, 512 by 512, named in app.glide.") {gray}
+      Card {code}
+        Text("icon: \"images/logo.png\"")
+    Card
+      Title("A line about it") {normal}
+      Text("One or two sentences people read before they install.") {gray}
+      Card {code}
+        Text("about: \"Eight glasses a day, one tap each.\"")
+    Card
+      Title("A few screenshots") {normal}
+      Text("Pictures of your app in public/screenshots. Drop shows them on its page.") {gray}
+      Card {code}
+        Text("public/screenshots/1.png")
+
+  Card {row, teal}
+    Card {clear}
+      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+    Card {clear}
+      Title("You're a developer now.") {giant}
+      Text("You wrote an app in plain English, and it's on people's phones. That's all a developer is. Everybody a developer: that's what Glide is for.") {gray}
+      Button("See what others made") → /showcase
+      Button("Back to all lessons") {ghost} → /learn
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: Notifications") {ghost} → /notifications
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Run glide build in your app's folder, the one with app.glide in it.") {gray}
+    Text("Drop needs an address that starts with https://. Most web hosts give you one by themselves.") {gray}
+    Text("Flash tells you if your icon is missing, not square, or too small, before you send it.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

@@ -32,26 +32,22 @@ Screen(Learn)
   Card {row} → /lists
     Title("5. Real data") {bold}
     Text("Lists from a file, a table or the web, and saving what people do.") {gray}
-  Card {row}
+  Card {row} → /screens
     Title("6. Screens") {bold}
     Text("Moving between them, and taking things along.") {gray}
-    Badge("Soon") {gray}
-  Card {row}
+  Card {row} → /actions
     Title("7. Actions") {bold}
     Text("What happens when someone taps.") {gray}
-    Badge("Soon") {gray}
-  Card {row}
+  Card {row} → /notifications
     Title("8. Notifications") {bold}
     Text("Messages that reach the phone.") {gray}
-    Badge("Soon") {gray}
   Card {row}
     Title("9. Plugins") {bold}
     Text("Bring in charts, maps and more.") {gray}
     Badge("Soon") {gray}
-  Card {row}
+  Card {row} → /publish
     Title("10. Put it in Drop") {bold}
     Text("Share your app with everyone.") {gray}
-    Badge("Soon") {gray}
 
   Card {row, clear}
     Card {teal}

@@ -34,5 +34,8 @@ lookColor is "Teal"
 -- Lesson 5: a short list of snacks, kept in a file, and which ones the phone shows.
 snacks is Data("lists/snacks.json")
 snackShow is "All"
+-- Lesson 6: the snack the phone has open. Lesson 7: how many times Ray has been clapped.
+chosen is ""
+claps is 0
 
 Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden)

@@ -1,0 +1,60 @@
+-- Lesson 8, Notifications: one line sends a message to the phone. Three examples to copy, and a real one to try.
+Screen(Notifications)
+  Text("Lesson 8 of 10: Notifications") {gray}
+  Meter(8, of: 10) {teal}
+  Title(site.notificationsTitle.text | "Reach the phone.") {giant}
+  Text(site.notificationsText.text | "A notification is the message that slides in at the top of the screen, even while people are in another app. In Glide it's one line after →.") {gray}
+
+  Card {row, teal}
+    Card {clear}
+      Title("Try it on this computer.") {huge}
+      Text("The first time, your browser asks if this site may send notifications. Say yes, and one arrives. Say no, and it shows here as a message instead, so nothing breaks.") {gray}
+      Button("Send me one") → Notify("Glide", "This came from one line of Glide.")
+    Card {code}
+      Text("Button(\"Send me one\") → Notify(\"Glide\", \"This came from one line of Glide.\")")
+
+  Title("Copy any one") {huge}
+  Text("Each is a whole line. The first words are the title, the second the message.") {gray}
+  Card {row, clear}
+    Card
+      Badge("A reminder") {blue}
+      Title("When they ask for one.") {normal}
+      Card {code}
+        Text("Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\")")
+    Card
+      Badge("After saving") {purple}
+      Title("So they know it worked.") {normal}
+      Card {code}
+        Text("Button(\"Save\") → Add(\"notes\", text: note) then: Notify(\"Saved\", \"Your note is safe.\")")
+    Card
+      Badge("With a value") {coral}
+      Title("Words that change.") {normal}
+      Card {code}
+        Text("Button(\"I drank one\") → glasses is glasses + 1 then: Notify(\"Nice!\", glasses \" of 8 today\")")
+
+  Title("Good to know") {huge}
+  Card {row, clear}
+    Card
+      Title("It asks first.") {normal}
+      Text("The phone asks people once whether your app may send notifications. Glide does the asking for you.") {gray}
+    Card
+      Title("On an iPhone, install it first.") {normal}
+      Text("iPhones only let apps on the home screen send notifications. Lesson 2 shows how, and Glide apps offer it by themselves.") {gray}
+    Card
+      Title("Kind, not noisy.") {normal}
+      Text("Send one when it helps, like a reminder people asked for. Too many, and people turn them off.") {gray}
+  Card {depth}
+    Badge("Coming to Glide") {gray}
+    Title("Notifications at a set time, and from your server.") {large}
+    Text("Today Notify sends a message the moment something happens in the app. Next, Glide will send them at a time you pick, and from your tables, even when the app is closed. They'll be in What's new when they land.") {gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: Actions") {ghost} → /actions
+    Button("Next: Put it in Drop") → /publish
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Notify goes after →, like Toast. It can't sit on a line by itself.") {gray}
+    Text("Nothing arrived? Your browser may have been told no before. The words show as a message on the page instead.") {gray}
+    Text("Notifications can be turned back on in the browser's or phone's settings for this site.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

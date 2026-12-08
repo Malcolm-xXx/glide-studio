@@ -138,7 +138,7 @@ Screen(Lists)
   Divider
   Card {row, clear}
     Button("‹ Back: How it looks") {ghost} → /looks
-    Button("Next: All lessons") → /learn
+    Button("Next: Screens") → /screens
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("A file name needs its ending, like \"snacks.json\". A table is just its name, like \"apps\".") {gray}

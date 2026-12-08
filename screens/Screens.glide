@@ -1,0 +1,91 @@
+-- Lesson 6, Screens: an app is a few screens. → goes to one, [ ] takes something along, and back comes home.
+Screen(Screens)
+  Text("Lesson 6 of 10: Screens") {gray}
+  Meter(6, of: 10) {teal}
+  Title(site.screensTitle.text | "Move between screens.") {giant}
+  Text(site.screensText.text | "Most apps are a list, and a screen for each thing in it. Tap a snack on the phone: it opens that snack's own screen, and the Back button brings you home.") {gray}
+
+  Card {row, clear}
+    Card {code}
+      Badge("Snacks.glide") {gray}
+      Text("Screen(Snacks)")
+      Text("  Title(\"Snacks\") {huge}")
+      Text("  List(each snack in snacks)")
+      Text("    Card → /snack[snack]")
+      Text("      Text(snack.name) {bold}")
+      Text("      Text(\"$\" snack.price) {gray}")
+      Text("")
+      Badge("Snack.glide") {gray}
+      Text("Screen(Snack[snack])")
+      Text("  Button(\"‹ Snacks\") {ghost} → back")
+      Text("  Title(snack.name) {huge}")
+      Text("  Text(\"$\" snack.price \" each\") {gray}")
+      Text("  Button(\"Add to basket\") → Toast(\"In your basket\")")
+    Card {phone}
+      Title("Snacks") {huge} if not chosen
+      List(each s in snacks) if not chosen
+        Card → chosen is s.name
+          Text(s.name) {bold}
+          Text("$" s.price) {gray}
+      List(each s in snacks if s.name is chosen) if chosen
+        Card {clear}
+          Button("‹ Snacks") {ghost} → chosen is ""
+          Title(s.name) {huge}
+          Badge("Healthy") {green} if s.healthy
+          Text("$" s.price " each") {gray}
+          Button("Add to basket") → Toast("In your basket")
+  Text("→ /snack goes to the Snack screen, and [snack] takes the one you tapped along with it. The Snack screen names it in its own brackets, Screen(Snack[snack]), and uses it like any value.") {gray}
+
+  Title("Getting around") {huge}
+  Text("Tap a card to see the line that does it.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Title("A bar of screens") {large}
+        Text("The tabs at the bottom of an app.") {gray}
+      Card
+        Card {code}
+          Text("Nav(bottom, Home → /, Saved → /saved, Profile → /profile)")
+        Text("It goes in app.glide. Each word gets its own icon, picked from the word. On a wide screen the bar moves to the left side.") {gray}
+    Card {flip}
+      Card
+        Title("Go somewhere") {large}
+        Text("Any button or card can.") {gray}
+      Card
+        Card {code}
+          Text("Button(\"See saved\") → /saved")
+        Text("/saved is the Saved screen. / on its own is the first one.") {gray}
+    Card {flip}
+      Card
+        Title("Come back") {large}
+        Text("One word.") {gray}
+      Card
+        Card {code}
+          Text("Button(\"Back\") → back")
+        Text("The phone's own back swipe and the browser's Back button do the same. With nowhere to go back to, it goes to the first screen.") {gray}
+    Card {flip}
+      Card
+        Title("A welcome, once") {large}
+        Text("A first screen people only see one time.") {gray}
+      Card
+        Card {code}
+          Text("welcome: Welcome")
+        Text("In app.glide. Screen(Welcome) opens the first time only, without the Nav. After that, the app opens on its first screen.") {gray}
+
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole}
+    Card {clear}
+      Title("Every screen has its own address.") {large}
+      Text("Look at the address bar as you move around this site: /screens, /learn. Refreshing keeps you where you were, and you can send someone a link straight to a screen.") {gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: Real data") {ghost} → /lists
+    Button("Next: Actions") → /actions
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Each Screen goes in its own file in the screens folder, named after it: Screen(Saved) lives in Saved.glide.") {gray}
+    Text("→ /saved uses the screen's name in small letters, with a slash in front.") {gray}
+    Text("What you take along in [ ] must be named in the other screen's brackets too: → /snack[snack] and Screen(Snack[snack]).") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

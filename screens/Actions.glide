@@ -1,0 +1,81 @@
+-- Lesson 7, Actions: → says what happens when someone taps. Change a value, show a message, open a drawer, and chain them.
+Screen(Actions)
+  Text("Lesson 7 of 10: Actions") {gray}
+  Meter(7, of: 10) {teal}
+  Title(site.actionsTitle.text | "Make taps do things.") {giant}
+  Text(site.actionsText.text | "The arrow → means \"when this is tapped\". What comes after it happens. Clap for Ray on the phone, and watch each line do its part.") {gray}
+
+  Card {row, clear}
+    Card {code}
+      Badge("show.glide") {gray}
+      Text("claps is 0")
+      Text("")
+      Text("Screen(Show)")
+      Text("  Title(\"Ray's show\") {huge}")
+      Text("  Text(claps \" claps so far\") {gray}")
+      Text("  Button(\"Clap\") → claps is claps + 1 then: Toast(\"Ray bows\")")
+      Text("  Badge(\"Encore!\") {teal} if claps is 5")
+      Text("  Button(\"What's this?\") {ghost} → Sheet")
+      Text("    Title(\"Ray's show\") {large}")
+      Text("    Text(\"Every clap is counted.\") {gray}")
+      Text("  Button(\"Start over\") {ghost} → claps is 0 if not claps is 0")
+    Card {phone}
+      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
+      Title("Ray's show") {huge}
+      Text(claps " claps so far") {gray}
+      Button("Clap") → claps is claps + 1 then: Toast("Ray bows")
+      Badge("Encore!") {teal} if claps is 5
+      Button("What's this?") {ghost} → Sheet
+        Title("Ray's show") {large}
+        Text("Every clap is counted. Clap five times for an encore.") {gray}
+      Button("Start over") {ghost} → claps is 0 if not claps is 0
+  Text("claps is claps + 1 changes a value, and everything that shows it changes too. then: adds a second thing to do. if at the end of a line means that line is only there when it's true.") {gray}
+
+  Title("What a tap can do") {huge}
+  Text("Everything after → is one of these, or a few chained with then:.") {gray}
+  Card {row, clear}
+    Card
+      Title("Change a value") {normal}
+      Card {code}
+        Text("→ count is count + 1")
+    Card
+      Title("Show a message") {normal}
+      Card {code}
+        Text("→ Toast(\"Saved\")")
+    Card
+      Title("Open a drawer") {normal}
+      Card {code}
+        Text("→ Sheet")
+      Text("The lines indented under it are what's inside. A button in the drawer closes it.") {small, gray}
+    Card
+      Title("Go to a screen") {normal}
+      Card {code}
+        Text("→ /saved")
+    Card
+      Title("Save to a table") {normal}
+      Card {code}
+        Text("→ Add(\"notes\", text: note)")
+      Text("From lesson 5.") {small, gray}
+    Card
+      Title("Send a notification") {normal}
+      Card {code}
+        Text("→ Notify(\"Water\", \"Time for a glass\")")
+      Text("Next lesson.") {small, gray}
+
+  Title("When it doesn't work") {huge}
+  Card {row, clear}
+    Card {clear}
+      Text("Some things can fail, like saving with no signal. catch: says what to do then. Without it, Glide shows a plain message by itself.") {gray}
+    Card {code}
+      Text("Button(\"Save\") → Add(\"notes\", text: note) then: Toast(\"Saved\") catch: Toast(\"No signal. Try again soon.\")")
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: Screens") {ghost} → /screens
+    Button("Next: Notifications") → /notifications
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("→ is an arrow. If your keyboard has none, type -> and Glide reads it the same.") {gray}
+    Text("A value has to be set up before → can change it: claps is 0 near the top of app.glide.") {gray}
+    Text("is changes a value after →, and checks one after if: → claps is 0, but if claps is 5.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")
