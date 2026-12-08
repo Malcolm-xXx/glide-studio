@@ -25,6 +25,58 @@ Screen(Home)
         Title("New things every week.") {normal}
         Link("What's new", to: "/news")
 
+  -- Glide's big promise, told as a story that plays by itself: every app is a PWA, with nothing to set up.
+  -- The steps on the left light up with the phone on the right; tap a step's dot to jump.
+  Card {row, teal}
+    Card {clear}
+      Badge("In every Glide app") {teal}
+      Title(site.pwaTitle.text | "Straight onto any phone.") {giant}
+      Text(site.pwaText.text | "Every app you make with Glide installs from the web and opens with no signal. Put it in Drop, the store for Glide apps, and people find it and install it in one tap. Or just share its link. You don't set any of it up: it comes with every app.") {gray}
+      Steps(pwaStep, "Find it in Drop", "Install", "Home screen", "Offline", "Every phone")
+      Text("This kind of app is called a PWA, a progressive web app: a website that installs like an app.") {small, gray}
+    Slides(every: 4, at: pwaStep)
+      Card {clear}
+        Card {phone}
+          Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
+        Text("People find your app in Drop, the store made for Glide apps. Or you share its link, and it opens straight away.") {gray}
+      Card {clear}
+        Card {phone}
+          Badge("Water, in Drop") {gray}
+          Card
+            Title("Install Water?") {large}
+            Text("It goes on your home screen, like any other app.") {gray}
+            Button("Install")
+            Button("Not now") {ghost}
+        Text("One tap on Install, in Drop or on the app's own page. On an iPhone it shows the two taps instead.") {gray}
+      Card {clear}
+        Card {phone}
+          Badge("Added to your home screen") {teal}
+          Card {row, clear}
+            Image("mascot/ray-wave.webp", about: "Another app's icon") {icon}
+            Image("logo.png", about: "Water's icon") {icon}
+            Image("brand/ray.svg", about: "Another app's icon") {icon}
+          Title("Water is in the middle.") {large}
+          Text("Right next to your other apps, ready with one tap.") {gray}
+        Text("Its icon sits with the rest, and it opens full screen, with no browser bars.") {gray}
+      Card {clear}
+        Card {phone}
+          Badge("No signal") {coral}
+          Title("Water") {huge}
+          Text("6 of 8 glasses today") {gray}
+          Meter(6, of: 8) {blue}
+          Button("I drank one")
+        Text("On a train or a plane, it still opens. It catches up when the phone is back online.") {gray}
+      Card {clear}
+        Card {phone}
+          Title("One app.") {huge}
+          Card {row, clear}
+            Badge("iPhone") {teal}
+            Badge("Android") {blue}
+            Badge("Tablet") {purple}
+            Badge("Computer") {coral}
+          Text("The same few lines, everywhere.") {gray}
+        Text("No separate iPhone and Android versions. You write it once.") {gray}
+
   Card {row, clear}
     Card {code}
       Badge("water.glide") {gray}
@@ -55,20 +107,6 @@ Screen(Home)
     Title(site.readTitle.text | "You just read your first Glide app.") {huge}
     Text(site.readText.text | "Now build one. Go on, tap I drank one first: that phone is running those twelve lines.") {gray}
     Button(site.startButton.text | "Build your first app") → /first
-
-  Title("What you'll make.") {huge}
-  Text("A real app that lives on your phone's home screen, next to all the others.") {gray}
-  Card {row, clear}
-    Card
-      Title("It installs from the web") {normal}
-      Text("No app store to get past. People open your app's address, tap Install, and its icon is on their home screen.") {gray}
-    Card
-      Title("It works offline") {normal}
-      Text("No signal? It still opens, and catches up when the phone is back online.") {gray}
-    Card
-      Title("It runs on every phone") {normal}
-      Text("iPhone, Android, tablet or computer, all from the same few lines.") {gray}
-  Text("This kind of app is called a PWA, short for progressive web app: a website that installs like an app. Glide makes every app one by itself, so you never set it up.") {gray}
 
   Title("Why Glide?") {huge}
   Text("There are other ways to make an app. Here's how they compare.") {gray}

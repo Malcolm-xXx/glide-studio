@@ -170,7 +170,7 @@ Screen(Components)
           Text("    Title(\"One\")")
           Text("  Card {purple}")
           Text("    Title(\"Two\")")
-        Text("Cards that fade from one to the next by themselves. Dots jump to any of them, and it waits while your mouse is on it.") {gray}
+        Text("Cards that fade from one to the next by themselves. Dots jump to any of them, and it waits while your mouse is on it. Add at: page and Steps(page, …) lights up along with it, like the story on our front page.") {gray}
     Card {flip}
       Card
         Text("Above the line")
