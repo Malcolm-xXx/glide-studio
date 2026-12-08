@@ -57,6 +57,19 @@ Screen(Publish, in: Learn)
       Card {code}
         Text("public/screenshots/1.png")
 
+  -- The wall: the real apps in Drop right now, read live from the store (sample apps left out).
+  Title("They're already in Drop") {huge}
+  Text("Real apps made with Glide, on people's phones today. Tap one to try it. Yours goes here next.") {gray}
+  List(each app in showcase if not app.url has "example.app", tiles)
+    Card → open[app]
+      Image(app.icon | "logo.png", about: app.name) {icon}
+      Text(app.name) {bold}
+      Text(app.category) {small, gray}
+    Otherwise
+      Card {clear}
+        Title("The first apps are on their way.") {large}
+        Text("Drop has just opened. Yours could be the first one here.") {gray}
+
   Card {row, teal}
     Card {clear}
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
