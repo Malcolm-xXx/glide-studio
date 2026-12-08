@@ -1,0 +1,147 @@
+-- Lesson 5, Real data: most apps are a list of real things. A list comes from a file, a table or the web, and one line shows it.
+Screen(Lists)
+  Text("Lesson 5 of 10: Real data") {gray}
+  Meter(5, of: 10) {teal}
+  Title(site.listsTitle.text | "Show a list of real things.") {giant}
+  Text(site.listsText.text | "Songs, messages, apps in a store: most apps are a list. In Glide the list lives in a file or a table, and one line shows every item in it. Pick which snacks to show, and watch the code and the phone change.") {gray}
+
+  Choice(snackShow, All, Healthy, "Under $2")
+  Card {row, clear}
+    Card {code}
+      Badge("snacks.glide") {gray}
+      Text("snacks is Data(\"snacks.json\")")
+      Text("")
+      Text("Screen(Snacks)")
+      Text("  Title(\"Snacks\") {huge}")
+      Text("  Text(snacks.count \" snacks\") {gray}") if snackShow is "All"
+      Text("  List(each snack in snacks)") if snackShow is "All"
+      Text("  List(each snack in snacks if snack.healthy)") if snackShow is "Healthy"
+      Text("  List(each snack in snacks if snack.price is 1)") if snackShow is "Under $2"
+      Text("    Card")
+      Text("      Text(snack.name) {bold}")
+      Text("      Badge(\"Healthy\") {green} if snack.healthy")
+      Text("      Text(\"$\" snack.price) {gray}")
+    Card {phone}
+      Title("Snacks") {huge}
+      Text(snacks.count " snacks") {gray} if snackShow is "All"
+      List(each s in snacks) if snackShow is "All"
+        Card
+          Text(s.name) {bold}
+          Badge("Healthy") {green} if s.healthy
+          Text("$" s.price) {gray}
+      List(each s in snacks if s.healthy) if snackShow is "Healthy"
+        Card
+          Text(s.name) {bold}
+          Badge("Healthy") {green} if s.healthy
+          Text("$" s.price) {gray}
+      List(each s in snacks if s.price is 1) if snackShow is "Under $2"
+        Card
+          Text(s.name) {bold}
+          Badge("Healthy") {green} if s.healthy
+          Text("$" s.price) {gray}
+  Text("The first line reads the file. List makes one Card for each snack, and the lines under it say what each Card shows, with snack standing for the one it's on. Add if to keep only some.") {gray}
+
+  Title("Where a list lives") {huge}
+  Text("The same Data line reads all three. Glide tells them apart by how the name looks.") {gray}
+  Card {row, clear}
+    Card
+      Badge("A file") {teal}
+      Title("Comes with your app.") {normal}
+      Text("A list that doesn't change, like a menu or a set of tips. It goes in your public folder.") {gray}
+      Card {code}
+        Text("tips is Data(\"tips.json\")")
+    Card
+      Badge("A table") {blue}
+      Title("Shared by everyone.") {normal}
+      Text("A list people add to, kept online in Supabase. Drop's store is a table, and so is this site's Showcase.") {gray}
+      Card {code}
+        Text("apps is Data(\"apps\")")
+    Card
+      Badge("The web") {purple}
+      Title("Someone else's list.") {normal}
+      Text("Any address that gives back a list, like the weather or the news.") {gray}
+      Card {code}
+        Text("news is Data(\"https://…\")")
+  Text("A plain word is a table. A name with a dot or a slash is a file or a web address.") {small, gray}
+
+  Title("Pick out what you want") {huge}
+  Text("Tap a card to see the line that does it.") {gray}
+  Card {row, clear}
+    Card {flip}
+      Card
+        Title("Best first") {large}
+        Text("Put the list in order.") {gray}
+      Card
+        Card {code}
+          Text("top is Data(\"apps\", sort: rating, highest)")
+        Text("sort: names a column, smallest first. Add highest or newest to flip it.") {gray}
+    Card {flip}
+      Card
+        Title("Only some") {large}
+        Text("Keep the rows that match.") {gray}
+      Card
+        Card {code}
+          Text("picks is Data(\"apps\", where: featured)")
+        Text("where: names a yes-or-no column. Add one to get just the first row.") {gray}
+    Card {flip}
+      Card
+        Title("How many") {large}
+        Text("Count what's in a list.") {gray}
+      Card
+        Card {code}
+          Text("Text(apps.count \" apps\")")
+        Text(".count is how many a list holds. It works in if too: if apps.count is 0.") {gray}
+    Card {flip}
+      Card
+        Title("When it's empty") {large}
+        Text("Say something kind.") {gray}
+      Card
+        Card {code}
+          Text("List(each app in apps)")
+          Text("  Card(Title(app.name))")
+          Text("  Otherwise")
+          Text("    Text(\"Nothing here yet\")")
+        Text("Otherwise shows when there's nothing in the list.") {gray}
+
+  Title("Saving what people do") {huge}
+  Text("Tables can be written to as well. A Button does it with one of four words.") {gray}
+  Card {row, clear}
+    Card
+      Title("Add") {large}
+      Text("A new row, like a message or a post.") {gray}
+      Card {code}
+        Text("Button(\"Send\") → Add(\"notes\", text: note)")
+    Card
+      Title("Save") {large}
+      Text("Adds it, or changes it if it's already there. Good for a profile.") {gray}
+      Card {code}
+        Text("Button(\"Save\") → Save(\"profiles\", name: myName)")
+    Card
+      Title("Change") {large}
+      Text("Changes one row, picked by its id.") {gray}
+      Card {code}
+        Text("Button(\"Done\") → Change(\"notes\", note.id, done: true)")
+    Card
+      Title("Delete") {large}
+      Text("Takes one row away.") {gray}
+      Card {code}
+        Text("Button(\"Delete\") → Delete(\"notes\", note.id)")
+  Text("Who may read or write a table is decided by the table's own rules in Supabase, not by the app, so nobody can get around them.") {gray}
+
+  Card {row, clear}
+    Card {teal}
+      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+    Card {clear}
+      Title("Lists that keep up by themselves.") {large}
+      Text("While a list loads, a spinner shows on its own. With no signal, your app shows what it read last, and reads everything again when the phone is back online.") {gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: How it looks") {ghost} → /looks
+    Button("Next: All lessons") → /learn
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("A file name needs its ending, like \"snacks.json\". A table is just its name, like \"apps\".") {gray}
+    Text("Inside a List, use the word after each for the item it's on: snack.name, not snacks.name.") {gray}
+    Text("A table needs supabase: and supabaseKey: in app.glide. The words under the phone say so if they're missing.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

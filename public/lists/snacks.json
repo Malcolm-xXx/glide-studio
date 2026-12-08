@@ -1,0 +1,7 @@
+[
+  { "id": "apple", "name": "Apple", "price": 1, "healthy": true },
+  { "id": "crisps", "name": "Crisps", "price": 2, "healthy": false },
+  { "id": "banana", "name": "Banana", "price": 1, "healthy": true },
+  { "id": "cookie", "name": "Cookie", "price": 3, "healthy": false },
+  { "id": "nuts", "name": "Nuts", "price": 4, "healthy": true }
+]

@@ -29,10 +29,9 @@ Screen(Learn)
   Card {row} → /looks
     Title("4. How it looks") {bold}
     Text("Sizes, colors, layout and motion.") {gray}
-  Card {row}
+  Card {row} → /lists
     Title("5. Real data") {bold}
-    Text("Lists from the internet, and your own tables.") {gray}
-    Badge("Soon") {gray}
+    Text("Lists from a file, a table or the web, and saving what people do.") {gray}
   Card {row}
     Title("6. Screens") {bold}
     Text("Moving between them, and taking things along.") {gray}

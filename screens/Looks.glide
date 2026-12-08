@@ -94,7 +94,7 @@ Screen(Looks)
   Divider
   Card {row, clear}
     Button("‹ Back: The parts") {ghost} → /components
-    Button("Next: All lessons") → /learn
+    Button("Next: Real data") → /lists
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Look words go in curly brackets, after the part: Title(\"Hi\") {huge, teal}.") {gray}
