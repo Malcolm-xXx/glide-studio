@@ -228,11 +228,11 @@ Screen(Components)
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
     Card {clear}
       Title("Every line on this page works in your first app.") {large}
-      Text("Copy one from the back of a card and type it under your Screen in lesson 1. The phone runs it as you go. Lesson 4, How it looks, is on its way.") {gray}
+      Text("Copy one from the back of a card and type it under your Screen in lesson 1. The phone runs it as you go. ") {gray}
   Divider
   Card {row, clear}
     Button("‹ Back: On your phone") {ghost} → /phone
-    Button("Next: All lessons") → /learn
+    Button("Next: How it looks") → /looks
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Read the words under the phone. They say what's wrong and on which line.") {gray}

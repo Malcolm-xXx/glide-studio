@@ -26,10 +26,9 @@ Screen(Learn)
   Card {row} → /components
     Title("3. The parts") {bold}
     Text("Every piece an app is made of, ready to tap.") {gray}
-  Card {row}
+  Card {row} → /looks
     Title("4. How it looks") {bold}
-    Text("Sizes, colors and motion.") {gray}
-    Badge("Soon") {gray}
+    Text("Sizes, colors, layout and motion.") {gray}
   Card {row}
     Title("5. Real data") {bold}
     Text("Lists from the internet, and your own tables.") {gray}

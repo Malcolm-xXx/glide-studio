@@ -1,0 +1,103 @@
+-- Lesson 4, How it looks: words in { } say how a part looks. Try sizes and colors, lay parts out, and make them move.
+Screen(Looks)
+  Text("Lesson 4 of 10: How it looks") {gray}
+  Meter(4, of: 10) {teal}
+  Title(site.looksTitle.text | "Make it look how you want.") {giant}
+  Text(site.looksText.text | "Words in curly brackets say how a part looks. Pick a size and a color, and watch both the code and the phone change.") {gray}
+
+  Choice(lookSize, Small, Normal, Large, Huge, Giant)
+  Choice(lookColor, Teal, Blue, Purple, Coral, Amber)
+  Card {row, clear}
+    Card {code}
+      Text("Screen(Home)")
+      Text("  Title(\"Hello\") {small}") if lookSize is "Small"
+      Text("  Title(\"Hello\") {normal}") if lookSize is "Normal"
+      Text("  Title(\"Hello\") {large}") if lookSize is "Large"
+      Text("  Title(\"Hello\") {huge}") if lookSize is "Huge"
+      Text("  Title(\"Hello\") {giant}") if lookSize is "Giant"
+      Text("  Button(\"Say hi\") {teal}") if lookColor is "Teal"
+      Text("  Button(\"Say hi\") {blue}") if lookColor is "Blue"
+      Text("  Button(\"Say hi\") {purple}") if lookColor is "Purple"
+      Text("  Button(\"Say hi\") {coral}") if lookColor is "Coral"
+      Text("  Button(\"Say hi\") {amber}") if lookColor is "Amber"
+    Card {phone}
+      Title("Hello") {small} if lookSize is "Small"
+      Title("Hello") {normal} if lookSize is "Normal"
+      Title("Hello") {large} if lookSize is "Large"
+      Title("Hello") {huge} if lookSize is "Huge"
+      Title("Hello") {giant} if lookSize is "Giant"
+      Button("Say hi") {teal} if lookColor is "Teal"
+      Button("Say hi") {blue} if lookColor is "Blue"
+      Button("Say hi") {purple} if lookColor is "Purple"
+      Button("Say hi") {coral} if lookColor is "Coral"
+      Button("Say hi") {amber} if lookColor is "Amber"
+
+  Title("Sizes and colors") {huge}
+  Card {row, clear}
+    Card
+      Title("Five sizes") {normal}
+      Text("small, normal, large, huge and giant. A number works too, like {20}.") {gray}
+    Card
+      Title("Eleven colors") {normal}
+      Text("teal, amber, red, blue, purple, coral, green, pink, gray, white and black. Or any exact color, like {#00C9A7}.") {gray}
+    Card
+      Title("A few more") {normal}
+      Text("bold makes thick words. ghost makes a button with just an outline. Mix them: {large, bold, purple}.") {gray}
+
+  Title("Laying things out") {huge}
+  Text("Parts stack one under the other. These words change that.") {gray}
+  Card {row, clear}
+    Card
+      Card {row}
+        Image("logo.png", about: "Glide's logo") {icon}
+        Title("Water") {bold}
+        Text("Drink more, simply") {gray}
+      Card {code}
+        Text("Card {row}")
+        Text("  Image(\"logo.png\") {icon}")
+        Text("  Title(\"Water\") {bold}")
+      Text("{row} puts parts side by side. {icon} makes a picture an app icon.") {gray}
+    Card
+      Card {clear}
+        Title("No box") {large}
+        Text("Just the words, straight on the page.") {gray}
+      Card {code}
+        Text("Card {clear}")
+        Text("  Title(\"No box\") {large}")
+      Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
+
+  Title("Making it move") {huge}
+  Text("Move your mouse over these, or tap the last one.") {gray}
+  Card {row, clear}
+    Card {tilt}
+      Title("tilt") {large}
+      Text("Leans toward your finger or mouse.") {gray}
+      Card {code}
+        Text("Card {tilt}")
+    Card {depth}
+      Title("depth") {large}
+      Text("Floats above the page.") {gray}
+      Card {code}
+        Text("Card {depth}")
+    Card {flip}
+      Card
+        Title("flip") {large}
+        Text("Tap me to turn me over.") {gray}
+      Card
+        Card {code}
+          Text("Card {flip}")
+          Text("  Card")
+          Text("  Card")
+        Text("The first Card is the front, the second the back.") {gray}
+  Text("Every moving part stays still on a phone that asks for less motion. Glide checks that for you.") {gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ Back: The parts") {ghost} → /components
+    Button("Next: All lessons") → /learn
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Look words go in curly brackets, after the part: Title(\"Hi\") {huge, teal}.") {gray}
+    Text("Several words go in the same brackets, with a comma between them.") {gray}
+    Text("A word Glide doesn't know shows under the phone, with the word it thinks you meant.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

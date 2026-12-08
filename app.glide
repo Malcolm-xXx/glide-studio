@@ -28,5 +28,8 @@ demoDark is true
 demoKind is "Games"
 demoStars is 4
 demoLevel is 60
+-- The size and color tried on lesson 4.
+lookSize is "Large"
+lookColor is "Teal"
 
 Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden)
