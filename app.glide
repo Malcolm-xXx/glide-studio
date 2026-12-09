@@ -20,6 +20,8 @@ showcase is Data("apps", sort: topRank)
 
 -- The water app on Page 0 runs on this.
 glasses is 0
+-- The Why Glide? tab that is showing.
+whyTab is "Plain English"
 -- What you type on Page 1.
 myApp is ""
 -- The live parts on Page 3.
@@ -37,5 +39,7 @@ snackShow is "All"
 -- Lesson 6: the snack the phone has open. Lesson 7: how many times Ray has been clapped.
 chosen is ""
 claps is 0
+-- Lesson 7: the two-step drawer, on its second step.
+stayStep is false
 
-Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden)
+Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)

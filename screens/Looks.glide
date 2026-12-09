@@ -143,6 +143,48 @@ Screen(Looks, in: Learn)
       Text("A name's first letters in a round badge, each person in their own color. Screen readers skip it.") {gray}
       Card {code}
         Text("Badge(c.name) {initials}")
+    Card
+      Title("Rating bars") {large}
+      Text("A Meter in a {row} Card fills the room beside its label, and rows of them sit close together. Five make rating bars.") {gray}
+      Card {row, clear}
+        Text("5") {small, gray}
+        Meter(72, of: 100) {teal}
+      Card {row, clear}
+        Text("4") {small, gray}
+        Meter(18, of: 100) {teal}
+      Card {row, clear}
+        Text("3") {small, gray}
+        Meter(6, of: 100) {teal}
+      Card {row, clear}
+        Text("2") {small, gray}
+        Meter(3, of: 100) {teal}
+      Card {row, clear}
+        Text("1") {small, gray}
+        Meter(1, of: 100) {teal}
+      Card {code}
+        Text("Card {row, clear}")
+        Text("  Text(\"5\") {small, gray}")
+        Text("  Meter(app.fiveStars, of: 100) {teal}")
+
+  Title("Fonts, glow and motion for the whole app") {huge}
+  Text("Three lines in app.glide change every screen at once.") {gray}
+  Card {row, clear}
+    Card
+      Title("headings:") {large}
+      Text("A font just for titles and big numbers. Everything else keeps font:.") {gray}
+      Card {code}
+        Text("font: \"fonts/MyBrand.woff2\"")
+        Text("headings: \"fonts/Display.woff2\"")
+    Card {teal, orb}
+      Title("glow:") {large}
+      Text("bright is the usual teal and purple glows behind every page. soft is one faint teal glow at the top. none has no glow.") {gray}
+      Card {code}
+        Text("glow: soft")
+    Card
+      Title("motion:") {large}
+      Text("calm is the usual. lively makes the glows drift slowly, a story's icon float, each part glide in as you scroll to it, and a light sweep across cards and buttons under the mouse. Phones set to reduce motion stay still.") {gray}
+      Card {code}
+        Text("motion: lively")
 
   Title("Making it move") {huge}
   Text("Move your mouse over these, or tap the last one.") {gray}

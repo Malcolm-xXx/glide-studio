@@ -1,0 +1,68 @@
+-- Docs: every reference page in one place, sorted by what you want to do. The lessons teach; these pages are for looking things up.
+Screen(Docs)
+  Title("Docs.") {giant}
+  Text("Everything Glide can do, sorted by what you want to make. New to Glide? Start with the lessons.") {gray}
+  Button("Start the lessons") {drop} → /learn
+
+  Title("Look things up") {huge}
+  Card {columns, clear}
+    Card {clear}
+      Card {row, drop} → /symbols
+        Title("01") {outline}
+        Card {clear}
+          Title("Cheat sheet") {normal}
+          Text("Every symbol in Glide, with what it says out loud.") {small, gray}
+      Card {row, drop} → /components
+        Title("02") {outline}
+        Card {clear}
+          Title("Parts") {normal}
+          Text("Every part an app is made of, each one live.") {small, gray}
+      Card {row, drop} → /looks
+        Title("03") {outline}
+        Card {clear}
+          Title("Looks") {normal}
+          Text("Sizes, colors, shapes, story cards, motion, fonts and glow.") {small, gray}
+      Card {row, drop} → /lists
+        Title("04") {outline}
+        Card {clear}
+          Title("Data and lists") {normal}
+          Text("Lists from a file, a table or the web, and saving what people do.") {small, gray}
+      Card {row, drop} → /screens
+        Title("05") {outline}
+        Card {clear}
+          Title("Screens") {normal}
+          Text("Moving between screens, and taking things along.") {small, gray}
+    Card {clear}
+      Card {row, drop} → /actions
+        Title("06") {outline}
+        Card {clear}
+          Title("Actions") {normal}
+          Text("What a tap can do: values, messages, drawers and chains.") {small, gray}
+      Card {row, drop} → /notifications
+        Title("07") {outline}
+        Card {clear}
+          Title("Notifications") {normal}
+          Text("Messages and reminders on the phone.") {small, gray}
+      Card {row, drop} → /plugins
+        Title("08") {outline}
+        Card {clear}
+          Title("Plugins") {normal}
+          Text("Your own parts, and parts other people made.") {small, gray}
+      Card {row, drop} → /phone
+        Title("09") {outline}
+        Card {clear}
+          Title("On a phone") {normal}
+          Text("Installing, working offline, and every phone at once.") {small, gray}
+      Card {row, drop} → /publish
+        Title("10") {outline}
+        Card {clear}
+          Title("Put it in Drop") {normal}
+          Text("Building your app and sharing it with everyone.") {small, gray}
+
+  Card {row, clear}
+    Card {teal, orb, drop}
+      Image("mascot/ray-puzzled.webp", about: "Ray the manta ray, puzzled") {whole, small}
+    Card {clear}
+      Title("Can't find it?") {large}
+      Text("Every new thing Glide learns shows up on What's new first, with the line that does it.") {gray}
+      Button("See what's new") {ghost, drop} → /news

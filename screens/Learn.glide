@@ -2,56 +2,80 @@
 Screen(Learn)
   Title(site.learnTitle.text | "Learn Glide.") {giant}
   Text(site.learnText.text | "Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
-  Button("Start lesson 1") → /first
+  Button("Start lesson 1") {drop} → /first
 
   Title("Before you start") {huge}
   Card {row, clear}
-    Card
+    Card {drop}
       Title("An app is screens") {normal}
       Text("Each screen has words, pictures and buttons. Tapping a button does something, like going to another screen.") {gray}
-    Card
+    Card {drop}
       Title("Code is instructions") {normal}
       Text("Glide's are plain English. Button(\"Save\") is a button that says Save.") {gray}
-    Card
+    Card {drop}
       Title("You need nothing yet") {normal}
       Text("The first lessons run right here in your browser. No download and no account.") {gray}
 
   Title("The lessons") {huge}
-  Card {row} → /first
-    Title("1. Your first app") {bold}
-    Text("Four lines, running as you type them.") {gray}
-  Card {row} → /phone
-    Title("2. On your phone") {bold}
-    Text("Make it real: install it, and use it offline.") {gray}
-  Card {row} → /components
-    Title("3. The parts") {bold}
-    Text("Every piece an app is made of, ready to tap.") {gray}
-  Card {row} → /looks
-    Title("4. How it looks") {bold}
-    Text("Sizes, colors, layout and motion.") {gray}
-  Card {row} → /lists
-    Title("5. Real data") {bold}
-    Text("Lists from a file, a table or the web, and saving what people do.") {gray}
-  Card {row} → /screens
-    Title("6. Screens") {bold}
-    Text("Moving between them, and taking things along.") {gray}
-  Card {row} → /actions
-    Title("7. Actions") {bold}
-    Text("What happens when someone taps.") {gray}
-  Card {row} → /notifications
-    Title("8. Notifications") {bold}
-    Text("Messages that reach the phone.") {gray}
-  Card {row} → /plugins
-    Title("9. Plugins") {bold}
-    Text("Make your own parts, and add other people's.") {gray}
-  Card {row} → /publish
-    Title("10. Put it in Drop") {bold}
-    Text("Share your app with everyone.") {gray}
+  -- Each lesson with its number drawn in outline; two columns on a wide window.
+  Card {columns, clear}
+    Card {clear}
+      Card {row, drop} → /first
+        Title("01") {outline}
+        Card {clear}
+          Title("Your first app") {normal}
+          Text("Four lines, running as you type them.") {small, gray}
+      Card {row, drop} → /phone
+        Title("02") {outline}
+        Card {clear}
+          Title("On your phone") {normal}
+          Text("Make it real: install it, and use it offline.") {small, gray}
+      Card {row, drop} → /components
+        Title("03") {outline}
+        Card {clear}
+          Title("The parts") {normal}
+          Text("Every piece an app is made of, ready to tap.") {small, gray}
+      Card {row, drop} → /looks
+        Title("04") {outline}
+        Card {clear}
+          Title("How it looks") {normal}
+          Text("Sizes, colors, layout and motion.") {small, gray}
+      Card {row, drop} → /lists
+        Title("05") {outline}
+        Card {clear}
+          Title("Real data") {normal}
+          Text("Lists from a file, a table or the web, and saving what people do.") {small, gray}
+    Card {clear}
+      Card {row, drop} → /screens
+        Title("06") {outline}
+        Card {clear}
+          Title("Screens") {normal}
+          Text("Moving between them, and taking things along.") {small, gray}
+      Card {row, drop} → /actions
+        Title("07") {outline}
+        Card {clear}
+          Title("Actions") {normal}
+          Text("What happens when someone taps.") {small, gray}
+      Card {row, drop} → /notifications
+        Title("08") {outline}
+        Card {clear}
+          Title("Notifications") {normal}
+          Text("Messages that reach the phone.") {small, gray}
+      Card {row, drop} → /plugins
+        Title("09") {outline}
+        Card {clear}
+          Title("Plugins") {normal}
+          Text("Make your own parts, and add other people's.") {small, gray}
+      Card {row, drop} → /publish
+        Title("10") {outline}
+        Card {clear}
+          Title("Put it in Drop") {normal}
+          Text("Share your app with everyone.") {small, gray}
 
   Card {row, clear}
-    Card {teal}
+    Card {teal, orb, drop}
       Image("mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole, small}
     Card {clear}
       Title("Keep the cheat sheet open.") {large}
       Text("Every symbol in Glide on one page, each with what it says out loud.") {gray}
-      Button("Open the cheat sheet") {ghost} → /symbols
+      Button("Open the cheat sheet") {ghost, drop} → /symbols

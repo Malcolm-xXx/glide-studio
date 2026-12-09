@@ -7,10 +7,10 @@ Screen(News)
   -- The posts written in Drop Admin → Website, newest first.
   List(each p in news if p.top) if news.count
     Card {row, clear}
-      Card {teal}
+      Card {teal, orb, drop}
         Image(p.picture | "mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
       Card {clear}
-        Text(p.date) {gray}
+        Text(p.date) {small, bold, teal}
         Title(p.title) {huge}
         Text(p.text) {gray}
         Card {code} if p.code
@@ -18,8 +18,8 @@ Screen(News)
         Link(p.linkWords | "Read more", to: p.link)
   Title("This week") {huge} if news.count
   List(each p in news if p.recent and not p.top) if news.count
-    Card
-      Text(p.date) {gray}
+    Card {drop}
+      Text(p.date) {small, bold, teal}
       Title(p.title) {large}
       Text(p.text) {gray}
       Card {code} if p.code
@@ -27,8 +27,8 @@ Screen(News)
       Link(p.linkWords | "Read more", to: p.link)
   Title("Earlier") {huge} if news.count
   List(each p in news if not p.recent and not p.top) if news.count
-    Card
-      Text(p.date) {gray}
+    Card {drop}
+      Text(p.date) {small, bold, teal}
       Title(p.title) {large}
       Text(p.text) {gray}
       Card {code} if p.code
@@ -38,17 +38,17 @@ Screen(News)
   -- Today's posts, for when there's nothing in the table yet or no connection.
   -- The newest post, told big.
   Card {row, clear} if not news.count
-    Card {teal}
+    Card {teal, orb, drop}
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
     Card {clear}
       Text("December 6") {gray}
       Title("Every part, on one page.") {huge}
       Text("The Components page is open: twenty cards, each one the real part. Tap a card to turn it over and see the line that makes it. Cards that turn over now sit side by side in a row, and typing in a box on one no longer flips it.") {gray}
-      Button("See the components") → /components
+      Button("See the components") {drop} → /components
 
   Title("This week") {huge} if not news.count
   Card {row, clear} if not news.count
-    Card
+    Card {drop}
       Text("December 6") {gray}
       Title("Network logos, by name.") {large}
       Text("A Link or Button named after a network shows that network's logo in a round button: X, Instagram, YouTube, TikTok, GitHub, Facebook, WhatsApp, Discord and Threads.") {gray}
@@ -58,7 +58,7 @@ Screen(News)
         Button("GitHub")
       Card {code}
         Text("Button(\"Instagram\")")
-    Card
+    Card {drop}
       Text("December 6") {gray}
       Title("A Link can hold a badge.") {large}
       Text("Put parts under Link(to: …) and the whole thing is one tappable badge, like the Made by badge at the foot of our front page.") {gray}
@@ -67,13 +67,13 @@ Screen(News)
         Text("  Card {clear}")
         Text("    Text(\"Made by\") {small, gray}")
         Text("    Image(\"logo.svg\", about: \"Our logo\")")
-    Card
+    Card {drop}
       Text("December 6") {gray}
       Title("See-through pictures stay see-through.") {large}
       Text("A {whole} picture has no box behind it, and a size word scales it. It's how Ray floats on this site.") {gray}
       Card {code}
         Text("Image(\"ray.webp\", about: \"Ray\") {whole, small}")
-    Card
+    Card {drop}
       Text("December 6") {gray}
       Title("Meet Ray.") {large}
       Text("Glide has a mascot: Ray, a manta ray. Mantas don't flap, they glide, and that's how writing an app should feel.") {gray}
@@ -81,45 +81,45 @@ Screen(News)
 
   Title("Earlier") {huge} if not news.count
   Card {row, clear} if not news.count
-    Card
+    Card {drop}
       Text("December 5") {gray}
       Title("Meter: a bar that fills.") {large}
       Text("Show how much there is out of a whole. It glides when the value changes, and screen readers hear it as a meter.") {gray}
       Meter(demoLevel, of: 100) {teal}
       Card {code}
         Text("Meter(glasses, of: 8) {blue}")
-    Card
+    Card {drop}
       Text("December 5") {gray}
       Title("Boxes that keep a secret.") {large}
       Text("Add {private} to an Input and it shows dots, and the phone never remembers or spell-checks what's typed.") {gray}
       Card {code}
         Text("Input(pin, hint: \"Your PIN\") {private}")
-    Card
+    Card {drop}
       Text("December 4") {gray}
       Title("Real 3D, in one line.") {large}
       Text("Model shows a 3D model you can turn with a finger. Scene puts a few side by side, with a Light and a Camera. It only downloads when a Model appears.") {gray}
       Card {code}
         Text("Model(\"gem.glb\", about: \"A gem\") {spin}")
-    Card
+    Card {drop}
       Text("December 4") {gray}
       Title("Your own font.") {large}
       Text("Put a font file in public/fonts and name it in app.glide. Every word uses it, offline too.") {gray}
       Card {code}
         Text("font: \"fonts/MyBrand.woff2\"")
-    Card
+    Card {drop}
       Text("December 4") {gray}
       Title("Apps offer to install themselves.") {large}
       Text("Every finished app asks once, politely, to live on the home screen. On an iPhone it shows the two taps instead.") {gray}
       Card {code}
         Text("install: off")
-    Card
+    Card {drop}
       Text("December 4") {gray}
       Title("Glide 1.0: make, run, build.") {large}
       Text("glide create makes a starter app, glide run shows it as you type, and glide build makes the finished app: tiny, installable and working offline.") {gray}
       Card {code}
         Text("glide create my-app")
 
-  Card {depth}
+  Card {depth, drop}
     Title("New to Glide?") {huge}
     Text("Start with four lines. The phone runs them as you type.") {gray}
-    Button("Build your first app") → /first
+    Button("Build your first app") {drop} → /first

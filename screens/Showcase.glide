@@ -3,42 +3,49 @@ Screen(Showcase)
   Title(site.showcaseTitle.text | "Made with Glide.") {giant}
   Text(site.showcaseText.text | "Real apps, written in plain English and running on phones today. Every one of them is in Drop, the store for Glide apps.") {gray}
 
-  -- The biggest Glide app so far is the store itself.
-  Card {row, clear}
-    Card {purple}
-      Card {phone}
-        Image(site.showcasePicture.picture | "shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
-    Card {clear}
-      Badge("Built with Glide") {teal}
-      Title("Drop, the store itself.") {huge}
+  -- The biggest Glide app so far is the store itself, told as a glowing story beside a picture of it.
+  Card {columns, clear}
+    Card {purple, story, drop, animate: pop}
+      Image("logo.png", about: "Glide") {icon}
+      Text("Built with Glide") {small, bold}
+      Title("Drop, the store itself.")
       Text("Home, search, app pages, installs, ratings and a builder's area: the whole store is written in Glide, the same words you're learning.") {gray}
       Card {row, clear}
-        Card {clear}
-          Title("No app store") {normal}
-          Text("Apps install straight from the web.") {gray}
-        Card {clear}
-          Title("Works offline") {normal}
-          Text("Like every Glide app, by itself.") {gray}
+        Badge("No app store") {teal, drop}
+        Badge("Works offline") {teal, drop}
+    Card {clear}
+      Card {phone, tilt}
+        Image(site.showcasePicture.picture | "shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
 
-  Title("In Drop now") {huge}
+  -- How it works, said plainly, with Ray holding the sign.
+  Card {row, clear}
+    Card {clear}
+      Badge("How it works") {teal, drop}
+      Image("mascot/ray-wave.webp", about: "Ray the manta ray, holding up how it works") {whole, small}
+    Card {clear}
+      Title("Written in plain English.") {large}
+      Text("It installs from the web and works offline. No app store needed: people tap Install in Drop or on the app's own page, and it sits on their home screen like any other app.") {gray}
+
+  Card {row, clear}
+    Title("In Drop now") {huge}
   Text("The most installed first. Tap one to try it.") {gray}
   -- Drop's sample apps (example.app addresses) aren't real, so they stay out.
-  List(each app in showcase if not app.url has "example.app")
-    Card {row} → open[app]
+  -- A shelf of tiles, like Drop's own Home.
+  List(each app in showcase if not app.url has "example.app", tiles)
+    Card {drop, tilt} → open[app]
       Image(app.icon | "logo.png", about: app.name) {icon}
-      Title(app.name) {bold}
-      Text(app.tagline) {gray}
+      Title(app.name) {normal}
+      Text(app.tagline) {small, gray}
       Stars(app.rating) if app.rating
-      Badge(app.category) {gray}
     Otherwise
       Card {clear}
         Title("The first apps are on their way.") {large}
         Text("Drop has just opened. Yours could be the first one here.") {gray}
 
   Card {row, clear}
-    Card {teal}
+    Card {teal, orb, drop}
       Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole}
     Card {clear}
       Title("Your app could be next.") {huge}
       Text("Write it in Glide, put it online, and send its link to Drop.") {gray}
-      Button("Build your first app") → /first
+      Button("Build your first app") {drop} → /first

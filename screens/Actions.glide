@@ -48,6 +48,17 @@ Screen(Actions, in: Learn)
         Text("→ Sheet")
       Text("The lines indented under it are what's inside. A button in the drawer closes it.") {small, gray}
     Card
+      Title("Keep the drawer open") {normal}
+      Button("Try two steps") {ghost} → Sheet
+        Title("Two steps") {large}
+        Text("Step 1: tap Next. The drawer stays open.") {gray} if not stayStep
+        Button("Next") {stay} → stayStep is true if not stayStep
+        Text("Step 2: this button closes it.") {gray} if stayStep
+        Button("Done") → stayStep is false if stayStep
+      Card {code}
+        Text("Button(\"Email me a code\") {stay}")
+      Text("{stay} on a button in a drawer does its thing and keeps the drawer open, for a step before the last.") {small, gray}
+    Card
       Title("Go to a screen") {normal}
       Card {code}
         Text("→ /saved")
