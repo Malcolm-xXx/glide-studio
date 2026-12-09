@@ -75,25 +75,17 @@ Screen(Home)
   -- The twelve lines beside the app they make: tap I drank one.
   Card {row, clear}
     Card {code}
-      Badge("water.glide") {gray}
-      Text("name: \"Water\"")
-      Text("glasses is 0")
-      Text("")
       Text("Screen(Today)")
       Text("  Title(\"Water\") {huge}")
       Text("  Text(glasses \" of 8 glasses today\") {gray}")
       Text("  Meter(glasses, of: 8) {blue}")
-      Text("  Button(\"I drank one\") → glasses is glasses + 1 if not glasses is 8")
-      Text("  Card if glasses is 8")
-      Text("    Title(\"Done for today\")")
-      Text("    Text(\"That's all eight. See you tomorrow.\") {gray}")
-      Text("  Button(\"Start over\") {ghost} → glasses is 0 if not glasses is 0")
+      Text("  Button(\"I drank one\") → glasses is glasses + 1")
 
     Card {drop, animate: slide-up}
       Title("Water") {huge}
       Text(glasses " of 8 glasses today") {gray}
       Meter(glasses, of: 8) {blue}
-      Button("I drank one") → glasses is glasses + 1 if not glasses is 8
+      Button("I drank one") {drop} → glasses is glasses + 1 if not glasses is 8
       Card if glasses is 8
         Title("Done for today")
         Text("That's all eight. See you tomorrow.") {gray}
