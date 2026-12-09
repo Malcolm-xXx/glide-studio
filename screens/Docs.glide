@@ -1,68 +1,46 @@
--- Docs: every reference page in one place, sorted by what you want to do. The lessons teach; these pages are for looking things up.
+-- Docs: a reference to read and look things up in, like a framework's docs site. The lessons teach in order; this is for checking how something works.
+-- A menu on the left (searchable, in groups) stays in view; the page you picked reads on the right, with Previous and Next at its foot.
+-- The pages live in public/lists/docs.json: each has a name, a group, a summary, its example lines, and the pages before and after it.
 Screen(Docs)
   Title("Docs.") {giant}
-  Text("Everything Glide can do, sorted by what you want to make. New to Glide? Start with the lessons.") {gray}
-  Button("Start the lessons") {drop} → /learn
+  Text("How every part of Glide works, to read or look up. New to Glide? The lessons teach it in order.") {gray}
 
-  Title("Look things up") {huge}
-  Card {columns, clear}
+  Card {side}
     Card {clear}
-      Card {row, drop} → /symbols
-        Title("01") {outline}
-        Card {clear}
-          Title("Cheat sheet") {normal}
-          Text("Every symbol in Glide, with what it says out loud.") {small, gray}
-      Card {row, drop} → /components
-        Title("02") {outline}
-        Card {clear}
-          Title("Parts") {normal}
-          Text("Every part an app is made of, each one live.") {small, gray}
-      Card {row, drop} → /looks
-        Title("03") {outline}
-        Card {clear}
-          Title("Looks") {normal}
-          Text("Sizes, colors, shapes, story cards, motion, fonts and glow.") {small, gray}
-      Card {row, drop} → /lists
-        Title("04") {outline}
-        Card {clear}
-          Title("Data and lists") {normal}
-          Text("Lists from a file, a table or the web, and saving what people do.") {small, gray}
-      Card {row, drop} → /screens
-        Title("05") {outline}
-        Card {clear}
-          Title("Screens") {normal}
-          Text("Moving between screens, and taking things along.") {small, gray}
-    Card {clear}
-      Card {row, drop} → /actions
-        Title("06") {outline}
-        Card {clear}
-          Title("Actions") {normal}
-          Text("What a tap can do: values, messages, drawers and chains.") {small, gray}
-      Card {row, drop} → /notifications
-        Title("07") {outline}
-        Card {clear}
-          Title("Notifications") {normal}
-          Text("Messages and reminders on the phone.") {small, gray}
-      Card {row, drop} → /plugins
-        Title("08") {outline}
-        Card {clear}
-          Title("Plugins") {normal}
-          Text("Your own parts, and parts other people made.") {small, gray}
-      Card {row, drop} → /phone
-        Title("09") {outline}
-        Card {clear}
-          Title("On a phone") {normal}
-          Text("Installing, working offline, and every phone at once.") {small, gray}
-      Card {row, drop} → /publish
-        Title("10") {outline}
-        Card {clear}
-          Title("Put it in Drop") {normal}
-          Text("Building your app and sharing it with everyone.") {small, gray}
+      Input(docSearch, hint: "Search the docs") {drop}
+      Text("Get started") {small, bold, gray}
+      List(each d in docs if d.group is "Get started" and d.name has docSearch)
+        DocLink(d)
+      Text("The language") {small, bold, gray}
+      List(each d in docs if d.group is "The language" and d.name has docSearch)
+        DocLink(d)
+      Text("Parts") {small, bold, gray}
+      List(each d in docs if d.group is "Parts" and d.name has docSearch)
+        DocLink(d)
+      Text("Looks") {small, bold, gray}
+      List(each d in docs if d.group is "Looks" and d.name has docSearch)
+        DocLink(d)
+      Text("Data") {small, bold, gray}
+      List(each d in docs if d.group is "Data" and d.name has docSearch)
+        DocLink(d)
+      Text("Going places") {small, bold, gray}
+      List(each d in docs if d.group is "Going places" and d.name has docSearch)
+        DocLink(d)
+      Text("Actions and publishing") {small, bold, gray}
+      List(each d in docs if d.group is "Actions and publishing" and d.name has docSearch)
+        DocLink(d)
 
-  Card {row, clear}
-    Card {teal, orb, drop}
-      Image("mascot/ray-puzzled.webp", about: "Ray the manta ray, puzzled") {whole, small}
-    Card {clear}
-      Title("Can't find it?") {large}
-      Text("Every new thing Glide learns shows up on What's new first, with the line that does it.") {gray}
-      Button("See what's new") {ghost, drop} → /news
+    List(each d in docs if d.name is docPage)
+      Card {clear}
+        Text("Docs › " d.group) {small, gray}
+        Title(d.name) {huge}
+        Card {teal, drop}
+          Text("What's the point?") {bold}
+          Text(d.sum)
+        Title("Example") {large}
+        Card {code}
+          List(each line in d.lines)
+            Text(line)
+        Card {row, clear}
+          Button("‹ " d.prev) {ghost, drop} → docPage is d.prev  if d.prev
+          Button(d.next " ›") {drop} → docPage is d.next  if d.next
