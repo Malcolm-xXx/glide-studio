@@ -177,7 +177,7 @@ Screen(Looks, in: Learn)
         Text("headings: \"fonts/Display.woff2\"")
     Card {teal, orb}
       Title("glow:") {large}
-      Text("bright is the usual teal and purple glows behind every page. soft is one faint teal glow at the top. none has no glow.") {gray}
+      Text("bright is the usual teal and purple glows behind every page. soft is one faint teal glow at the top, with quieter glass: fainter cards and no drop shadow. none has no glow.") {gray}
       Card {code}
         Text("glow: soft")
     Card

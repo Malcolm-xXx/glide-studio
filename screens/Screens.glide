@@ -49,6 +49,15 @@ Screen(Screens, in: Learn)
         Text("It goes in app.glide. Each word gets its own icon, picked from the word. On a wide screen the bar moves to the left side.") {gray}
     Card {flip}
       Card
+        Title("A button in the top bar") {large}
+        Text("Like Get started at the top of this site.") {gray}
+      Card
+        Card {code}
+          Text("Nav(top, Start → /, Learn → /learn)")
+          Text("  Button(\"Get started\") → /learn")
+        Text("Put one Button on the line below a top Nav. It sits at the end of the bar on every page.") {gray}
+    Card {flip}
+      Card
         Title("Go somewhere") {large}
         Text("Any button or card can.") {gray}
       Card

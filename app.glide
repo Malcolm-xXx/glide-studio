@@ -43,3 +43,4 @@ claps is 0
 stayStep is false
 
 Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)
+  Button("Get started") {drop} → /learn
