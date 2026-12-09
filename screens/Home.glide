@@ -127,33 +127,33 @@ Screen(Home)
   Card {row, clear} if whyTab is "Plain English"
     Card {teal, orb, drop}
       Title("Read it out loud") {normal}
-      Text("Button(\"Save\") is a button that says Save. No function, object or class.") {gray}
-    Card {drop}
+      Text("Button(\"Save\") is a button that says Save. No function, object or class.") {small, gray}
+    Card {teal, orb, drop}
       Title("Twelve lines") {normal}
-      Text("A whole water tracker fits on one card.") {gray}
-    Card {drop}
+      Text("A whole water tracker fits on one card.") {small, gray}
+    Card {teal, orb, drop}
       Title("Mistakes in plain English") {normal}
-      Text("Flash says what's wrong and how to fix it.") {gray}
+      Text("Flash says what's wrong and how to fix it.") {small, gray}
   Card {row, clear} if whyTab is "Installs anywhere"
     Card {teal, orb, drop}
       Title("Any phone") {normal}
-      Text("iPhone, Android, tablet or computer, from one file.") {gray}
-    Card {drop}
+      Text("iPhone, Android, tablet or computer, from one file.") {small, gray}
+    Card {teal, orb, drop}
       Title("No store needed") {normal}
-      Text("It installs from the web, or from Drop in one tap.") {gray}
-    Card {drop}
+      Text("It installs from the web, or from Drop in one tap.") {small, gray}
+    Card {teal, orb, drop}
       Title("Works offline") {normal}
-      Text("Every app, by itself.") {gray}
+      Text("Every app, by itself.") {small, gray}
   Card {row, clear} if whyTab is "Yours"
     Card {teal, orb, drop}
       Title("Free") {normal}
-      Text("No monthly fee to keep your app.") {gray}
-    Card {drop}
+      Text("No monthly fee to keep your app.") {small, gray}
+    Card {teal, orb, drop}
       Title("Put it anywhere") {normal}
-      Text("Your app's files are yours to host.") {gray}
-    Card {drop}
+      Text("Your app's files are yours to host.") {small, gray}
+    Card {teal, orb, drop}
       Title("Your first one takes minutes") {normal}
-      Text("Four lines, running as you type.") {gray}
+      Text("Four lines, running as you type.") {small, gray}
 
   Title(site.builtTitle.text | "Built with Glide.") {huge} if not site.builtPart.hidden
   -- A glowing story about Drop beside a picture of it, like Drop's own App of the day.
