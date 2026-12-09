@@ -20,7 +20,7 @@ Screen(Showcase)
   -- How it works, said plainly, with Ray holding the sign.
   Card {row, clear}
     Card {clear}
-      Badge("How it works") {teal, drop}
+      Badge("How it works") {sign}
       Image("mascot/ray-wave.webp", about: "Ray the manta ray, holding up how it works") {whole, small}
     Card {clear}
       Title("Written in plain English. It installs from the web and works offline.") {large}
