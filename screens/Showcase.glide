@@ -5,7 +5,7 @@ Screen(Showcase)
 
   -- The biggest Glide app so far is the store itself, told as a glowing story beside a picture of it.
   Card {columns, clear}
-    Card {purple, story, drop, animate: pop}
+    Card {purple, story, orb, drop, animate: pop}
       Image("logo.png", about: "Glide") {icon}
       Text("Built with Glide") {small, bold}
       Title("Drop, the store itself.")
@@ -23,8 +23,8 @@ Screen(Showcase)
       Badge("How it works") {teal, drop}
       Image("mascot/ray-wave.webp", about: "Ray the manta ray, holding up how it works") {whole, small}
     Card {clear}
-      Title("Written in plain English.") {large}
-      Text("It installs from the web and works offline. No app store needed: people tap Install in Drop or on the app's own page, and it sits on their home screen like any other app.") {gray}
+      Title("Written in plain English. It installs from the web and works offline.") {large}
+      Text("No app store needed: people tap Install in Drop or on the app's own page, and it sits on their home screen like any other app.") {gray}
 
   Card {row, clear}
     Title("In Drop now") {huge}
