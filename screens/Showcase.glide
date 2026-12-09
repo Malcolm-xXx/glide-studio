@@ -14,7 +14,7 @@ Screen(Showcase)
         Badge("No app store") {teal, drop}
         Badge("Works offline") {teal, drop}
     Card {clear}
-      Card {phone, tilt}
+      Card {phone}
         Image(site.showcasePicture.picture | "shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
 
   -- How it works, said plainly, with Ray holding the sign.
@@ -32,7 +32,7 @@ Screen(Showcase)
   -- Drop's sample apps (example.app addresses) aren't real, so they stay out.
   -- A shelf of tiles, like Drop's own Home.
   List(each app in showcase if not app.url has "example.app", tiles)
-    Card {drop, tilt} → open[app]
+    Card {drop} → open[app]
       Image(app.icon | "logo.png", about: app.name) {icon}
       Title(app.name) {normal}
       Text(app.tagline) {small, gray}

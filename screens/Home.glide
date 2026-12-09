@@ -31,7 +31,7 @@ Screen(Home)
       Title("Real apps, made with Glide, in Drop now") {normal}
       Link("See all", to: "/showcase")
     List(each app in showcase if not app.url has "example.app", tiles)
-      Card {drop, tilt} → open[app]
+      Card {drop} → open[app]
         Image(app.icon | "logo.png", about: app.name) {icon}
         Title(app.name) {normal}
         Text(app.tagline) {small, gray}
@@ -59,7 +59,7 @@ Screen(Home)
           Button("I drank one") {small, drop}
         Text("Tablet") {small, gray}
       Card {clear}
-        Card {drop}
+        Card {phone, small}
           Title("Water") {large}
           Text("6 of 8 glasses today") {gray}
           Meter(6, of: 8) {teal}
@@ -72,7 +72,7 @@ Screen(Home)
       Badge("In every Glide app") {teal, drop}
       Title(site.pwaTitle.text | "Straight onto any phone.") {giant}
       Text(site.pwaText.text | "Every app you make with Glide installs from the web and opens with no signal. Put it in Drop and people install it in one tap.") {gray}
-    Card {phone, tilt}
+    Card {phone}
       Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
 
   -- The twelve lines beside the app they make: tap I drank one.
@@ -102,23 +102,23 @@ Screen(Home)
         Text("That's all eight. See you tomorrow.") {gray}
       Button("Start over") {ghost} → glasses is 0 if not glasses is 0
 
-  -- The same twelve lines on an iPhone and an Android.
+  -- The same twelve lines on an iPhone and an Android, as two small phones.
   Card {clear}
     Title("The same twelve lines on an iPhone and an Android") {normal}
     Card {row, clear}
       Card {clear}
-        Card {drop}
+        Card {phone, small}
           Title("Water") {large}
           Text("6 of 8 glasses today") {gray}
-          Meter(6, of: 8) {blue}
-          Button("I drank one")
+          Meter(6, of: 8) {teal}
+          Button("I drank one") {small, drop}
         Text("iPhone") {small, gray}
       Card {clear}
-        Card {drop}
+        Card {phone, small}
           Title("Water") {large}
           Text("6 of 8 glasses today") {gray}
-          Meter(6, of: 8) {blue}
-          Button("I drank one")
+          Meter(6, of: 8) {teal}
+          Button("I drank one") {small, drop}
         Text("Android") {small, gray}
 
   -- Why Glide, in three tabs: pick one and its three reasons show.
@@ -154,10 +154,8 @@ Screen(Home)
     Card {drop}
       Title("Your first one takes minutes") {normal}
       Text("Four lines, running as you type.") {gray}
-  Text("Glide's mission is simple: everybody a developer.") {bold}
 
   Title(site.builtTitle.text | "Built with Glide.") {huge} if not site.builtPart.hidden
-  Text(site.builtText.text | "Drop is an app store for Glide apps, and every screen of it is a Glide file, written the same way as the lines on this page.") {gray} if not site.builtPart.hidden
   -- A glowing story about Drop beside a picture of it, like Drop's own App of the day.
   Card {columns, clear} if not site.builtPart.hidden
     Card {teal, story, drop, animate: pop} → /showcase
@@ -171,7 +169,7 @@ Screen(Home)
         Text("The store for Glide apps") {small, gray}
         Button("See") {small, drop} → /showcase
     Card {clear}
-      Card {phone, tilt}
+      Card {phone}
         Image("shots/store-home.jpg", about: "Drop's home screen: Orbit Run as app of the day, then apps new this week")
 
   -- Ray, Glide's manta ray: the friendly face of the language.
