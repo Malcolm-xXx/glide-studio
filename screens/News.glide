@@ -21,7 +21,7 @@ Screen(News)
     Card {drop}
       Text(p.date) {small, bold, teal}
       Title(p.title) {large}
-      Text(p.text) {gray}
+      Text(p.text) {small, gray}
       Card {code} if p.code
         Text(p.code)
       Link(p.linkWords | "Read more", to: p.link)
@@ -30,7 +30,7 @@ Screen(News)
     Card {drop}
       Text(p.date) {small, bold, teal}
       Title(p.title) {large}
-      Text(p.text) {gray}
+      Text(p.text) {small, gray}
       Card {code} if p.code
         Text(p.code)
       Link(p.linkWords | "Read more", to: p.link)
