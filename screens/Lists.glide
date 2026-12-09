@@ -85,6 +85,14 @@ Screen(Lists, in: Learn)
         Text("where: names a yes-or-no column. Add one to get just the first row.") {gray}
     Card {flip}
       Card
+        Title("Just a few") {large}
+        Text("Keep only the first rows.") {gray}
+      Card
+        Card {code}
+          Text("latest is Data(\"comments\", sort: at, newest, first: 3)")
+        Text("first: keeps that many rows from the top. This keeps the three newest.") {gray}
+    Card {flip}
+      Card
         Title("How many") {large}
         Text("Count what's in a list.") {gray}
       Card

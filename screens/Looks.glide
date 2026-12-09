@@ -67,7 +67,7 @@ Screen(Looks, in: Learn)
       Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
 
   Title("Shapes and special cards") {huge}
-  Text("Five more words for a look of your own.") {gray}
+  Text("Seven more words for a look of your own.") {gray}
   Card {row, clear}
     Card {drop}
       Title("drop") {large}
@@ -111,6 +111,23 @@ Screen(Looks, in: Learn)
         Text("Card {columns}")
         Text("  Card")
         Text("  Card")
+    Card
+      Title("story") {large}
+      Card {teal, story}
+        Image("logo.png", about: "Glide's logo") {icon}
+        Title("Make an app by reading it.") {huge}
+        Card {row, clear}
+          Image("logo.png", about: "Glide's logo") {icon}
+          Title("Glide") {bold}
+          Button("Get") {small}
+      Text("A tall story card: a glow in its corner, its first icon floating up there, a big headline, and its last row with the app and Get at the bottom.") {gray}
+      Card {code}
+        Text("Card {teal, story}")
+    Card {purple, orb}
+      Title("orb") {large}
+      Text("Just the glow: a soft ball of the Card's color in its top corner, behind the parts. Good for an app's header.") {gray}
+      Card {code}
+        Text("Card {purple, orb}")
 
   Title("Making it move") {huge}
   Text("Move your mouse over these, or tap the last one.") {gray}
