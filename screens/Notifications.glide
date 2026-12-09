@@ -32,6 +32,17 @@ Screen(Notifications, in: Learn)
       Card {code}
         Text("Button(\"I drank one\") → glasses is glasses + 1 then: Notify(\"Nice!\", glasses \" of 8 today\")")
 
+  Title("Later, at a time you pick") {huge}
+  Text("Add in: for a wait, or at: for a time on the clock. The phone keeps the reminder until it's due.") {gray}
+  Card {row, clear}
+    Card {code}
+      Text("Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")")
+      Text("Button(\"Wake me\") → Notify(\"Stretch\", \"Up you get\", at: \"9:00\")")
+    Card {depth}
+      Title("Try it: ten seconds.") {normal}
+      Text("Tap, then wait. Glide says when the reminder is set, and it arrives on time.") {gray}
+      Button("Remind me in 10 seconds") → Notify("Glide", "Ten seconds, right on time.", in: "10 seconds")
+
   Title("Good to know") {huge}
   Card {row, clear}
     Card
@@ -41,12 +52,15 @@ Screen(Notifications, in: Learn)
       Title("On an iPhone, install it first.") {normal}
       Text("iPhones only let apps on the home screen send notifications. Lesson 2 shows how, and Glide apps offer it by themselves.") {gray}
     Card
+      Title("Closed apps catch up.") {normal}
+      Text("A reminder comes right on time while the app is open. If it was closed, it shows the moment the app opens again.") {gray}
+    Card
       Title("Kind, not noisy.") {normal}
       Text("Send one when it helps, like a reminder people asked for. Too many, and people turn them off.") {gray}
   Card {depth}
     Badge("Coming to Glide") {gray}
-    Title("Notifications at a set time, and from your server.") {large}
-    Text("Today Notify sends a message the moment something happens in the app. Next, Glide will send them at a time you pick, and from your tables, even when the app is closed. They'll be in What's new when they land.") {gray}
+    Title("Notifications from your server.") {large}
+    Text("Next, Glide will send them from your tables, like when someone replies, so they arrive even while the app is closed. They'll be in What's new when they land.") {gray}
 
   Divider
   Card {row, clear}
@@ -55,6 +69,7 @@ Screen(Notifications, in: Learn)
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Notify goes after →, like Toast. It can't sit on a line by itself.") {gray}
+    Text("in: takes a number and seconds, minutes, hours, days or weeks. at: takes a clock time, like \"9:00\" or \"9pm\".") {gray}
     Text("Nothing arrived? Your browser may have been told no before. The words show as a message on the page instead.") {gray}
     Text("Notifications can be turned back on in the browser's or phone's settings for this site.") {gray}
     Link("Open the cheat sheet", to: "/symbols")
