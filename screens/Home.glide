@@ -158,7 +158,7 @@ Screen(Home)
   Title(site.builtTitle.text | "Built with Glide.") {huge} if not site.builtPart.hidden
   -- A glowing story about Drop beside a picture of it, like Drop's own App of the day.
   Card {columns, clear} if not site.builtPart.hidden
-    Card {teal, story, drop, animate: pop} → /showcase
+    Card {teal, story, orb, drop, animate: pop} → /showcase
       Image("logo.png", about: "Glide") {icon}
       Text("Drop") {small, bold}
       Title("A real store, front to back.")
