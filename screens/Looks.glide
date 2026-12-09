@@ -67,7 +67,7 @@ Screen(Looks, in: Learn)
       Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
 
   Title("Shapes and special cards") {huge}
-  Text("Seven more words for a look of your own.") {gray}
+  Text("Nine more words for a look of your own.") {gray}
   Card {row, clear}
     Card {drop}
       Title("drop") {large}
@@ -128,6 +128,21 @@ Screen(Looks, in: Learn)
       Text("Just the glow: a soft ball of the Card's color in its top corner, behind the parts. Good for an app's header.") {gray}
       Card {code}
         Text("Card {purple, orb}")
+    Card
+      Title("wide") {large}
+      Text("Shows a part only on a wide window, 900 pixels and up. A phone leaves it out.") {gray}
+      Badge("You're on a wide window") {teal, wide}
+      Card {code}
+        Text("Card {clear, wide}")
+    Card
+      Title("initials") {large}
+      Card {row, clear}
+        Badge("Tola Ade") {initials}
+        Badge("Sam Okoro") {initials}
+        Badge("Ada Lovelace") {initials}
+      Text("A name's first letters in a round badge, each person in their own color. Screen readers skip it.") {gray}
+      Card {code}
+        Text("Badge(c.name) {initials}")
 
   Title("Making it move") {huge}
   Text("Move your mouse over these, or tap the last one.") {gray}
