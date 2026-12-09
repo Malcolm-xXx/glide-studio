@@ -66,6 +66,52 @@ Screen(Looks, in: Learn)
         Text("  Title(\"No box\") {large}")
       Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
 
+  Title("Shapes and special cards") {huge}
+  Text("Five more words for a look of your own.") {gray}
+  Card {row, clear}
+    Card {drop}
+      Title("drop") {large}
+      Text("One sharp top-right corner, like the tip of a drop, on a Card, Button, Input, Badge or Sheet. A Button with it also gets a small drop before its words.") {gray}
+      Button("Get") {small, ghost, drop}
+      Card {code}
+        Text("Button(\"Get\") {small, ghost, drop}")
+    Card
+      Title("outline") {large}
+      Title("01") {outline, giant}
+      Text("A Title drawn as outlines in the accent color, for chart numbers.") {gray}
+      Card {code}
+        Text("Title(app.topRank) {outline}")
+    Card
+      Title("receipt") {large}
+      Card {receipt}
+        Card {row}
+          Text("Coffee")
+          Badge("$3")
+        Card {row}
+          Text("Bagel")
+          Badge("$2")
+      Text("A dashed receipt with a dotted line under each row. A Card {row} inside is one line: words on the left, the last part on the right.") {gray}
+      Card {code}
+        Text("Card {receipt}")
+        Text("  Card {row}")
+        Text("    Text(\"Coffee\")")
+        Text("    Badge(\"$3\")")
+    Card
+      Title("popup") {large}
+      Text("A Sheet that opens in the middle of the screen, instead of sliding up from the bottom.") {gray}
+      Button("Open a popup") {ghost} → Sheet {popup}
+        Title("Hello from the middle.") {large}
+        Text("This Sheet opened as a popup.") {gray}
+      Card {code}
+        Text("Button(\"Open\") → Sheet {popup}")
+    Card
+      Title("columns") {large}
+      Text("Its parts sit in two columns on a wide window, and one under the other on a phone: an app's details on the left, what people say on the right.") {gray}
+      Card {code}
+        Text("Card {columns}")
+        Text("  Card")
+        Text("  Card")
+
   Title("Making it move") {huge}
   Text("Move your mouse over these, or tap the last one.") {gray}
   Card {row, clear}
