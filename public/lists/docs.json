@@ -1,31 +1,400 @@
 [
-  { "name": "Run an app", "group": "Get started", "sum": "An app is a folder with an app.glide file in it. glide run shows it as you type, and glide build gets it ready to share.", "lines": ["glide run .", "glide build"], "prev": "", "next": "Your first app" },
-  { "name": "Your first app", "group": "Get started", "sum": "An app is a file of plain English. A Screen with a Title inside it is already an app.", "lines": ["Screen(Home)", "  Title(\"Hello\") {huge}", "  Button(\"Tap me\") → Toast(\"Hi!\")"], "prev": "Run an app", "next": "Files and folders" },
-  { "name": "Files and folders", "group": "Get started", "sum": "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.", "lines": ["name: \"My app\"", "theme: dark", "", "count is 0"], "prev": "Your first app", "next": "The 12 symbols" },
-
-  { "name": "The 12 symbols", "group": "The language", "sum": "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".", "lines": ["Button(\"Save\") {teal} → Toast(\"Saved\")", "Text(user.name | \"Friend\")"], "prev": "Files and folders", "next": "Values that change" },
-  { "name": "Values that change", "group": "The language", "sum": "is sets up a value and changes it later. Anything that shows the value updates by itself.", "lines": ["count is 0", "", "Screen(Home)", "  Title(count \" taps\") {huge}", "  Button(\"Add one\") → count is count + 1"], "prev": "The 12 symbols", "next": "if, and, or" },
-  { "name": "if, and, or", "group": "The language", "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question.", "lines": ["Button(\"Start over\") → count is 0  if not count is 0", "Card if app.name has search", "Card if category is \"All\" or app.category is category"], "prev": "Values that change", "next": "Screen" },
-
-  { "name": "Screen", "group": "Parts", "sum": "A Screen is a page of the app. Everything on it is indented under it, and its name is its address.", "lines": ["Screen(Saved)", "  Title(\"Saved\") {huge}"], "prev": "if, and, or", "next": "Card" },
-  { "name": "Card", "group": "Parts", "sum": "A Card is a box that holds other parts. Style words change its shape and how its parts sit.", "lines": ["Card {row, drop} → /saved", "  Title(\"Saved\")", "  Text(\"3 apps\") {gray}"], "prev": "Screen", "next": "Button" },
-  { "name": "Button", "group": "Parts", "sum": "A Button shows words and does something when tapped. → after it says what it does.", "lines": ["Button(\"Add\") → count is count + 1", "Button(\"More\") {ghost, drop} → Sheet", "  Title(\"More\")"], "prev": "Card", "next": "Text and Title" },
-  { "name": "Text and Title", "group": "Parts", "sum": "Title is for headings and Text for everything else. Size and color words change how they look.", "lines": ["Title(\"Today\") {giant}", "Text(\"Six of eight glasses.\") {gray}"], "prev": "Button", "next": "List" },
-  { "name": "List", "group": "Parts", "sum": "A List shows each thing in a list the same way, and can keep only some with if.", "lines": ["List(each app in apps if app.name has search)", "  Card → /detail[app]", "    Title(app.name)", "  Otherwise", "    Text(\"Nothing matches \" search)"], "prev": "Text and Title", "next": "Input" },
-  { "name": "Input", "group": "Parts", "sum": "An Input is a box to type in. What's typed goes straight into its value.", "lines": ["search is \"\"", "", "Input(search, hint: \"Search apps\") {drop}"], "prev": "List", "next": "Sheet" },
-  { "name": "Sheet", "group": "Parts", "sum": "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.", "lines": ["Button(\"Rate it\") → Sheet {popup}", "  Title(\"How was it?\")", "  Button(\"Next\") {stay} → step is 2"], "prev": "Input", "next": "Style words" },
-
-  { "name": "Style words", "group": "Looks", "sum": "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.", "lines": ["Title(\"Hi\") {huge, teal}", "Card {row, clear}", "Button(\"Get\") {small, ghost, drop}"], "prev": "Sheet", "next": "Story and orb" },
-  { "name": "Story and orb", "group": "Looks", "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.", "lines": ["Card {teal, story}", "  Title(\"Built with Glide\")", "Card {purple, orb}", "  Title(app.name)"], "prev": "Style words", "next": "Fonts, glow and motion" },
-  { "name": "Fonts, glow and motion", "group": "Looks", "sum": "Lines at the top of app.glide set the look of the whole app: its fonts, how much it glows and how lively it moves.", "lines": ["headings: \"fonts/Display.woff2\"", "glow: soft", "motion: lively"], "prev": "Story and orb", "next": "Data()" },
-
-  { "name": "Data()", "group": "Data", "sum": "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.", "lines": ["apps is Data(\"apps\", sort: rating)", "latest is Data(\"comments\", sort: at, newest, first: 3)", "words is Data(\"site_words\", by: id)"], "prev": "Fonts, glow and motion", "next": "Saving" },
-  { "name": "Saving", "group": "Data", "sum": "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.", "lines": ["Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")", "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"], "prev": "Data()", "next": "Nav" },
-
-  { "name": "Nav", "group": "Going places", "sum": "Nav is the app's menu: a bar at the bottom of a phone, or at the top of a website.", "lines": ["Nav(top, Start → /, Learn → /learn)", "  Button(\"Get started\") → /learn"], "prev": "Saving", "next": "Screens and [ ]" },
-  { "name": "Screens and [ ]", "group": "Going places", "sum": "→ /name goes to a screen. [ ] takes something along, and → back comes back.", "lines": ["Card → /detail[app]", "Screen(Detail[app])", "  Button(\"‹\") → back"], "prev": "Nav", "next": "Toast and Notify" },
-
-  { "name": "Toast and Notify", "group": "Actions and publishing", "sum": "Toast shows a short message on the screen. Notify sends one to the phone, now or later.", "lines": ["Button(\"Save\") → Toast(\"Saved\")", "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"], "prev": "Screens and [ ]", "next": "Put it in Drop" },
-
-  { "name": "Put it in Drop", "group": "Actions and publishing", "sum": "glide build makes the app ready to share. Put it in Drop and anyone can install it on their phone.", "lines": ["glide build"], "prev": "Toast and Notify", "next": "" }
+ {
+  "name": "Run an app",
+  "group": "Get started",
+  "sum": "An app is a folder with an app.glide file in it. glide run shows it as you type, and glide build gets it ready to share.",
+  "lines": [
+   "glide run .",
+   "glide build"
+  ],
+  "prev": "",
+  "next": "Your first app",
+  "words": []
+ },
+ {
+  "name": "Your first app",
+  "group": "Get started",
+  "sum": "An app is a file of plain English. A Screen with a Title inside it is already an app.",
+  "lines": [
+   "Screen(Home)",
+   "  Title(\"Hello\") {huge}",
+   "  Button(\"Tap me\") → Toast(\"Hi!\")"
+  ],
+  "prev": "Run an app",
+  "next": "Files and folders",
+  "words": []
+ },
+ {
+  "name": "Files and folders",
+  "group": "Get started",
+  "sum": "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.",
+  "lines": [
+   "name: \"My app\"",
+   "theme: dark",
+   "",
+   "count is 0"
+  ],
+  "prev": "Your first app",
+  "next": "The 12 symbols",
+  "words": []
+ },
+ {
+  "name": "The 12 symbols",
+  "group": "The language",
+  "sum": "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".",
+  "lines": [
+   "Button(\"Save\") {teal} → Toast(\"Saved\")",
+   "Text(user.name | \"Friend\")"
+  ],
+  "prev": "Files and folders",
+  "next": "Values that change",
+  "words": []
+ },
+ {
+  "name": "Values that change",
+  "group": "The language",
+  "sum": "is sets up a value and changes it later. Anything that shows the value updates by itself.",
+  "lines": [
+   "count is 0",
+   "",
+   "Screen(Home)",
+   "  Title(count \" taps\") {huge}",
+   "  Button(\"Add one\") → count is count + 1"
+  ],
+  "prev": "The 12 symbols",
+  "next": "if, and, or",
+  "words": []
+ },
+ {
+  "name": "if, and, or",
+  "group": "The language",
+  "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question.",
+  "lines": [
+   "Button(\"Start over\") → count is 0  if not count is 0",
+   "Card if app.name has search",
+   "Card if category is \"All\" or app.category is category"
+  ],
+  "prev": "Values that change",
+  "next": "Screen",
+  "words": []
+ },
+ {
+  "name": "Screen",
+  "group": "Parts",
+  "sum": "A Screen is a page of the app. Everything on it is indented under it, and its name is its address.",
+  "lines": [
+   "Screen(Saved)",
+   "  Title(\"Saved\") {huge}"
+  ],
+  "prev": "if, and, or",
+  "next": "Card",
+  "words": []
+ },
+ {
+  "name": "Card",
+  "group": "Parts",
+  "sum": "A Card is a box that holds other parts. Style words change its shape and how its parts sit.",
+  "lines": [
+   "Card {row, drop} → /saved",
+   "  Title(\"Saved\")",
+   "  Text(\"3 apps\") {gray}"
+  ],
+  "prev": "Screen",
+  "next": "Button",
+  "words": [
+   {
+    "word": "row",
+    "means": "Its parts sit side by side"
+   },
+   {
+    "word": "columns",
+    "means": "Two columns on a wide window"
+   },
+   {
+    "word": "side",
+    "means": "A menu beside the rest, like this page"
+   },
+   {
+    "word": "clear",
+    "means": "No box, just the parts"
+   },
+   {
+    "word": "story",
+    "means": "A tall glowing story card"
+   },
+   {
+    "word": "orb",
+    "means": "A soft glow in its corner"
+   },
+   {
+    "word": "phone",
+    "means": "A phone frame with an app inside"
+   },
+   {
+    "word": "code",
+    "means": "Numbered lines of Glide"
+   }
+  ]
+ },
+ {
+  "name": "Button",
+  "group": "Parts",
+  "sum": "A Button shows words and does something when tapped. → after it says what it does.",
+  "lines": [
+   "Button(\"Add\") → count is count + 1",
+   "Button(\"More\") {ghost, drop} → Sheet",
+   "  Title(\"More\")"
+  ],
+  "prev": "Card",
+  "next": "Text and Title",
+  "words": [
+   {
+    "word": "ghost",
+    "means": "An outline button, for the less important choice"
+   },
+   {
+    "word": "small",
+    "means": "A compact button"
+   },
+   {
+    "word": "drop",
+    "means": "One sharp corner and a small drop before the words"
+   },
+   {
+    "word": "stay",
+    "means": "In a Sheet: does its thing and keeps the Sheet open"
+   },
+   {
+    "word": "teal, blue, purple, coral",
+    "means": "Its color"
+   }
+  ]
+ },
+ {
+  "name": "Text and Title",
+  "group": "Parts",
+  "sum": "Title is for headings and Text for everything else. Size and color words change how they look.",
+  "lines": [
+   "Title(\"Today\") {giant}",
+   "Text(\"Six of eight glasses.\") {gray}"
+  ],
+  "prev": "Button",
+  "next": "List",
+  "words": [
+   {
+    "word": "small, normal, large, huge, giant",
+    "means": "Text size 12 · 16 · 24 · 32 · 48"
+   },
+   {
+    "word": "bold",
+    "means": "Thick text"
+   },
+   {
+    "word": "gray",
+    "means": "Quieter text"
+   },
+   {
+    "word": "outline",
+    "means": "On a Title: letters drawn as outlines"
+   }
+  ]
+ },
+ {
+  "name": "List",
+  "group": "Parts",
+  "sum": "A List shows each thing in a list the same way, and can keep only some with if.",
+  "lines": [
+   "List(each app in apps if app.name has search)",
+   "  Card → /detail[app]",
+   "    Title(app.name)",
+   "  Otherwise",
+   "    Text(\"Nothing matches \" search)"
+  ],
+  "prev": "Text and Title",
+  "next": "Input",
+  "words": [
+   {
+    "word": "tiles",
+    "means": "Small tiles side by side"
+   },
+   {
+    "word": "swipe",
+    "means": "Slides you swipe through"
+   }
+  ]
+ },
+ {
+  "name": "Input",
+  "group": "Parts",
+  "sum": "An Input is a box to type in. What's typed goes straight into its value.",
+  "lines": [
+   "search is \"\"",
+   "",
+   "Input(search, hint: \"Search apps\") {drop}"
+  ],
+  "prev": "List",
+  "next": "Sheet",
+  "words": [
+   {
+    "word": "private",
+    "means": "Shows dots, not what's typed"
+   },
+   {
+    "word": "code",
+    "means": "A box to type Glide in"
+   }
+  ]
+ },
+ {
+  "name": "Sheet",
+  "group": "Parts",
+  "sum": "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.",
+  "lines": [
+   "Button(\"Rate it\") → Sheet {popup}",
+   "  Title(\"How was it?\")",
+   "  Button(\"Next\") {stay} → step is 2"
+  ],
+  "prev": "Input",
+  "next": "Style words",
+  "words": [
+   {
+    "word": "popup",
+    "means": "Opens in the middle instead of from the bottom"
+   },
+   {
+    "word": "stay",
+    "means": "On a Button inside: the Sheet stays open"
+   }
+  ]
+ },
+ {
+  "name": "Style words",
+  "group": "Looks",
+  "sum": "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.",
+  "lines": [
+   "Title(\"Hi\") {huge, teal}",
+   "Card {row, clear}",
+   "Button(\"Get\") {small, ghost, drop}"
+  ],
+  "prev": "Sheet",
+  "next": "Story and orb",
+  "words": [
+   {
+    "word": "drop",
+    "means": "One sharp corner on a Card, Button, Input, Badge or Sheet"
+   },
+   {
+    "word": "sticky",
+    "means": "Stays in view at the bottom while you scroll"
+   },
+   {
+    "word": "wide",
+    "means": "Shows only on a wide window"
+   },
+   {
+    "word": "animate: pop",
+    "means": "Appears with motion: fade, slide-up or pop"
+   }
+  ]
+ },
+ {
+  "name": "Story and orb",
+  "group": "Looks",
+  "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.",
+  "lines": [
+   "Card {teal, story}",
+   "  Title(\"Built with Glide\")",
+   "Card {purple, orb}",
+   "  Title(app.name)"
+  ],
+  "prev": "Style words",
+  "next": "Fonts, glow and motion",
+  "words": []
+ },
+ {
+  "name": "Fonts, glow and motion",
+  "group": "Looks",
+  "sum": "Lines at the top of app.glide set the look of the whole app: its fonts, how much it glows and how lively it moves.",
+  "lines": [
+   "headings: \"fonts/Display.woff2\"",
+   "glow: soft",
+   "motion: lively"
+  ],
+  "prev": "Story and orb",
+  "next": "Data()",
+  "words": []
+ },
+ {
+  "name": "Data()",
+  "group": "Data",
+  "sum": "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.",
+  "lines": [
+   "apps is Data(\"apps\", sort: rating)",
+   "latest is Data(\"comments\", sort: at, newest, first: 3)",
+   "words is Data(\"site_words\", by: id)"
+  ],
+  "prev": "Fonts, glow and motion",
+  "next": "Saving",
+  "words": []
+ },
+ {
+  "name": "Saving",
+  "group": "Data",
+  "sum": "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.",
+  "lines": [
+   "Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
+   "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
+  ],
+  "prev": "Data()",
+  "next": "Nav",
+  "words": []
+ },
+ {
+  "name": "Nav",
+  "group": "Going places",
+  "sum": "Nav is the app's menu: a bar at the bottom of a phone, or at the top of a website.",
+  "lines": [
+   "Nav(top, Start → /, Learn → /learn)",
+   "  Button(\"Get started\") → /learn"
+  ],
+  "prev": "Saving",
+  "next": "Screens and [ ]",
+  "words": []
+ },
+ {
+  "name": "Screens and [ ]",
+  "group": "Going places",
+  "sum": "→ /name goes to a screen. [ ] takes something along, and → back comes back.",
+  "lines": [
+   "Card → /detail[app]",
+   "Screen(Detail[app])",
+   "  Button(\"‹\") → back"
+  ],
+  "prev": "Nav",
+  "next": "Toast and Notify",
+  "words": []
+ },
+ {
+  "name": "Toast and Notify",
+  "group": "Actions and publishing",
+  "sum": "Toast shows a short message on the screen. Notify sends one to the phone, now or later.",
+  "lines": [
+   "Button(\"Save\") → Toast(\"Saved\")",
+   "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
+  ],
+  "prev": "Screens and [ ]",
+  "next": "Put it in Drop",
+  "words": []
+ },
+ {
+  "name": "Put it in Drop",
+  "group": "Actions and publishing",
+  "sum": "glide build makes the app ready to share. Put it in Drop and anyone can install it on their phone.",
+  "lines": [
+   "glide build"
+  ],
+  "prev": "Toast and Notify",
+  "next": "",
+  "words": []
+ }
 ]

@@ -1,5 +1,5 @@
--- Page 0, the front page: what Glide is, what you'll make, why it's different, then the journey.
--- Every phone on this page runs the same lines its code card shows.
+-- Page 0, the front page, laid out like the approved mockup (concepts/mockup): what Glide is, real apps, every screen,
+-- every phone, the code beside the app it makes, why Glide, Drop, Ray, then your turn.
 Screen(Home)
   -- The words stay still; the picture beside them fades through what's on this site.
   Card {row, clear}
@@ -25,97 +25,57 @@ Screen(Home)
         Title("New things every week.") {normal}
         Link("What's new", to: "/news")
 
-  -- Real apps made with Glide, straight from Drop, right under the headline. Drop's sample apps (example.app) stay out.
-  Card {row, clear}
-    Title("Real apps, made with Glide, in Drop now") {normal}
-    Link("See all", to: "/showcase")
-  List(each app in showcase if not app.url has "example.app", tiles)
-    Card {drop, tilt} → open[app]
-      Image(app.icon | "logo.png", about: app.name) {icon}
-      Title(app.name) {normal}
-      Text(app.tagline) {small, gray}
-  Card {row, drop}
-    Text("Your app could be here.") {gray}
-    Link("Put it in Drop", to: "/publish")
+  -- Real apps made with Glide, straight from Drop, in one card under the headline. Drop's sample apps (example.app) stay out.
+  Card {drop}
+    Card {row, clear}
+      Title("Real apps, made with Glide, in Drop now") {normal}
+      Link("See all", to: "/showcase")
+    List(each app in showcase if not app.url has "example.app", tiles)
+      Card {drop, tilt} → open[app]
+        Image(app.icon | "logo.png", about: app.name) {icon}
+        Title(app.name) {normal}
+        Text(app.tagline) {small, gray}
+    Card {row, clear}
+      Text("Your app could be here.") {small, gray}
+      Link("Put it in Drop", to: "/publish")
 
   -- One app on every screen: the same Water app on a computer, a tablet and a phone.
-  Title("One app, every screen.") {huge}
-  Text("The same few lines of Water on a computer, a tablet and a phone.") {gray}
-  Card {row, clear}
-    Card {clear}
-      Badge("Computer") {gray}
-      Card {drop}
-        Title("Water") {large}
-        Text("6 of 8 glasses today") {gray}
-        Meter(6, of: 8) {teal}
-        Button("I drank one") {small, drop}
-    Card {clear}
-      Badge("Tablet") {gray}
-      Card {drop}
-        Title("Water") {large}
-        Text("6 of 8 glasses today") {gray}
-        Meter(6, of: 8) {teal}
-        Button("I drank one") {small, drop}
-    Card {clear}
-      Badge("Phone") {gray}
-      Card {phone}
-        Title("Water") {large}
-        Text("6 of 8 glasses today") {gray}
-        Meter(6, of: 8) {teal}
-        Button("I drank one") {small, drop}
+  Card {drop}
+    Title("One app, every screen") {normal}
+    Text("The same few lines of Water on a computer, a tablet and a phone.") {small, gray}
+    Card {row, clear}
+      Card {clear}
+        Card {drop}
+          Title("Water") {large}
+          Text("6 of 8 glasses today") {gray}
+          Meter(6, of: 8) {teal}
+          Button("I drank one") {small, drop}
+        Text("Computer") {small, gray}
+      Card {clear}
+        Card {drop}
+          Title("Water") {large}
+          Text("6 of 8 glasses today") {gray}
+          Meter(6, of: 8) {teal}
+          Button("I drank one") {small, drop}
+        Text("Tablet") {small, gray}
+      Card {clear}
+        Card {drop}
+          Title("Water") {large}
+          Text("6 of 8 glasses today") {gray}
+          Meter(6, of: 8) {teal}
+          Button("I drank one") {small, drop}
+        Text("Phone") {small, gray}
 
-  -- Glide's big promise, told as a story that plays by itself: every app is a PWA, with nothing to set up.
-  -- The steps on the left light up with the phone on the right; tap a step's dot to jump.
+  -- Glide's big promise: every app installs from the web and works offline, with nothing to set up.
   Card {row, teal, drop}
     Card {clear}
       Badge("In every Glide app") {teal, drop}
       Title(site.pwaTitle.text | "Straight onto any phone.") {giant}
-      Text(site.pwaText.text | "Every app you make with Glide installs from the web and opens with no signal. Put it in Drop, the store for Glide apps, and people find it and install it in one tap. Or just share its link. You don't set any of it up: it comes with every app.") {gray}
-      Steps(pwaStep, "Find it in Drop", "Install", "Home screen", "Offline", "Every phone")
-      Text("This kind of app is called a PWA, a progressive web app: a website that installs like an app.") {small, gray}
-    Slides(every: 4, at: pwaStep)
-      Card {clear}
-        Card {phone}
-          Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
-        Text("People find your app in Drop, the store made for Glide apps. Or you share its link, and it opens straight away.") {gray}
-      Card {clear}
-        Card {phone}
-          Badge("Water, in Drop") {gray}
-          Card
-            Title("Install Water?") {large}
-            Text("It goes on your home screen, like any other app.") {gray}
-            Button("Install")
-            Button("Not now") {ghost}
-        Text("One tap on Install, in Drop or on the app's own page. On an iPhone it shows the two taps instead.") {gray}
-      Card {clear}
-        Card {phone}
-          Badge("Added to your home screen") {teal}
-          Card {row, clear}
-            Image("mascot/ray-wave.webp", about: "Another app's icon") {icon}
-            Image("logo.png", about: "Water's icon") {icon}
-            Image("brand/ray.svg", about: "Another app's icon") {icon}
-          Title("Water is in the middle.") {large}
-          Text("Right next to your other apps, ready with one tap.") {gray}
-        Text("Its icon sits with the rest, and it opens full screen, with no browser bars.") {gray}
-      Card {clear}
-        Card {phone}
-          Badge("No signal") {coral}
-          Title("Water") {huge}
-          Text("6 of 8 glasses today") {gray}
-          Meter(6, of: 8) {blue}
-          Button("I drank one")
-        Text("On a train or a plane, it still opens. It catches up when the phone is back online.") {gray}
-      Card {clear}
-        Card {phone}
-          Title("One app.") {huge}
-          Card {row, clear}
-            Badge("iPhone") {teal}
-            Badge("Android") {blue}
-            Badge("Tablet") {purple}
-            Badge("Computer") {coral}
-          Text("The same few lines, everywhere.") {gray}
-        Text("No separate iPhone and Android versions. You write it once.") {gray}
+      Text(site.pwaText.text | "Every app you make with Glide installs from the web and opens with no signal. Put it in Drop and people install it in one tap.") {gray}
+    Card {phone, tilt}
+      Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
 
+  -- The twelve lines beside the app they make: tap I drank one.
   Card {row, clear}
     Card {code}
       Badge("water.glide") {gray}
@@ -132,7 +92,7 @@ Screen(Home)
       Text("    Text(\"That's all eight. See you tomorrow.\") {gray}")
       Text("  Button(\"Start over\") {ghost} → glasses is 0 if not glasses is 0")
 
-    Card {phone, tilt, animate: slide-up}
+    Card {drop, animate: slide-up}
       Title("Water") {huge}
       Text(glasses " of 8 glasses today") {gray}
       Meter(glasses, of: 8) {blue}
@@ -142,28 +102,24 @@ Screen(Home)
         Text("That's all eight. See you tomorrow.") {gray}
       Button("Start over") {ghost} → glasses is 0 if not glasses is 0
 
-  Card {depth, drop}
-    Title(site.readTitle.text | "You just read your first Glide app.") {huge}
-    Text(site.readText.text | "Now build one. Go on, tap I drank one first: that phone is running those twelve lines.") {gray}
-    Button(site.startButton.text | "Build your first app") {drop} → /first
-
   -- The same twelve lines on an iPhone and an Android.
-  Title("The same app on an iPhone and an Android.") {huge}
-  Card {row, clear}
-    Card {clear}
-      Card {phone}
-        Badge("iPhone") {gray}
-        Title("Water") {huge}
-        Text("6 of 8 glasses today") {gray}
-        Meter(6, of: 8) {blue}
-        Button("I drank one")
-    Card {clear}
-      Card {phone}
-        Badge("Android") {gray}
-        Title("Water") {huge}
-        Text("6 of 8 glasses today") {gray}
-        Meter(6, of: 8) {blue}
-        Button("I drank one")
+  Card {clear}
+    Title("The same twelve lines on an iPhone and an Android") {normal}
+    Card {row, clear}
+      Card {clear}
+        Card {drop}
+          Title("Water") {large}
+          Text("6 of 8 glasses today") {gray}
+          Meter(6, of: 8) {blue}
+          Button("I drank one")
+        Text("iPhone") {small, gray}
+      Card {clear}
+        Card {drop}
+          Title("Water") {large}
+          Text("6 of 8 glasses today") {gray}
+          Meter(6, of: 8) {blue}
+          Button("I drank one")
+        Text("Android") {small, gray}
 
   -- Why Glide, in three tabs: pick one and its three reasons show.
   Title("Why Glide?") {huge}
@@ -200,31 +156,6 @@ Screen(Home)
       Text("Four lines, running as you type.") {gray}
   Text("Glide's mission is simple: everybody a developer.") {bold}
 
-  Title(site.wordTitle.text | "Change one word.") {huge} if not site.wordPart.hidden
-  Text(site.wordText.text | "Pick a color. The last line changes, and so does the button it makes.") {gray} if not site.wordPart.hidden
-  Choice(shade, Teal, Blue, Purple, Coral) if not site.wordPart.hidden
-  Card {row, clear} if not site.wordPart.hidden
-    Card {code}
-      Badge("drop.glide") {gray}
-      Text("Screen(Store)")
-      Text("  Title(\"Drop\") {huge}")
-      Text("  Text(\"Apps made by people, checked by people.\") {gray}")
-      Text("  Stars(4.8)")
-      Text("  Text(\"Free, and it works offline.\") {small, gray}")
-      Text("  Button(\"Get the app\") {teal}") if shade is "Teal"
-      Text("  Button(\"Get the app\") {blue}") if shade is "Blue"
-      Text("  Button(\"Get the app\") {purple}") if shade is "Purple"
-      Text("  Button(\"Get the app\") {coral}") if shade is "Coral"
-    Card {phone}
-      Title("Drop") {huge}
-      Text("Apps made by people, checked by people.") {gray}
-      Stars(4.8)
-      Text("Free, and it works offline.") {small, gray}
-      Button("Get the app") {teal} if shade is "Teal"
-      Button("Get the app") {blue} if shade is "Blue"
-      Button("Get the app") {purple} if shade is "Purple"
-      Button("Get the app") {coral} if shade is "Coral"
-
   Title(site.builtTitle.text | "Built with Glide.") {huge} if not site.builtPart.hidden
   Text(site.builtText.text | "Drop is an app store for Glide apps, and every screen of it is a Glide file, written the same way as the lines on this page.") {gray} if not site.builtPart.hidden
   -- A glowing story about Drop beside a picture of it, like Drop's own App of the day.
@@ -247,20 +178,15 @@ Screen(Home)
   Title(site.rayTitle.text | "Meet Ray.") {huge}
   Card {row, clear}
     Card {teal, orb, drop}
-      Image("mascot/ray-wave.webp", about: "Ray, Glide's manta ray, waving hello") {whole}
+      Image("mascot/ray-wave.webp", about: "Ray, Glide's manta ray, waving hello") {whole, small}
     Card {clear}
       Title("Mantas don't flap. They glide.") {large}
       Text(site.rayText.text | "Ray is Glide's manta ray, and writing an app should feel the way Ray swims: calm, smooth, no thrashing about. You'll meet Ray on these pages, cheering when your app runs.") {gray}
 
-  Title(site.turnTitle.text | "Your turn.") {huge}
-  Text(site.turnText.text | "Your first app is four lines, typed by you, running as you type them.") {gray}
-  Card {row, clear}
-    Card {clear}
-      Image(site.turnPicture.picture | "shots/first-app.jpg", about: "The first page of the guide: four lines of Glide typed in, a phone running them, and Ray cheering")
-    Card {clear}
-      Title("No course first.") {large}
-      Text("Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
-      Button("Start learning") {drop} → /learn
+  Card {orb, drop}
+    Title(site.turnTitle.text | "Your turn.") {huge}
+    Text(site.turnText.text | "Your first app is four lines, typed by you, running as you type them.") {gray}
+    Button("Start learning") {drop} → /learn
 
   Divider
   Card {row, clear}

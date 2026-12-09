@@ -41,6 +41,12 @@ Screen(Docs)
         Card {code}
           List(each line in d.lines)
             Text(line)
+        Title("Style words") {large} if d.words.count
+        Card {drop} if d.words.count
+          List(each w in d.words)
+            Card {row, clear}
+              Badge(w.word) {teal, drop}
+              Text(w.means) {gray}
         Card {row, clear}
           Button("‹ " d.prev) {ghost, drop} → docPage is d.prev  if d.prev
           Button(d.next " ›") {drop} → docPage is d.next  if d.next

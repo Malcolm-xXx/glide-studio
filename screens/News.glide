@@ -8,7 +8,7 @@ Screen(News)
   List(each p in news if p.top) if news.count
     Card {row, clear}
       Card {teal, orb, drop}
-        Image(p.picture | "mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+        Image(p.picture | "mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
       Card {clear}
         Text(p.date) {small, bold, teal}
         Title(p.title) {huge}
@@ -39,7 +39,7 @@ Screen(News)
   -- The newest post, told big.
   Card {row, clear} if not news.count
     Card {teal, orb, drop}
-      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
+      Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
     Card {clear}
       Text("December 6") {gray}
       Title("Every part, on one page.") {huge}

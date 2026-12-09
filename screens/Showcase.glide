@@ -44,7 +44,7 @@ Screen(Showcase)
 
   Card {row, clear}
     Card {teal, orb, drop}
-      Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole}
+      Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole, small}
     Card {clear}
       Title("Your app could be next.") {huge}
       Text("Write it in Glide, put it online, and send its link to Drop.") {gray}
