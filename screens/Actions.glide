@@ -68,6 +68,11 @@ Screen(Actions, in: Learn)
         Text("→ Add(\"notes\", text: note)")
       Text("From lesson 5.") {small, gray}
     Card
+      Title("Keep an app") {normal}
+      Card {code}
+        Text("→ install[app]")
+      Text("Adds it to installed, remembered on the phone, and opens its own site, where it offers to go on the home screen.") {small, gray}
+    Card
       Title("Send a notification") {normal}
       Card {code}
         Text("→ Notify(\"Water\", \"Time for a glass\")")

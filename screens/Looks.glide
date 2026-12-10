@@ -65,9 +65,67 @@ Screen(Looks, in: Learn)
         Text("Card {clear}")
         Text("  Title(\"No box\") {large}")
       Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
+    Card
+      Card {row, clear}
+        Card
+          Text("Left") {bold}
+        Card
+          Text("Right") {bold}
+      Card {code}
+        Text("Card {row, clear}")
+        Text("  Card")
+        Text("  Card")
+      Text("Cards inside a {row} Card sit side by side, all the same width, and stack on a phone.") {gray}
+    Card
+      Title("Stays in view") {large}
+      Text("{sticky} keeps a part at the bottom of the screen while the page scrolls under it, like an Install button.") {gray}
+      Card {code}
+        Text("Button(\"Install\") {sticky}")
+    Card
+      Title("Small tiles") {large}
+      Text("tiles puts a list's Cards side by side as small tiles. On a Choice, {tiles} makes a grid instead of a row of pills.") {gray}
+      Card {code}
+        Text("List(each app in apps, tiles)")
+        Text("Choice(kind, Games, Tools, Health) {tiles}")
+    Card
+      Title("A menu beside the page") {large}
+      Text("{side} keeps its first Card as a narrow menu beside the rest on a wide window, and on top on a phone. The Docs page is made with it.") {gray}
+      Card {code}
+        Text("Card {side}")
+        Text("  Card")
+        Text("    Link(\"Button\", to: \"/docs\")")
+        Text("  Card")
+        Text("    Title(\"Button\") {huge}")
+
+  Title("Pictures") {huge}
+  Text("A picture fills its box by default. These words change how it sits.") {gray}
+  Card {row, clear}
+    Card
+      Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole, small}
+      Card {code}
+        Text("Image(\"ray.webp\", about: \"Ray\") {whole, small}")
+      Text("{whole} shows all of the picture, uncropped. A see-through picture stays see-through, with no box behind it, and a size word scales it.") {gray}
+    Card
+      Image("logo.png", about: "Glide's logo") {round}
+      Card {code}
+        Text("Image(me.picture) {round}")
+      Text("{round} makes a circle with a thin ring, like a profile photo.") {gray}
+  Card {row, clear}
+    Card
+      Card {phone, small}
+        Image("shots/store-app.jpg", about: "An app's page in Drop")
+      Card {code}
+        Text("Card {phone}")
+        Text("  Image(\"shots/home.jpg\")")
+      Text("{phone} is a phone frame. With just a picture in it, it's a screenshot on a phone.") {gray}
+    Card
+      Card {code}
+        Text("Card {code}")
+        Text("  Text(\"glide run\")")
+      Text("{code} shows lines of Glide, numbered and colored, like the boxes on this page.") {gray}
 
   Title("Shapes and special cards") {huge}
-  Text("Nine more words for a look of your own.") {gray}
+  Text("More words for a look of your own.") {gray}
   Card {row, clear}
     Card {drop}
       Title("drop") {large}
@@ -143,6 +201,16 @@ Screen(Looks, in: Learn)
       Text("A name's first letters in a round badge, each person in their own color. Screen readers skip it.") {gray}
       Card {code}
         Text("Badge(c.name) {initials}")
+    Card
+      Title("sign") {large}
+      Card {clear}
+        Badge("How it works") {sign}
+        Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole}
+      Text("A cardboard sign, tilted a little. With a {whole} picture under it, the picture holds the sign up.") {gray}
+      Card {code}
+        Text("Card {clear}")
+        Text("  Badge(\"How it works\") {sign}")
+        Text("  Image(\"ray.webp\", about: \"Ray\") {whole}")
     Card
       Title("Rating bars") {large}
       Text("A Meter in a {row} Card fills the room beside its label, and rows of them sit close together. Five make rating bars.") {gray}

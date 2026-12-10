@@ -80,6 +80,20 @@ Screen(Screens, in: Learn)
         Card {code}
           Text("welcome: Welcome")
         Text("In app.glide. Screen(Welcome) opens the first time only, without the Nav. After that, the app opens on its first screen.") {gray}
+    Card {flip}
+      Card
+        Title("A tab only sometimes") {large}
+        Text("Hide a tab until it's ready.") {gray}
+      Card
+        Card {code}
+          Text("Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden)")
+        Text("if at the end of a link hides it while that's false. This site hides a page from its menu this way.") {gray}
+    Card {flip}
+      Card
+        Title("Icons from words") {large}
+        Text("You never pick an icon.") {gray}
+      Card
+        Text("Home or Start, Discover, Today, My Apps, Profile, Search, Saved, Alerts, Settings, Cart, Chat, Top or Ratings, New, Calendar, Ads, History or Log, Overview, Team or Builders, Reported, Queue or Review, Learn, Docs, Guide or Help. Website, site, web, blog and pages get a globe.") {small, gray}
 
   Card {row, clear}
     Card {teal}

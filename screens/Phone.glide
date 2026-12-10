@@ -39,6 +39,12 @@ Screen(Phone, in: Learn)
       Title("On iPhone") {normal}
       Text("Tap Share, then Add to Home Screen. Your app shows these two steps by itself.") {gray}
 
+  Card {row, clear}
+    Card {code}
+      Text("glide publish")
+    Card {clear}
+      Text("Will send your app to Drop, Glide's store, in one command. Drop isn't open to it yet; lesson 10 shows the way in today.") {gray}
+
   Title("Now try it with no signal.") {huge}
   Card {row, clear}
     Card {teal}

@@ -57,6 +57,19 @@ Screen(Publish, in: Learn)
       Card {code}
         Text("public/screenshots/1.png")
 
+  Title("Two more things") {huge}
+  Card {row, clear}
+    Card
+      Title("It offers to install") {normal}
+      Text("Every app asks once, politely, to go on the home screen: a button on Android and computers, the two Share steps on an iPhone. To turn it off:") {gray}
+      Card {code}
+        Text("install: off")
+    Card
+      Title("Or make it a website") {normal}
+      Text("A top bar with your icon and name, wider pages, bigger headlines, and parts that glide in as you scroll. A picture straight on a page becomes a wide banner. This site is made that way.") {gray}
+      Card {code}
+        Text("layout: site")
+
   -- The wall: the real apps in Drop right now, read live from the store (sample apps left out).
   Title("They're already in Drop") {huge}
   Text("Real apps made with Glide, on people's phones today. Tap one to try it. Yours goes here next.") {gray}

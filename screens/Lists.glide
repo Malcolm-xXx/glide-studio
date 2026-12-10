@@ -135,6 +135,27 @@ Screen(Lists, in: Learn)
       Card {code}
         Text("Button(\"Delete\") → Delete(\"notes\", note.id)")
   Text("Who may read or write a table is decided by the table's own rules in Supabase, not by the app, so nobody can get around them.") {gray}
+  Text("When a table refuses, the reason it gives shows in a Toast in its own words. A screen showing one row, like a snack's page, changes with it after a Change.") {gray}
+
+  Title("A bit further") {huge}
+  Card {row, clear}
+    Card
+      Title("Rows by name") {large}
+      Text("by: names each row by a column, so you can pick one straight out: site.hello.text is the row whose id is hello. After | goes what to show if the table can't be read. This site keeps its own words this way.") {gray}
+      Card {code}
+        Text("site is Data(\"site_words\", by: id)")
+        Text("Title(site.hello.text | \"Hello\")")
+    Card
+      Title("Ask your own function") {large}
+      Text("Ask runs a Supabase function as whoever is signed in and keeps its answer. If it answers with an error, the words show in a Toast. Tables are read again after it.") {gray}
+      Card {code}
+        Text("Button(\"Fill in\") → site is Ask(\"read-manifest\", link: link)")
+    Card
+      Title("Signed in, and staying in") {large}
+      Text("sendCode emails a code and signIn checks it. A sign-in that runs out is renewed by itself, once, so people aren't thrown out halfway.") {gray}
+      Card {code}
+        Text("Button(\"Email me a code\") → sendCode[email]")
+        Text("Button(\"Sign in\") → signIn[code]")
 
   Card {row, clear}
     Card {teal}

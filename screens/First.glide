@@ -48,6 +48,24 @@ Screen(First, in: Learn)
 
   Text("Stuck? A mistake shows under the phone in plain English, and the last working app stays put until you fix it.") {gray}
 
+  Title("Three small things") {huge}
+  Card {row, clear}
+    Card
+      Title("Notes") {normal}
+      Card {code}
+        Text("-- the water counter")
+      Text("A line starting with -- is a note for you. The app skips it.") {small, gray}
+    Card
+      Title("An easy arrow") {normal}
+      Card {code}
+        Text("Button(\"Wave\") -> waves is waves + 1")
+      Text("-> reads the same as →, for keyboards without it.") {small, gray}
+    Card
+      Title("Words and values together") {normal}
+      Card {code}
+        Text("Text(\"You waved \" waves \" times\")")
+      Text("Put them side by side and they join. No + needed.") {small, gray}
+
   Title("Next: put it on your phone.") {huge}
   Text("What you just typed is a real app. Lesson 2 shows how it gets onto a home screen and works with no signal.") {gray}
   Divider
