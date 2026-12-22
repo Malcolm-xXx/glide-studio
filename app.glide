@@ -20,7 +20,7 @@ showcase is Data("apps", sort: topRank)
 
 -- Docs: the reference pages (in a file), the one being read, and what's typed in the Docs search.
 docs is Data("lists/docs.json")
-docPage is "Run an app"
+docPage is "Install Glide"
 docSearch is ""
 
 -- The water app on Page 0 runs on this.

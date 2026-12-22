@@ -34,10 +34,20 @@ Screen(Docs)
         Card {teal, drop}
           Text("What's the point?") {bold}
           Text(d.sum)
-        Title("Example") {large}
+        -- Install Glide has steps before its lines, and what happens after them.
+        Title("Do this first") {large} if d.steps.count
+        List(each s in d.steps)
+          Card {drop}
+            Text(s)
+        Title("Example") {large} if not d.steps.count
+        Title("Type these") {large} if d.steps.count
         Card {code}
           List(each line in d.lines)
             Text(line)
+        Title("Then") {large} if d.after.count
+        List(each s in d.after)
+          Card {drop}
+            Text(s)
         Title("Style words") {large} if d.words.count
         Card {drop} if d.words.count
           Card {row, clear}

@@ -1,5 +1,29 @@
 [
  {
+  "name": "Install Glide",
+  "group": "Get started",
+  "sum": "Four short lines make your first app and open it. You need a computer and Node, which is free.",
+  "steps": [
+   "Get Node from nodejs.org, version 20 or newer. Pick the one marked LTS and install it like any other program.",
+   "Open the terminal, the window where you type commands. On a Mac it is called Terminal. On Windows it is called Command Prompt.",
+   "Type the lines below one at a time, and press Enter after each. my-app is your app's name, so change it if you like."
+  ],
+  "lines": [
+   "npm create glide my-app",
+   "cd my-app",
+   "npm install",
+   "npm run dev"
+  ],
+  "after": [
+   "The last line shows an address, like http://localhost:5180. Open it in your browser and your app is there.",
+   "Open the my-app folder in any text editor, change a line in screens/Home.glide and save. The page changes by itself.",
+   "These pages say glide run and glide build. In your app's folder, type npm run dev and npm run build. They do the same."
+  ],
+  "prev": "",
+  "next": "Run an app",
+  "words": []
+ },
+ {
   "name": "Run an app",
   "group": "Get started",
   "sum": "An app is a folder with an app.glide file in it. glide run shows it as you type, and glide build gets it ready to share.",
@@ -7,7 +31,7 @@
    "glide run .",
    "glide build"
   ],
-  "prev": "",
+  "prev": "Install Glide",
   "next": "Your first app",
   "words": []
  },
