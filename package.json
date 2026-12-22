@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "node ../Glide/packages/cli/bin/glide.mjs run",
     "build": "node ../Glide/packages/cli/bin/glide.mjs build",
-    "preview": "node ../Glide/packages/cli/bin/glide.mjs preview"
+    "preview": "node ../Glide/packages/cli/bin/glide.mjs preview",
+    "deploy": "npm run build && npx wrangler@4 pages deploy dist --project-name glide-studio --branch main"
   }
 }
