@@ -55,7 +55,7 @@ Screen(Screens, in: Learn)
         Card {code}
           Text("Nav(top, Start → /, Learn → /learn)")
           Text("  Button(\"Get started\") → /learn")
-        Text("Put one Button on the line below a top Nav. It sits at the end of the bar on every page.") {gray}
+        Text("Put one Button on the line below a top Nav. It sits at the end of the bar on every page. On a website seen on a phone, the links get their own row under it.") {gray}
     Card {flip}
       Card
         Title("Go somewhere") {large}
