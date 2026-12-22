@@ -93,7 +93,7 @@ Screen(Screens, in: Learn)
         Title("Icons from words") {large}
         Text("You never pick an icon.") {gray}
       Card
-        Text("Home or Start, Discover, Today, My Apps, Profile, Search, Saved, Alerts, Settings, Cart, Chat, Top or Ratings, New, Calendar, Ads, History or Log, Overview, Team or Builders, Reported, Queue or Review, Learn, Docs, Guide or Help. Website, site, web, blog and pages get a globe.") {small, gray}
+        Text("Home or Start, Discover, Today, My Apps, Profile, Search, Saved, Alerts, Settings, Cart, Chat or Comments, Top or Ratings, New, Calendar, Ads, History or Log, Overview, Team or Builders, Reported, Queue or Review, Learn, Docs, Guide or Help. Website, site, web, blog and pages get a globe.") {small, gray}
 
   Card {row, clear}
     Card {teal}

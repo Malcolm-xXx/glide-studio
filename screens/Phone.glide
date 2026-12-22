@@ -43,7 +43,7 @@ Screen(Phone, in: Learn)
     Card {code}
       Text("glide publish")
     Card {clear}
-      Text("Will send your app to Drop, Glide's store, in one command. Drop isn't open to it yet; lesson 10 shows the way in today.") {gray}
+      Text("Tells you the three steps to put your app in Drop, the store for Glide apps. Lesson 10 walks you through them.") {gray}
 
   Title("Now try it with no signal.") {huge}
   Card {row, clear}

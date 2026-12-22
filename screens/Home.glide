@@ -179,6 +179,7 @@ Screen(Home)
   Card {row, clear}
     Text("Glide Studio") {bold}
     Text(site.footerText.text | "Every page of this site is written in Glide, the same way as the apps on it.") {gray, small}
+    Link("hello@glidelang.dev", to: "mailto:hello@glidelang.dev")
   -- Socials: each says Coming soon until its link is added.
   Card {row, clear}
     Link("X (Twitter)", to: site.linkX.text) if not site.linkX.hidden
