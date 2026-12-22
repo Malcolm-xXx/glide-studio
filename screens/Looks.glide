@@ -89,7 +89,7 @@ Screen(Looks, in: Learn)
         Text("Choice(kind, Games, Tools, Health) {tiles}")
     Card
       Title("A menu beside the page") {large}
-      Text("{side} keeps its first Card as a narrow menu beside the rest on a wide window, and on top on a phone. The Docs page is made with it.") {gray}
+      Text("{side} keeps its first Card as a narrow menu beside the rest on a wide window. On a phone it slides in from the side when you tap Menu. The Docs page is made with it.") {gray}
       Card {code}
         Text("Card {side}")
         Text("  Card")
