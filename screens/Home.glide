@@ -1,4 +1,4 @@
--- Page 0, the front page, laid out like the approved mockup (concepts/mockup): what Glide is, real apps, every screen,
+-- Page 0, the front page: what Glide is, real apps, every screen,
 -- every phone, the code beside the app it makes, why Glide, Drop, Ray, then your turn.
 Screen(Home)
   -- The words stay still; the picture beside them fades through what's on this site.

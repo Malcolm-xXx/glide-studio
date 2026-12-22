@@ -10,10 +10,10 @@ layout: site
 supabase: "https://wbjzffycjdpsxbgmiflq.supabase.co"
 supabaseKey: "sb_publishable__7qn2xxu3hMFNeexPrKlqg_NO-ToyGE"
 
--- The site's words, pictures, links and switches, changed in Drop Admin → Website.
+-- The site's words, pictures, links and switches come from a table, so they can change without a new build.
 -- Every place that reads it keeps its own words after |, for anything left empty or when there's no connection.
 site is Data("site_words", by: id)
--- What's new: the posts written in Drop Admin → Website, newest first.
+-- What's new: the posts, newest first.
 news is Data("news", sort: at, newest)
 -- The apps live in Drop, best first, for the Showcase.
 showcase is Data("apps", sort: topRank)

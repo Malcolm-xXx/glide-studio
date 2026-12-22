@@ -1,10 +1,10 @@
 -- What's new: Glide's news, newest first. Each post is one new thing Glide can do, said plainly, with the line that does it.
--- Only Glide and the public Drop store go here; nothing about running the store behind the scenes.
+-- Only Glide and the public Drop store go here; nothing else.
 Screen(News)
   Title(site.newsTitle.text | "What's new in Glide.") {giant}
   Text(site.newsText.text | "Every new thing Glide learns, newest first, with the line that does it.") {gray}
 
-  -- The posts written in Drop Admin → Website, newest first.
+  -- The posts, newest first.
   List(each p in news if p.top) if news.count
     Card {row, clear}
       Card {teal, orb, drop}
