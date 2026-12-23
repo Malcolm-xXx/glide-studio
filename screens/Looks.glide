@@ -124,7 +124,7 @@ Screen(Looks, in: Learn)
       Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole, small}
       Card {code}
         Text("Image(\"ray.webp\", about: \"Ray\") {whole, small}")
-      Text("{whole} shows all of the picture, uncropped. A see-through picture stays see-through, with no box behind it, and a size word scales it.") {gray}
+      Text("{whole} shows all of the picture, uncropped. A see-through picture stays see-through, with no box behind it, and a size word scales it. In a List with tiles, tall phone screenshots sit side by side at their full shape.") {gray}
     Card
       Image("logo.png", about: "Glide's logo") {round}
       Card {code}
