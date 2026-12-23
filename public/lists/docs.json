@@ -75,6 +75,23 @@
    "Card if category is \"All\" or app.category is category"
   ],
   "prev": "Values that change",
+  "next": "Values that work themselves out",
+  "words": []
+ },
+ {
+  "name": "Values that work themselves out",
+  "group": "The language",
+  "sum": "Write a name, then if, then a question. Glide keeps the answer up to date for you, so you never set it yourself. Handy when you'd write the same if more than once.",
+  "lines": [
+   "glasses is 0",
+   "full if glasses is 8",
+   "",
+   "Screen(Home)",
+   "  Title(glasses \" glasses today\") {huge}",
+   "  Text(\"Well done, that's your water for today!\") if full",
+   "  Button(\"Drink one\") → glasses is glasses + 1 if not full"
+  ],
+  "prev": "if, and, or",
   "next": "Screen",
   "words": []
  },
@@ -86,7 +103,7 @@
    "Screen(Saved)",
    "  Title(\"Saved\") {huge}"
   ],
-  "prev": "if, and, or",
+  "prev": "Values that work themselves out",
   "next": "Card",
   "words": []
  },
@@ -133,6 +150,10 @@
    {
     "word": "code",
     "means": "Numbered lines of Glide"
+   },
+   {
+    "word": "board: 3",
+    "means": "Equal squares, 3 across, for a game or a keypad"
    }
   ]
  },
@@ -277,7 +298,7 @@
    "Button(\"Get\") {small, ghost, drop}"
   ],
   "prev": "Sheet",
-  "next": "Story and orb",
+  "next": "Board",
   "words": [
    {
     "word": "drop",
@@ -298,6 +319,29 @@
   ]
  },
  {
+  "name": "Board",
+  "group": "Looks",
+  "sum": "board turns a Card into equal squares, for a game or a keypad. The number says how many go across, from 2 to 20, and it stays that way on a phone and on a computer.",
+  "lines": [
+   "picked is \"nothing yet\"",
+   "",
+   "Screen(Home)",
+   "  Title(\"You picked \" picked) {huge}",
+   "  Card {board: 2}",
+   "    Card {coral} → picked is \"red\"",
+   "      Title(\"Red\")",
+   "    Card {blue} → picked is \"blue\"",
+   "      Title(\"Blue\")",
+   "    Card {green} → picked is \"green\"",
+   "      Title(\"Green\")",
+   "    Card {amber} → picked is \"yellow\"",
+   "      Title(\"Yellow\")"
+  ],
+  "prev": "Style words",
+  "next": "Story and orb",
+  "words": []
+ },
+ {
   "name": "Story and orb",
   "group": "Looks",
   "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.",
@@ -307,7 +351,7 @@
    "Card {purple, orb}",
    "  Title(app.name)"
   ],
-  "prev": "Style words",
+  "prev": "Board",
   "next": "Fonts, glow and motion",
   "words": []
  },

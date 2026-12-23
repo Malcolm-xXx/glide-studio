@@ -66,6 +66,26 @@ Screen(Looks, in: Learn)
         Text("  Title(\"No box\") {large}")
       Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
     Card
+      Card {board: 3}
+        Card {coral} → boardPick is "Coral"
+          Text("1") {bold}
+        Card {amber} → boardPick is "Amber"
+          Text("2") {bold}
+        Card {green} → boardPick is "Green"
+          Text("3") {bold}
+        Card {teal} → boardPick is "Teal"
+          Text("4") {bold}
+        Card {blue} → boardPick is "Blue"
+          Text("5") {bold}
+        Card {purple} → boardPick is "Purple"
+          Text("6") {bold}
+      Text("You tapped " boardPick) {bold} if boardPick is not ""
+      Card {code}
+        Text("Card {board: 3}")
+        Text("  Card {coral}")
+        Text("    Text(\"1\") {bold}")
+      Text("{board: 3} makes equal squares, 3 across, for a game or a keypad. Tap one.") {gray}
+    Card
       Card {row, clear}
         Card
           Text("Left") {bold}

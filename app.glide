@@ -37,6 +37,7 @@ demoStars is 4
 demoLevel is 60
 -- The size and color tried on lesson 4.
 lookSize is "Large"
+boardPick is ""
 lookColor is "Teal"
 -- Lesson 5: a short list of snacks, kept in a file, and which ones the phone shows.
 snacks is Data("lists/snacks.json")

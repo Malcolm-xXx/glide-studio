@@ -39,6 +39,11 @@ Screen(Actions, in: Learn)
       Card {code}
         Text("→ count is count + 1")
     Card
+      Title("Keep an answer") {normal}
+      Card {code}
+        Text("encore if claps is 5")
+      Text("A name, then if: it's true while claps is 5, and you never change it yourself. Put it above your Screen, then write if encore wherever you need it.") {small, gray}
+    Card
       Title("Show a message") {normal}
       Card {code}
         Text("→ Toast(\"Saved\")")
