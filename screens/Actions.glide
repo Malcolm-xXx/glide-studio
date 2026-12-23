@@ -103,6 +103,11 @@ Screen(Actions, in: Learn)
         Text("→ install[app]")
       Text("Adds it to installed, remembered on the phone, and opens its own site, where it offers to go on the home screen.") {small, gray}
     Card
+      Title("Show how to install it again") {normal}
+      Card {code}
+        Text("Button(\"Finish installing\") → guide[app] if unfinished has app")
+      Text("unfinished is the apps that aren't on the home screen yet. guide brings back the steps, for someone who said I'll do it later.") {small, gray}
+    Card
       Title("Send a notification") {normal}
       Card {code}
         Text("→ Notify(\"Water\", \"Time for a glass\")")
