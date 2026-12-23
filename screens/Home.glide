@@ -147,12 +147,12 @@ Screen(Home)
   -- A glowing story about Drop beside a picture of it, like Drop's own App of the day.
   Card {columns, clear} if not site.builtPart.hidden
     Card {teal, story, orb, drop, animate: pop} → /showcase
-      Image("logo.png", about: "Glide") {icon}
+      Image("brand/drop.png", about: "Drop") {icon}
       Text("Drop") {small, bold}
       Title("A real store, front to back.")
       Text("App of the day, what's new this week, and what everyone is installing. The first screen people open is fifty lines of Glide.") {gray}
       Card {row, clear}
-        Image("logo.png", about: "Drop") {icon, small}
+        Image("brand/drop.png", about: "Drop") {icon, small}
         Text("Drop") {bold}
         Text("The store for Glide apps") {small, gray}
         Button("See") {small, drop} → /showcase
