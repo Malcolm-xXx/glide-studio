@@ -1,0 +1,45 @@
+name: Website
+
+# Puts the newest version online after every push.
+# It needs two secrets in this project's settings: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: website
+
+jobs:
+  upload:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: glide-studio
+          persist-credentials: false
+      # Glide sits in the folder next to it, the same as on a computer.
+      - uses: actions/checkout@v4
+        with:
+          repository: Malcolm-xXx/Glide
+          path: Glide
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+        working-directory: Glide
+      - run: npm run build
+        working-directory: glide-studio
+      - run: test -f dist/index.html
+        working-directory: glide-studio
+      - name: Upload
+        working-directory: glide-studio
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: "false"
+        run: npx -y wrangler@4 pages deploy dist --project-name glide-studio --branch main
