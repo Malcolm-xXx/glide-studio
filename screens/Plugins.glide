@@ -36,7 +36,7 @@ Screen(Plugins, in: Learn)
       Button("Throw confetti") → Confetti
     Card {code}
       Badge("In the terminal") {gray}
-      Text("glide add confetti")
+      Text("npx glide add confetti")
       Text("")
       Badge("screens/Home.glide") {gray}
       Text("Button(\"I did it\") → Confetti")
@@ -48,7 +48,7 @@ Screen(Plugins, in: Learn)
       Badge("confetti") {coral}
       Title("A moment worth cheering.") {normal}
       Text("Colored paper across the screen, for a few seconds.") {gray}
-      Text("Add it: glide add confetti") {small, gray}
+      Text("Add it: npx glide add confetti") {small, gray}
       Card {code}
         Text("→ Confetti")
       Button("Try it") {ghost} → Confetti
@@ -56,7 +56,7 @@ Screen(Plugins, in: Learn)
       Badge("share") {blue}
       Title("Send it to a friend.") {normal}
       Text("The phone's own share sheet. On a computer, it copies instead.") {gray}
-      Text("Add it: glide add share") {small, gray}
+      Text("Add it: npx glide add share") {small, gray}
       Card {code}
         Text("→ Share(\"words\", \"link\")")
       Button("Try it") {ghost} → Share("I'm learning to make apps in plain English with Glide.")
@@ -64,7 +64,7 @@ Screen(Plugins, in: Learn)
       Badge("cards") {purple}
       Title("Cards, ready to use.") {normal}
       Text("A number, a quote and a tip, made in plain Glide.") {gray}
-      Text("Add it: glide add cards") {small, gray}
+      Text("Add it: npx glide add cards") {small, gray}
       Card {code}
         Text("Stat(10, \"lessons\")")
       Stat(10, "lessons")
@@ -78,7 +78,7 @@ Screen(Plugins, in: Learn)
       Title("Some use JavaScript.") {normal}
       Text("For things plain Glide can't do yet, like confetti. That code runs in your app, so only add plugins you trust.") {gray}
     Card
-      Title("glide add on its own lists them.") {normal}
+      Title("npx glide add on its own lists them.") {normal}
       Text("Every plugin says what it does and how to use it, right after you add it.") {gray}
   Card {depth}
     Badge("Coming to Glide") {gray}
@@ -93,5 +93,5 @@ Screen(Plugins, in: Learn)
     Title("Stuck? Try these.") {large}
     Text("A part's name starts with a capital letter, like Weather. What it takes start with a small letter, like city.") {gray}
     Text("Give a part as many values as it takes, in the same order. The words under the phone say which one is missing.") {gray}
-    Text("glide add works inside your app's folder, the one with app.glide in it.") {gray}
+    Text("npx glide add works inside your app's folder, the one with app.glide in it.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

@@ -3,26 +3,28 @@ Screen(Phone, in: Learn)
   Text("Lesson 2 of 10: On your phone") {gray}
   Meter(2, of: 10) {teal}
   Title(site.phoneTitle.text | "Put it on your phone.") {giant}
-  Text(site.phoneText.text | "The app you typed in lesson 1 can live on your home screen and open with no signal. Here's the whole trip, in four commands.") {gray}
+  Text(site.phoneText.text | "The app you typed in lesson 1 can live on your home screen and open with no signal. Here's the whole trip, in four steps.") {gray}
 
   Title("1. Make the app") {huge}
   Card {row, clear}
     Card {code}
-      Text("glide create water")
+      Text("npm create glide water")
+      Text("cd water")
+      Text("npm install")
     Card {clear}
-      Text("Makes a folder called water with your app inside: app.glide for its name and icon, and a screens folder for its screens.") {gray}
+      Text("You need Node first, which is free, from nodejs.org. Then type these one at a time. They make a folder called water with your app inside: app.glide for its name and icon, and a screens folder for its screens.") {gray}
 
   Title("2. Watch it as you work") {huge}
   Card {row, clear}
     Card {code}
-      Text("glide run")
+      Text("npm run dev")
     Card {clear}
       Text("Opens your app in the browser. Every time you save, it updates by itself, and any mistake shows on the page in plain English.") {gray}
 
   Title("3. Finish it") {huge}
   Card {row, clear}
     Card {code}
-      Text("glide build")
+      Text("npm run build")
     Card {clear}
       Text("Makes the finished app: tiny, with its icon, and everything a phone needs to install it and run it offline. You don't set any of that up.") {gray}
 
@@ -41,7 +43,7 @@ Screen(Phone, in: Learn)
 
   Card {row, clear}
     Card {code}
-      Text("glide publish")
+      Text("npx glide publish")
     Card {clear}
       Text("Tells you the three steps to put your app in Drop, the store for Glide apps. Lesson 10 walks you through them.") {gray}
 

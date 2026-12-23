@@ -11,7 +11,7 @@ Screen(Publish, in: Learn)
       Title("Build it.") {large}
       Text("One command turns your app into the finished one: small, quick to open, installable and working offline. It puts it all in a folder called dist.") {gray}
       Card {code}
-        Text("glide build")
+        Text("npm run build")
     Card
       Badge("2") {teal}
       Title("Put it online.") {large}
@@ -98,7 +98,7 @@ Screen(Publish, in: Learn)
     Button("‹ Back: Plugins") {ghost} → /plugins
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
-    Text("Run glide build in your app's folder, the one with app.glide in it.") {gray}
+    Text("Type npm run build in your app's folder, the one with app.glide in it.") {gray}
     Text("Drop needs an address that starts with https://. Most web hosts give you one by themselves.") {gray}
     Text("Put a new version online any time. If your web host is slow to switch, your app tries again and opens by itself.") {gray}
     Text("Flash tells you if your icon is missing, not square, or too small, before you send it.") {gray}

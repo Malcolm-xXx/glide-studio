@@ -34,7 +34,6 @@ Screen(Home)
         Image(app.icon | "logo.png", about: app.name) {icon}
         Title(app.name) {normal}
         Text(app.tagline) {small, gray}
-    Text("Only real apps show here; Drop's sample apps stay out.") {small, gray}
 
   -- One app on every screen: the same Water app on a computer, a tablet and a phone.
   Card {drop}
