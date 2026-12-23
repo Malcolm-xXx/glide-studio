@@ -64,6 +64,11 @@ Screen(Actions, in: Learn)
       Card {code}
         Text("Every(\"1 second\") → left is left - 1")
     Card
+      Title("Swipe to do something") {normal}
+      Card {code}
+        Text("Swipe(left) → page is page + 1")
+      Text("A finger across the screen, or the arrow key. It takes left, right, up or down. The Docs page Things that move turns it into a game.") {small, gray}
+    Card
       Title("Show a message") {normal}
       Card {code}
         Text("→ Toast(\"Saved\")")

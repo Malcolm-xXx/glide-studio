@@ -145,7 +145,7 @@
    "      Text(\"Nothing here yet.\")"
   ],
   "prev": "Remember",
-  "next": "Random",
+  "next": "Find and any",
   "words": [
    {
     "word": "first",
@@ -162,6 +162,42 @@
   ]
  },
  {
+  "name": "Find and any",
+  "group": "The language",
+  "sum": "Find gives you the first row in a list that fits. any asks whether at least one does. Both read just as you would say them.",
+  "lines": [
+   "remember tasks is empty",
+   "task is \"\"",
+   "chosen is \"\"",
+   "",
+   "allDone if not any t in tasks where t.done is false",
+   "",
+   "Screen(Home)",
+   "  Title(\"All done!\") if allDone",
+   "  Input(\"What needs doing?\", task)",
+   "  Button(\"Add it\") → Add(tasks, text: task, done: false) then: task is \"\" if task is not \"\"",
+   "  Button(\"What's next?\") → chosen is Find(each t in tasks if t.done is false)",
+   "  Text(\"Next: \" chosen.text) if chosen is not \"\"",
+   "  Button(\"Finish them all\") → Change(each t in tasks, done: true)"
+  ],
+  "prev": "A list you keep",
+  "next": "Random",
+  "words": [
+   {
+    "word": "Find(each t in tasks if …)",
+    "means": "The first row that fits, or empty if none does"
+   },
+   {
+    "word": "any t in tasks where …",
+    "means": "True when at least one fits. Put not in front for none"
+   },
+   {
+    "word": "Change(each …), Delete(each …)",
+    "means": "Every row that fits, all together"
+   }
+  ]
+ },
+ {
   "name": "Random",
   "group": "The language",
   "sum": "Random picks for you: a number between two, one of some words, or something from a list. It goes in a value, so what it picked stays picked.",
@@ -172,7 +208,7 @@
    "  Title(dice) {huge}",
    "  Button(\"Roll\") → dice is Random(1, 6)"
   ],
-  "prev": "A list you keep",
+  "prev": "Find and any",
   "next": "Every",
   "words": [
    {
@@ -338,6 +374,14 @@
    {
     "word": "outline",
     "means": "On a Title: letters drawn as outlines"
+   },
+   {
+    "word": "money",
+    "means": "Writes 1250 as 1,250.00"
+   },
+   {
+    "word": "(bill / 2)",
+    "means": "A sum in ( ) can sit beside words: Text(\"Each pays \" (bill / 2))"
    }
   ]
  },
@@ -375,7 +419,7 @@
    "Input(search, hint: \"Search apps\") {drop}"
   ],
   "prev": "List",
-  "next": "Sheet",
+  "next": "Meter",
   "words": [
    {
     "word": "private",
@@ -384,6 +428,40 @@
    {
     "word": "code",
     "means": "A box to type Glide in"
+   },
+   {
+    "word": "number",
+    "means": "Brings up the number keys and takes only a number"
+   },
+   {
+    "word": "tall",
+    "means": "Room for many lines. It grows as you write"
+   }
+  ]
+ },
+ {
+  "name": "Meter",
+  "group": "Parts",
+  "sum": "A Meter shows how much of something there is. Add ring for a round dial, with anything you like in the middle.",
+  "lines": [
+   "glasses is 5",
+   "",
+   "Screen(Home)",
+   "  Meter(glasses, of: 8) {ring}",
+   "    Title(glasses) {giant}",
+   "    Text(\"of 8 glasses\") {gray}",
+   "  Button(\"Drink a glass\") → glasses is glasses + 1 if glasses is less than 8"
+  ],
+  "prev": "Input",
+  "next": "Sheet",
+  "words": [
+   {
+    "word": "of:",
+    "means": "How much is full"
+   },
+   {
+    "word": "ring",
+    "means": "A round dial. What you indent under it sits in the middle"
    }
   ]
  },
@@ -396,7 +474,7 @@
    "  Title(\"How was it?\")",
    "  Button(\"Next\") {stay} → step is 2"
   ],
-  "prev": "Input",
+  "prev": "Meter",
   "next": "Style words",
   "words": [
    {
@@ -467,8 +545,45 @@
    "      Title(\"Yellow\")"
   ],
   "prev": "Style words",
-  "next": "Story and orb",
+  "next": "Things that move",
   "words": []
+ },
+ {
+  "name": "Things that move",
+  "group": "Looks",
+  "sum": "Give an Image x and y inside a board and it stands on that square. Change the numbers and it slides there. Swipe hears a finger or an arrow key, so you can make a game.",
+  "lines": [
+   "lane is 3",
+   "",
+   "Screen(Home)",
+   "  Card {board: 5, down: 6}",
+   "    Image(\"images/Glide.svg\", about: \"Your piece\", x: lane, y: 5)",
+   "  Card {row, clear}",
+   "    Button(\"Left\") → lane is lane - 1 if lane is more than 1",
+   "    Button(\"Right\") → lane is lane + 1 if lane is less than 5",
+   "  Swipe(left) → lane is lane - 1 if lane is more than 1",
+   "  Swipe(right) → lane is lane + 1 if lane is less than 5"
+  ],
+  "prev": "Board",
+  "next": "Story and orb",
+  "words": [
+   {
+    "word": "x: and y:",
+    "means": "Which square, counted from the top left. Halves are fine"
+   },
+   {
+    "word": "size: 2",
+    "means": "Two squares wide"
+   },
+   {
+    "word": "down: 6",
+    "means": "How many squares the board has from top to bottom"
+   },
+   {
+    "word": "Swipe(left)",
+    "means": "A swipe, or the arrow key: left, right, up or down"
+   }
+  ]
  },
  {
   "name": "Story and orb",
@@ -480,22 +595,37 @@
    "Card {purple, orb}",
    "  Title(app.name)"
   ],
-  "prev": "Board",
+  "prev": "Things that move",
   "next": "Fonts, glow and motion",
   "words": []
  },
  {
   "name": "Fonts, glow and motion",
   "group": "Looks",
-  "sum": "Lines at the top of app.glide set the look of the whole app: its fonts, how much it glows and how lively it moves.",
+  "sum": "Lines at the top of app.glide set the look of the whole app: its color, its fonts, how wide it is, how much it glows and how lively it moves.",
   "lines": [
+   "color: blue",
+   "layout: narrow",
    "headings: \"fonts/Display.woff2\"",
    "glow: soft",
    "motion: lively"
   ],
   "prev": "Story and orb",
   "next": "Data()",
-  "words": []
+  "words": [
+   {
+    "word": "color:",
+    "means": "Your app's own color, for buttons and highlights: a name or a hex like #7C5CFF"
+   },
+   {
+    "word": "layout: narrow",
+    "means": "On a big window, a small app stays about as wide as a phone"
+   },
+   {
+    "word": "layout: site",
+    "means": "A website: a bar across the top and wider pages"
+   }
+  ]
  },
  {
   "name": "Data()",
