@@ -247,7 +247,7 @@
     "means": "How often: seconds, minutes or hours"
    },
    {
-    "word": "clock",
+    "word": "{clock}",
     "means": "Shows seconds like a clock: 90 is 1:30"
    }
   ]
@@ -277,39 +277,39 @@
   "next": "Button",
   "words": [
    {
-    "word": "row",
+    "word": "{row}",
     "means": "Its parts sit side by side"
    },
    {
-    "word": "columns",
+    "word": "{columns}",
     "means": "Two columns on a wide window"
    },
    {
-    "word": "side",
+    "word": "{side}",
     "means": "A menu beside the rest, like this page"
    },
    {
-    "word": "clear",
+    "word": "{clear}",
     "means": "No box, just the parts"
    },
    {
-    "word": "story",
+    "word": "{story}",
     "means": "A tall glowing story card"
    },
    {
-    "word": "orb",
+    "word": "{orb}",
     "means": "A soft glow in its corner"
    },
    {
-    "word": "phone",
+    "word": "{phone}",
     "means": "A phone frame with an app inside"
    },
    {
-    "word": "code",
+    "word": "{code}",
     "means": "Numbered lines of Glide"
    },
    {
-    "word": "board: 3",
+    "word": "{board: 3}",
     "means": "Equal squares, 3 across, for a game or a keypad"
    }
   ]
@@ -327,23 +327,23 @@
   "next": "Text and Title",
   "words": [
    {
-    "word": "ghost",
+    "word": "{ghost}",
     "means": "An outline button, for the less important choice"
    },
    {
-    "word": "small",
+    "word": "{small}",
     "means": "A compact button"
    },
    {
-    "word": "drop",
+    "word": "{drop}",
     "means": "One sharp corner and a small drop before the words"
    },
    {
-    "word": "stay",
+    "word": "{stay}",
     "means": "In a Sheet: does its thing and keeps the Sheet open"
    },
    {
-    "word": "teal, blue, purple, coral",
+    "word": "{teal, blue, purple, coral}",
     "means": "Its color"
    }
   ]
@@ -360,23 +360,23 @@
   "next": "List",
   "words": [
    {
-    "word": "small, normal, large, huge, giant",
+    "word": "{small, normal, large, huge, giant}",
     "means": "Text size 12 · 16 · 24 · 32 · 48"
    },
    {
-    "word": "bold",
+    "word": "{bold}",
     "means": "Thick text"
    },
    {
-    "word": "gray",
+    "word": "{gray}",
     "means": "Quieter text"
    },
    {
-    "word": "outline",
+    "word": "{outline}",
     "means": "On a Title: letters drawn as outlines"
    },
    {
-    "word": "money",
+    "word": "{money}",
     "means": "Writes 1250 as 1,250.00"
    },
    {
@@ -400,11 +400,11 @@
   "next": "Input",
   "words": [
    {
-    "word": "tiles",
+    "word": "{tiles}",
     "means": "Small tiles side by side"
    },
    {
-    "word": "swipe",
+    "word": "{swipe}",
     "means": "Slides you swipe through"
    }
   ]
@@ -422,19 +422,19 @@
   "next": "Meter",
   "words": [
    {
-    "word": "private",
+    "word": "{private}",
     "means": "Shows dots, not what's typed"
    },
    {
-    "word": "code",
+    "word": "{code}",
     "means": "A box to type Glide in"
    },
    {
-    "word": "number",
+    "word": "{number}",
     "means": "Brings up the number keys and takes only a number"
    },
    {
-    "word": "tall",
+    "word": "{tall}",
     "means": "Room for many lines. It grows as you write"
    }
   ]
@@ -460,7 +460,7 @@
     "means": "How much is full"
    },
    {
-    "word": "ring",
+    "word": "{ring}",
     "means": "A round dial. What you indent under it sits in the middle"
    }
   ]
@@ -478,11 +478,11 @@
   "next": "Style words",
   "words": [
    {
-    "word": "popup",
+    "word": "{popup}",
     "means": "Opens in the middle instead of from the bottom"
    },
    {
-    "word": "stay",
+    "word": "{stay}",
     "means": "On a Button inside: the Sheet stays open"
    }
   ]
@@ -500,27 +500,27 @@
   "next": "Board",
   "words": [
    {
-    "word": "drop",
+    "word": "{drop}",
     "means": "One sharp corner on a Card, Button, Input, Badge or Sheet"
    },
    {
-    "word": "sticky",
+    "word": "{sticky}",
     "means": "Stays in view at the bottom while you scroll"
    },
    {
-    "word": "wide",
+    "word": "{wide}",
     "means": "Shows only on a wide window"
    },
    {
-    "word": "money",
+    "word": "{money}",
     "means": "Writes a number as money: 1250 shows as 1,250.00"
    },
    {
-    "word": "clock",
+    "word": "{clock}",
     "means": "Writes seconds like a clock: 90 shows as 1:30"
    },
    {
-    "word": "animate: pop",
+    "word": "{animate: pop}",
     "means": "Appears with motion: fade, slide-up or pop"
    }
   ]
@@ -576,7 +576,7 @@
     "means": "Two squares wide"
    },
    {
-    "word": "down: 6",
+    "word": "{down: 6}",
     "means": "How many squares the board has from top to bottom"
    },
    {

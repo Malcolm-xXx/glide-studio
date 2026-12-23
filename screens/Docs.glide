@@ -38,14 +38,14 @@ Screen(Docs)
         Card {code}
           List(each line in d.lines)
             Text(line)
-        Title("Style words") {large} if d.words.count
+        Title("Words to know") {large} if d.words.count
         Card {drop} if d.words.count
           Card {row, clear}
             Text("Word") {small, bold, gray}
             Text("What it does") {small, bold, gray}
           List(each w in d.words)
             Card {row, clear}
-              Text("{" w.word "}") {small, bold, teal}
+              Text(w.word) {small, bold, teal}
               Text(w.means)
         -- Previous on the left, Next on the right, each a card naming the page it opens.
         Card {row, clear}
