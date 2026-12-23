@@ -3,6 +3,3 @@ dist
 node_modules
 .claude/
 .DS_Store
-# kept on our own computer: design pictures and the docs to-do list
-concepts/
-DOCS-BACKLOG.md
