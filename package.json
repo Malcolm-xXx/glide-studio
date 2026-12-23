@@ -2,7 +2,7 @@
   "name": "glide-studio",
   "private": true,
   "description": "Glide Studio: the Glide website and docs, built with Glide itself.",
-  "license": "UNLICENSED",
+  "license": "SEE LICENSE IN README.md",
   "scripts": {
     "dev": "node ../Glide/packages/cli/bin/glide.mjs run",
     "build": "node ../Glide/packages/cli/bin/glide.mjs build",

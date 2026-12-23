@@ -66,4 +66,14 @@ It opens at the address shown in the terminal. Save a file and the page updates.
 
 [Tell us in Discussions](https://github.com/Malcolm-xXx/Glide/discussions). Small ones, like a spelling mistake, are welcome too.
 
-The Glide name, the ◈ logo and Ray the manta ray are not free to reuse.
+## License
+
+The website's code is under the [MIT license](LICENSE), and so are the code examples in the lessons and docs. Copy a part, change it and use it in your own app.
+
+These are not covered by the MIT license, so please don't reuse them:
+
+- The Glide, Drop and Wellens Consulting names and logos, and Ray the manta ray
+- The pictures in `public/` and `.github/images/`
+- The writing in the lessons, docs and other pages
+
+If you make your own site from this code, please use your own name, logo, pictures and words.
