@@ -22,10 +22,10 @@ Screen(Publish, in: Learn)
     Card {clear}
       Badge("3") {teal}
       Title("Send it to Drop.") {huge}
-      Text("Drop is the store for Glide apps. Tap Put your app in Drop, sign in with your email, and paste the address. Drop reads your app's name, icon and screenshots by itself, and gives it a page like this one, with an Install button.") {gray}
+      Text("Drop is the store for Glide apps. Tap Put your app in Drop, sign in with your email, and paste the address. Drop reads your app's name, icon and screenshots by itself, and gives it a page like this one, with a Get button.") {gray}
     Card {purple}
       Card {phone}
-        Image("shots/store-app.jpg", about: "An app's page in Drop: its icon, Works offline and Checked by Drop badges, its rating and an Install button")
+        Image("shots/store-app.jpg", about: "An app's page in Drop: its icon, a Get button, Works offline and Checked by Drop badges, and pictures of the app")
 
   Title("What happens next") {huge}
   Card {row, clear}

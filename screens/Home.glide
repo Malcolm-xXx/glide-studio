@@ -16,7 +16,7 @@ Screen(Home)
         Image("mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole}
         Title("It installs on any phone and works offline.") {normal}
       Card {purple, drop}
-        Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week") {whole}
+        Image("shots/store-home.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week") {whole}
         Title("Real apps, made with Glide.") {normal}
         Link("See the showcase", to: "/showcase")
       Card {coral, drop}
@@ -69,7 +69,7 @@ Screen(Home)
       Title(site.pwaTitle.text | "Straight onto any phone.") {giant}
       Text(site.pwaText.text | "Every app you make with Glide installs from the web and opens with no signal. Put it in Drop and people install it in one tap.") {gray}
     Card {phone}
-      Image("shots/store-home.jpg", about: "Drop's Home: App of the day, kinds of apps, and what's new this week")
+      Image("shots/store-home.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week")
 
   -- The twelve lines beside the app they make: tap I drank one.
   Card {row, clear}
