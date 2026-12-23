@@ -61,7 +61,7 @@ Screen(Publish, in: Learn)
   Card {row, clear}
     Card
       Title("It offers to install") {normal}
-      Text("Every app asks once, politely, to go on the home screen: a button on Android and computers, the two Share steps on an iPhone. To turn it off:") {gray}
+      Text("Every app asks once, politely, to go on the home screen: a button on Android and computers, the two Share steps on an iPhone. If you made a website and not an app, turn it off, like this site does:") {gray}
       Card {code}
         Text("install: off")
     Card

@@ -6,6 +6,7 @@ about: "Learn Glide: write an app in plain English, see it run as you type, and 
 icon: "logo.png"
 theme: dark
 layout: site
+install: off
 
 supabase: "https://wbjzffycjdpsxbgmiflq.supabase.co"
 supabaseKey: "sb_publishable__7qn2xxu3hMFNeexPrKlqg_NO-ToyGE"
