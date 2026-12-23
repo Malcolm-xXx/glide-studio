@@ -100,5 +100,6 @@ Screen(Publish, in: Learn)
     Title("Stuck? Try these.") {large}
     Text("Run glide build in your app's folder, the one with app.glide in it.") {gray}
     Text("Drop needs an address that starts with https://. Most web hosts give you one by themselves.") {gray}
+    Text("Put a new version online any time. If your web host is slow to switch, your app tries again and opens by itself.") {gray}
     Text("Flash tells you if your icon is missing, not square, or too small, before you send it.") {gray}
     Link("Open the cheat sheet", to: "/symbols")
