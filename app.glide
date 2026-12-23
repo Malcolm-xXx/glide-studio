@@ -45,6 +45,11 @@ snackShow is "All"
 -- Lesson 6: the snack the phone has open. Lesson 7: how many times Ray has been clapped.
 chosen is ""
 claps is 0
+-- Lesson 7: taps kept on this device, a dice, and a short countdown.
+remember keptTaps is 0
+rolled is 6
+countdown is 10
+counting is false
 -- Lesson 7: the two-step drawer, on its second step.
 stayStep is false
 

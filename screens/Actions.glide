@@ -44,6 +44,26 @@ Screen(Actions, in: Learn)
         Text("encore if claps is 5")
       Text("A name, then if: it's true while claps is 5, and you never change it yourself. Put it above your Screen, then write if encore wherever you need it.") {small, gray}
     Card
+      Title("Remember it for next time") {normal}
+      Title(keptTaps) {large, teal}
+      Button("Tap me") → keptTaps is keptTaps + 1
+      Card {code}
+        Text("remember taps is 0")
+      Text("Tap a few times, then close this page and come back. The number is kept on this device.") {small, gray}
+    Card
+      Title("Let the phone pick") {normal}
+      Title(rolled) {large, teal}
+      Button("Roll") → rolled is Random(1, 6)
+      Card {code}
+        Text("→ dice is Random(1, 6)")
+    Card
+      Title("Do it again and again") {normal}
+      Title(countdown) {large, teal, clock}
+      Every("1 second") → countdown is countdown - 1 if counting and countdown is more than 0
+      Button("Count down") → counting is true then: countdown is 10
+      Card {code}
+        Text("Every(\"1 second\") → left is left - 1")
+    Card
       Title("Show a message") {normal}
       Card {code}
         Text("→ Toast(\"Saved\")")

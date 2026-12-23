@@ -68,11 +68,12 @@
  {
   "name": "if, and, or",
   "group": "The language",
-  "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question.",
+  "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question, and is more than or is less than checks a number.",
   "lines": [
    "Button(\"Start over\") → count is 0  if not count is 0",
    "Card if app.name has search",
-   "Card if category is \"All\" or app.category is category"
+   "Card if category is \"All\" or app.category is category",
+   "Text(\"Almost there\") if left is less than 10"
   ],
   "prev": "Values that change",
   "next": "Values that work themselves out",
@@ -92,8 +93,128 @@
    "  Button(\"Drink one\") → glasses is glasses + 1 if not full"
   ],
   "prev": "if, and, or",
-  "next": "Screen",
+  "next": "Remember",
   "words": []
+ },
+ {
+  "name": "Remember",
+  "group": "The language",
+  "sum": "Put remember in front of a value and it stays on the phone after the app is closed. End it with each day and it starts again every morning. Nothing is sent anywhere.",
+  "lines": [
+   "remember best is 0",
+   "remember glasses is 0 each day",
+   "",
+   "Screen(Home)",
+   "  Title(glasses \" glasses today\") {huge}",
+   "  Text(\"Most in one day: \" best) {gray}",
+   "  Button(\"Drink one\") → glasses is glasses + 1"
+  ],
+  "prev": "Values that work themselves out",
+  "next": "A list you keep",
+  "words": [
+   {
+    "word": "remember",
+    "means": "Kept on this phone, for next time"
+   },
+   {
+    "word": "each day",
+    "means": "Starts again when a new day begins"
+   },
+   {
+    "word": "today",
+    "means": "Today's date. yesterday is the day before"
+   }
+  ]
+ },
+ {
+  "name": "A list you keep",
+  "group": "The language",
+  "sum": "empty starts a list with nothing in it. Add puts something in, Change changes one, and Delete takes one out. No quotes means a list in your app; quotes mean a table on the internet.",
+  "lines": [
+   "remember notes is empty",
+   "note is \"\"",
+   "",
+   "Screen(Home)",
+   "  Input(\"Write something\", note)",
+   "  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"",
+   "  List(each n in notes)",
+   "    Card {row}",
+   "      Text(n.text)",
+   "      Button(\"Delete\") → Delete(notes, n.id)",
+   "    Otherwise",
+   "      Text(\"Nothing here yet.\")"
+  ],
+  "prev": "Remember",
+  "next": "Random",
+  "words": [
+   {
+    "word": "first",
+    "means": "Add(notes, first, text: note) puts it at the top"
+   },
+   {
+    "word": "id",
+    "means": "Every row gets its own, so Change and Delete know which one you mean"
+   },
+   {
+    "word": "done: true",
+    "means": "Delete(notes, done: true) deletes every row that matches"
+   }
+  ]
+ },
+ {
+  "name": "Random",
+  "group": "The language",
+  "sum": "Random picks for you: a number between two, one of some words, or something from a list. It goes in a value, so what it picked stays picked.",
+  "lines": [
+   "dice is Random(1, 6)",
+   "",
+   "Screen(Home)",
+   "  Title(dice) {huge}",
+   "  Button(\"Roll\") → dice is Random(1, 6)"
+  ],
+  "prev": "A list you keep",
+  "next": "Every",
+  "words": [
+   {
+    "word": "Random(1, 6)",
+    "means": "A whole number. Both ends can come up"
+   },
+   {
+    "word": "Random(\"Heads\", \"Tails\")",
+    "means": "One of the words"
+   },
+   {
+    "word": "Random(words)",
+    "means": "One from your list"
+   }
+  ]
+ },
+ {
+  "name": "Every",
+  "group": "The language",
+  "sum": "Every does something again and again while it is on the screen. Add if and it runs only while that is true. Use it for a countdown, a timer or a game.",
+  "lines": [
+   "left is 60",
+   "running is false",
+   "",
+   "Screen(Home)",
+   "  Title(left) {huge, clock}",
+   "  Every(\"1 second\") → left is left - 1 if running and left is more than 0",
+   "  Button(\"Start\") → running is true if not running",
+   "  Button(\"Pause\") → running is false if running"
+  ],
+  "prev": "Random",
+  "next": "Screen",
+  "words": [
+   {
+    "word": "\"1 second\"",
+    "means": "How often: seconds, minutes or hours"
+   },
+   {
+    "word": "clock",
+    "means": "Shows seconds like a clock: 90 is 1:30"
+   }
+  ]
  },
  {
   "name": "Screen",
@@ -103,7 +224,7 @@
    "Screen(Saved)",
    "  Title(\"Saved\") {huge}"
   ],
-  "prev": "Values that work themselves out",
+  "prev": "Every",
   "next": "Card",
   "words": []
  },
@@ -311,6 +432,14 @@
    {
     "word": "wide",
     "means": "Shows only on a wide window"
+   },
+   {
+    "word": "money",
+    "means": "Writes a number as money: 1250 shows as 1,250.00"
+   },
+   {
+    "word": "clock",
+    "means": "Writes seconds like a clock: 90 shows as 1:30"
    },
    {
     "word": "animate: pop",
