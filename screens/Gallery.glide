@@ -7,6 +7,7 @@ Screen(Gallery)
 
   Card {side}
     Card {clear}
+      Text("Show") {bold, gray}
       List(each k in pluginKinds)
         KindLink(k)
 
@@ -14,7 +15,7 @@ Screen(Gallery)
       Card → pluginTab is "Example" then: /plugin[p]
         Card {row, clear}
           Card {clear}
-            Title(p.name) {large, teal}
+            Title(p.name) {large, teal, copy}
             Text(p.what)
             Text(p.fact) {small, gray}
           Card {code, copy}

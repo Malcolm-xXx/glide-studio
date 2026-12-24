@@ -3,7 +3,7 @@ Screen(Plugin[plugin], in: Gallery)
   Link("‹ All plugins", to: "/gallery")
   Card {row, clear}
     Card {clear}
-      Title(plugin.name) {giant}
+      Title(plugin.name) {giant, copy}
       Title(plugin.what) {large}
       Card {code, copy}
         Text(plugin.add)
