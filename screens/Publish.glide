@@ -31,7 +31,7 @@ Screen(Publish, in: Learn)
   Card {row, clear}
     Card
       Title("It's checked.") {normal}
-      Text("A safety scan, then a person looks at it, so everything in Drop is safe to install.") {gray}
+      Text("Every app is checked before it goes in Drop: a safety scan, then a person looks at it.") {gray}
     Card
       Title("You hear back.") {normal}
       Text("Usually within two days, with what to fix if anything needs it.") {gray}
