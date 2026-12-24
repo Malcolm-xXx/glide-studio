@@ -5,30 +5,24 @@ Screen(Docs)
   Card {side}
     Card {clear}
       Input(docSearch, hint: "Search the docs") {drop}
-      Text("Get started") {small, bold, gray}
-      List(each d in docs if d.group is "Get started" and d.name has docSearch)
-        DocLink(d)
-      Text("The language") {small, bold, gray}
-      List(each d in docs if d.group is "The language" and d.name has docSearch)
-        DocLink(d)
-      Text("Parts") {small, bold, gray}
-      List(each d in docs if d.group is "Parts" and d.name has docSearch)
-        DocLink(d)
-      Text("Looks") {small, bold, gray}
-      List(each d in docs if d.group is "Looks" and d.name has docSearch)
-        DocLink(d)
-      Text("Data") {small, bold, gray}
-      List(each d in docs if d.group is "Data" and d.name has docSearch)
-        DocLink(d)
-      Text("Plugins") {small, bold, gray}
-      List(each d in docs if d.group is "Plugins" and d.name has docSearch)
-        DocLink(d)
-      Text("Going places") {small, bold, gray}
-      List(each d in docs if d.group is "Going places" and d.name has docSearch)
-        DocLink(d)
-      Text("Actions and publishing") {small, bold, gray}
-      List(each d in docs if d.group is "Actions and publishing" and d.name has docSearch)
-        DocLink(d)
+      -- One group is open at a time. Searching shows every page that matches, whatever its group.
+      DocGroup("Get started") if docSearch is ""
+      DocGroup("The language") if docSearch is ""
+      DocGroup("Parts") if docSearch is ""
+      DocGroup("Looks") if docSearch is ""
+      DocGroup("Data") if docSearch is ""
+      DocGroup("Plugins") if docSearch is ""
+      DocGroup("Going places") if docSearch is ""
+      DocGroup("Actions and publishing") if docSearch is ""
+      DocFound("Get started") if docSearch is not ""
+      DocFound("The language") if docSearch is not ""
+      DocFound("Parts") if docSearch is not ""
+      DocFound("Looks") if docSearch is not ""
+      DocFound("Data") if docSearch is not ""
+      DocFound("Plugins") if docSearch is not ""
+      DocFound("Going places") if docSearch is not ""
+      DocFound("Actions and publishing") if docSearch is not ""
+      Text("No page is called that. Try a shorter word.") {small, gray} if docSearch is not "" and not any d in docs where d.name has docSearch
 
     List(each d in docs if d.name is docPage)
       Card {clear}
@@ -62,9 +56,9 @@ Screen(Docs)
               Text(w.means)
         -- Previous on the left, Next on the right, each a card naming the page it opens.
         Card {row, clear}
-          Card {drop} → docPage is d.prev  if d.prev
+          Card {drop} → docPage is d.prev then: docGroup is d.prevGroup  if d.prev
             Text("Previous") {small, gray}
             Text(d.prev) {bold}
-          Card {drop} → docPage is d.next  if d.next
+          Card {drop} → docPage is d.next then: docGroup is d.nextGroup  if d.next
             Text("Next") {small, gray}
             Text(d.next) {bold}

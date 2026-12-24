@@ -2,5 +2,5 @@
 Part(DocLink, d)
   Card {row, teal, drop}  if docPage is d.name
     Text(d.name) {bold}
-  Card {row, clear} → docPage is d.name  if not docPage is d.name
+  Card {row, clear} → docPage is d.name then: docGroup is d.group  if not docPage is d.name
     Text(d.name) {gray}

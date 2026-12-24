@@ -1,0 +1,10 @@
+-- One group in the Docs menu. Tap its name to open it; tap again to close it.
+Part(DocGroup, g)
+  Card {row, clear} → docGroup is ""  if docGroup is g
+    Text(g) {bold}
+    Badge("⌄")
+  Card {row, clear} → docGroup is g  if docGroup is not g
+    Text(g) {bold, gray}
+    Badge("›")
+  List(each d in docs if d.group is g) if docGroup is g
+    DocLink(d)

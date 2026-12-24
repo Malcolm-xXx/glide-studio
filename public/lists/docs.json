@@ -21,7 +21,8 @@
   ],
   "prev": "",
   "next": "Run an app",
-  "words": []
+  "words": [],
+  "nextGroup": "Get started"
  },
  {
   "name": "Run an app",
@@ -37,7 +38,9 @@
   ],
   "prev": "Install Glide",
   "next": "Your first app",
-  "words": []
+  "words": [],
+  "prevGroup": "Get started",
+  "nextGroup": "Get started"
  },
  {
   "name": "Your first app",
@@ -50,7 +53,9 @@
   ],
   "prev": "Run an app",
   "next": "Files and folders",
-  "words": []
+  "words": [],
+  "prevGroup": "Get started",
+  "nextGroup": "Get started"
  },
  {
   "name": "Files and folders",
@@ -64,7 +69,9 @@
   ],
   "prev": "Your first app",
   "next": "Write Glide with AI",
-  "words": []
+  "words": [],
+  "prevGroup": "Get started",
+  "nextGroup": "Get started"
  },
  {
   "name": "Write Glide with AI",
@@ -96,7 +103,9 @@
     "word": "CLAUDE.md",
     "means": "One line that points Claude Code to the same guide"
    }
-  ]
+  ],
+  "prevGroup": "Get started",
+  "nextGroup": "The language"
  },
  {
   "name": "The 12 symbols",
@@ -108,7 +117,9 @@
   ],
   "prev": "Write Glide with AI",
   "next": "Values that change",
-  "words": []
+  "words": [],
+  "prevGroup": "Get started",
+  "nextGroup": "The language"
  },
  {
   "name": "Values that change",
@@ -123,7 +134,9 @@
   ],
   "prev": "The 12 symbols",
   "next": "if, and, or",
-  "words": []
+  "words": [],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "if, and, or",
@@ -137,7 +150,9 @@
   ],
   "prev": "Values that change",
   "next": "Values that work themselves out",
-  "words": []
+  "words": [],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "Values that work themselves out",
@@ -154,7 +169,9 @@
   ],
   "prev": "if, and, or",
   "next": "Remember",
-  "words": []
+  "words": [],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "Remember",
@@ -184,7 +201,9 @@
     "word": "today",
     "means": "Today's date. yesterday is the day before"
    }
-  ]
+  ],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "A list you keep",
@@ -219,7 +238,9 @@
     "word": "done: true",
     "means": "Delete(notes, done: true) deletes every row that matches"
    }
-  ]
+  ],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "Find and any",
@@ -255,7 +276,9 @@
     "word": "Change(each …), Delete(each …)",
     "means": "Every row that fits, all together"
    }
-  ]
+  ],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "Random",
@@ -283,7 +306,9 @@
     "word": "Random(words)",
     "means": "One from your list"
    }
-  ]
+  ],
+  "prevGroup": "The language",
+  "nextGroup": "The language"
  },
  {
   "name": "Every",
@@ -310,7 +335,9 @@
     "word": "{clock}",
     "means": "Shows seconds like a clock: 90 is 1:30"
    }
-  ]
+  ],
+  "prevGroup": "The language",
+  "nextGroup": "Parts"
  },
  {
   "name": "Screen",
@@ -322,7 +349,9 @@
   ],
   "prev": "Every",
   "next": "Card",
-  "words": []
+  "words": [],
+  "prevGroup": "The language",
+  "nextGroup": "Parts"
  },
  {
   "name": "Card",
@@ -372,7 +401,9 @@
     "word": "{board: 3}",
     "means": "Equal squares, 3 across, for a game or a keypad"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Parts"
  },
  {
   "name": "Button",
@@ -406,7 +437,9 @@
     "word": "{teal, blue, purple, coral}",
     "means": "Its color"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Parts"
  },
  {
   "name": "Text and Title",
@@ -443,7 +476,9 @@
     "word": "(bill / 2)",
     "means": "A sum in ( ) can sit beside words: Text(\"Each pays \" (bill / 2))"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Parts"
  },
  {
   "name": "List",
@@ -467,7 +502,9 @@
     "word": "{swipe}",
     "means": "Slides you swipe through"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Parts"
  },
  {
   "name": "Input",
@@ -497,7 +534,9 @@
     "word": "{tall}",
     "means": "Room for many lines. It grows as you write"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Parts"
  },
  {
   "name": "Meter",
@@ -523,7 +562,9 @@
     "word": "{ring}",
     "means": "A round dial. What you indent under it sits in the middle"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Parts"
  },
  {
   "name": "Sheet",
@@ -545,7 +586,9 @@
     "word": "{stay}",
     "means": "On a Button inside: the Sheet stays open"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Looks"
  },
  {
   "name": "Style words",
@@ -583,7 +626,9 @@
     "word": "{animate: pop}",
     "means": "Appears with motion: fade, slide-up or pop"
    }
-  ]
+  ],
+  "prevGroup": "Parts",
+  "nextGroup": "Looks"
  },
  {
   "name": "Board",
@@ -606,7 +651,9 @@
   ],
   "prev": "Style words",
   "next": "Things that move",
-  "words": []
+  "words": [],
+  "prevGroup": "Looks",
+  "nextGroup": "Looks"
  },
  {
   "name": "Things that move",
@@ -643,7 +690,9 @@
     "word": "Swipe(left)",
     "means": "A swipe, or the arrow key: left, right, up or down"
    }
-  ]
+  ],
+  "prevGroup": "Looks",
+  "nextGroup": "Looks"
  },
  {
   "name": "Story and orb",
@@ -657,7 +706,9 @@
   ],
   "prev": "Things that move",
   "next": "Fonts, glow and motion",
-  "words": []
+  "words": [],
+  "prevGroup": "Looks",
+  "nextGroup": "Looks"
  },
  {
   "name": "Fonts, glow and motion",
@@ -685,7 +736,9 @@
     "word": "layout: site",
     "means": "A website: a bar across the top and wider pages"
    }
-  ]
+  ],
+  "prevGroup": "Looks",
+  "nextGroup": "Data"
  },
  {
   "name": "Data()",
@@ -698,7 +751,9 @@
   ],
   "prev": "Fonts, glow and motion",
   "next": "Saving",
-  "words": []
+  "words": [],
+  "prevGroup": "Looks",
+  "nextGroup": "Data"
  },
  {
   "name": "Saving",
@@ -710,7 +765,9 @@
   ],
   "prev": "Data()",
   "next": "Choose a backend",
-  "words": []
+  "words": [],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "Choose a backend",
@@ -746,7 +803,9 @@
     "word": "Not both",
     "means": "An app uses supabase: or server:, never the two together"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "Connect Supabase",
@@ -777,7 +836,9 @@
     "word": "supabaseKey:",
     "means": "The key that says which project it is. It opens nothing by itself"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "Make a private table",
@@ -818,7 +879,9 @@
     "word": "policy",
     "means": "The rule that keeps notes private. Supabase checks it, so nobody can get around it"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "Sign people in",
@@ -860,7 +923,9 @@
     "word": "me.id",
     "means": "Their own id"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "Use your own server",
@@ -890,7 +955,9 @@
     "word": "Upload",
     "means": "Sending pictures needs Supabase for now"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "What your server answers",
@@ -949,7 +1016,9 @@
     "word": "CORS",
     "means": "Your server has to let in your app's address, or the browser blocks it"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Data"
  },
  {
   "name": "Before others use your server",
@@ -971,7 +1040,9 @@
   ],
   "prev": "What your server answers",
   "next": "Add a plugin",
-  "words": []
+  "words": [],
+  "prevGroup": "Data",
+  "nextGroup": "Plugins"
  },
  {
   "name": "Add a plugin",
@@ -998,7 +1069,9 @@
     "word": "npx glide add",
     "means": "On its own, shows every plugin"
    }
-  ]
+  ],
+  "prevGroup": "Data",
+  "nextGroup": "Plugins"
  },
  {
   "name": "Make a plugin",
@@ -1030,7 +1103,9 @@
     "word": "Only Glide?",
     "means": "If you just want to reuse a few lines, make a Part instead. It needs no JavaScript"
    }
-  ]
+  ],
+  "prevGroup": "Plugins",
+  "nextGroup": "Plugins"
  },
  {
   "name": "Plugin settings",
@@ -1063,7 +1138,9 @@
     "word": "Secret keys",
     "means": "Never put one here. Anyone who opens the app could read it"
    }
-  ]
+  ],
+  "prevGroup": "Plugins",
+  "nextGroup": "Going places"
  },
  {
   "name": "Nav",
@@ -1075,7 +1152,9 @@
   ],
   "prev": "Plugin settings",
   "next": "Screens and [ ]",
-  "words": []
+  "words": [],
+  "prevGroup": "Plugins",
+  "nextGroup": "Going places"
  },
  {
   "name": "Screens and [ ]",
@@ -1088,7 +1167,9 @@
   ],
   "prev": "Nav",
   "next": "Toast and Notify",
-  "words": []
+  "words": [],
+  "prevGroup": "Going places",
+  "nextGroup": "Actions and publishing"
  },
  {
   "name": "Toast and Notify",
@@ -1100,7 +1181,9 @@
   ],
   "prev": "Screens and [ ]",
   "next": "Put it in Drop",
-  "words": []
+  "words": [],
+  "prevGroup": "Going places",
+  "nextGroup": "Actions and publishing"
  },
  {
   "name": "Put it in Drop",
@@ -1111,6 +1194,7 @@
   ],
   "prev": "Toast and Notify",
   "next": "",
-  "words": []
+  "words": [],
+  "prevGroup": "Actions and publishing"
  }
 ]
