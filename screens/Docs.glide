@@ -20,6 +20,9 @@ Screen(Docs)
       Text("Data") {small, bold, gray}
       List(each d in docs if d.group is "Data" and d.name has docSearch)
         DocLink(d)
+      Text("Plugins") {small, bold, gray}
+      List(each d in docs if d.group is "Plugins" and d.name has docSearch)
+        DocLink(d)
       Text("Going places") {small, bold, gray}
       List(each d in docs if d.group is "Going places" and d.name has docSearch)
         DocLink(d)
@@ -41,7 +44,7 @@ Screen(Docs)
             Text(s)
         Title("Example") {large} if not d.steps.count
         Title("Type these") {large} if d.steps.count
-        Card {code}
+        Card {code, copy}
           List(each line in d.lines)
             Text(line)
         Title("Then") {large} if d.after.count

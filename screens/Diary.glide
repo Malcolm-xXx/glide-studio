@@ -1,0 +1,150 @@
+-- Build a diary that saves online: sign in, write a note, and only you can read it. With Supabase, or a server of your own.
+-- The code here is Glide's own example app, examples/own-server. The phone keeps its notes on this page only.
+Screen(Diary, in: Learn)
+  Text("Build it: a diary") {gray}
+  Title("Build a diary that saves online.") {giant}
+  Text("People sign in with their email, write notes, and find them on any phone. Nobody else can read them. Do lesson 2 first, so you have an app running on your computer.") {gray}
+
+  Card {row, clear}
+    Card {clear}
+      Title("What you'll make") {huge}
+      Text("Try it on the phone: write something, and an Add button appears. Tap it. This one only keeps notes on this page. Yours will keep them online.") {gray}
+      Title("What's a backend?") {large}
+      Text("A computer on the internet that keeps what people save. Your app sends notes to it and asks for them back. Notes that only live on one phone don't need one: remember does that.") {gray}
+    Card {phone}
+      Title("My Diary") {huge}
+      Card
+        Input(tryWords, hint: "What happened today?")
+        Button("Add") → Add(tryNotes, text: tryWords, done: false) then: tryWords is "" if tryWords is not ""
+      List(each n in tryNotes)
+        Card
+          Title(n.text) {normal}
+          Text("Done") {small, gray} if n.done
+          Button("Done") → Change(tryNotes, n.id, done: true) if not n.done
+          Button("Delete") {ghost} → Delete(tryNotes, n.id)
+
+  Title("1. Pick where the notes live") {huge}
+  Text("Not sure? Pick Supabase. It's free to start, and there's no server to look after. The app is the same either way.") {gray}
+  Choice(diaryHome, "Supabase", "My own server")
+  Card {clear} if diaryHome is "Supabase"
+    Card {row, clear}
+      Card
+        Title("Make a project") {normal}
+        Text("Make a free account at supabase.com, then a new project. Any name works.") {gray}
+        Link("Open Supabase", to: "https://supabase.com")
+      Card
+        Title("Copy two things") {normal}
+        Text("In Project Settings, open Data API for the address, then API Keys for the publishable key. Leave the secret key alone.") {gray}
+      Card
+        Title("Let your app in") {normal}
+        Text("In Authentication, open URL Configuration, and add this under Redirect URLs.") {gray}
+        Card {code, copy}
+          Text("http://localhost:5180/**")
+    Text("Put both in app.glide, with your own address and key.") {gray}
+    Card {code, copy}
+      Badge("app.glide") {gray}
+      Text("supabase: \"https://your-project.supabase.co\"")
+      Text("supabaseKey: \"sb_publishable_...\"")
+    Text("Now make the table that keeps the notes. In Supabase, open the SQL Editor, copy this in, and press Run. It isn't Glide: it's SQL, the language tables are made with, and you only need it once.") {gray}
+    Card {code, copy}
+      Badge("In the SQL Editor") {gray}
+      Text("create table diary (")
+      Text("  id uuid primary key default gen_random_uuid(),")
+      Text("  text text not null,")
+      Text("  done boolean not null default false,")
+      Text("  owner uuid not null default auth.uid() references auth.users on delete cascade")
+      Text(");")
+      Text("grant select, insert, update, delete on diary to authenticated;")
+      Text("alter table diary enable row level security;")
+      Text("create policy \"Only my own notes\" on diary for all to authenticated")
+      Text("  using (owner = auth.uid()) with check (owner = auth.uid());")
+    Text("The last lines are the rule that keeps each diary private. Supabase checks it, so nobody can get around it.") {gray}
+  Card {clear} if diaryHome is "My own server"
+    Text("Start with a practice server on your own computer. Open a second terminal in your app's folder, and type these one at a time. The first terminal keeps running your app.") {gray}
+    Card {code, copy}
+      Badge("In the terminal") {gray}
+      Text("curl -o server.mjs https://glidelang.dev/server.mjs")
+      Text("node server.mjs")
+    Text("When it says Ready, put its address in app.glide.") {gray}
+    Card {code, copy}
+      Badge("app.glide") {gray}
+      Text("server: \"http://localhost:3000\"")
+    Text("The practice server already has a private diary in it. It forgets everything when it stops, so it's only for trying things out.") {gray}
+    Button("What your server answers") {ghost} → /docs then: docPage is "What your server answers"
+
+  Title("2. Let people sign in") {huge}
+  Text("They type their email, get a code, and they're in. There are no passwords to forget. Put this in screens/Home.glide, in place of what's there.") {gray}
+  Card {code, copy}
+    Badge("screens/Home.glide") {gray}
+    Text("diary is Data(\"diary\")")
+    Text("email is \"\"")
+    Text("code is \"\"")
+    Text("codeSent is false")
+    Text("words is \"\"")
+    Text("")
+    Text("Screen(Home)")
+    Text("  Title(\"My Diary\")")
+    Text("  Card if not signedIn")
+    Text("    Text(\"Sign in to read and write your notes.\")")
+    Text("    Input(email, hint: \"Your email\")")
+    Text("    Button(\"Email me a code\") → sendCode[email] then: codeSent is true")
+    Text("    Input(code, hint: \"The code from the email\") if codeSent")
+    Text("    Button(\"Sign in\") → signIn[code] then: codeSent is false if codeSent")
+  Text("signedIn is yes or no, and Glide keeps it for you. The word if shows a line only when it's true, so this Card goes away once they're in.") {gray}
+
+  Title("3. Write, tick and delete") {huge}
+  Text("Put this right under it, in the same file. The spaces at the start matter.") {gray}
+  Card {code, copy}
+    Badge("screens/Home.glide") {gray}
+    Text("  Card if signedIn")
+    Text("    Text(\"Signed in as \" me.email) {gray}")
+    Text("    Input(words, hint: \"What happened today?\")")
+    Text("    Button(\"Add\") → Add(\"diary\", text: words, done: false) then: words is \"\" if words is not \"\"")
+    Text("  List(each note in diary) if signedIn")
+    Text("    Card")
+    Text("      Title(note.text) {normal}")
+    Text("      Text(\"Done\") {small, gray} if note.done")
+    Text("      Button(\"Done\") → Change(\"diary\", note.id, done: true) if not note.done")
+    Text("      Button(\"Delete\") {ghost} → Delete(\"diary\", note.id) then: Toast(\"Deleted\")")
+    Text("  Button(\"Sign out\") {ghost} → signOut if signedIn")
+  Card {row, clear}
+    Card
+      Title("Add") {normal}
+      Text("Puts a new note in the diary, then empties the box. The button only shows when there's something to add.") {gray}
+    Card
+      Title("Change") {normal}
+      Text("Changes the note with this id. Every note gets its own id.") {gray}
+    Card
+      Title("Delete") {normal}
+      Text("Takes that note away. The list updates by itself.") {gray}
+
+  Title("4. Try it") {huge}
+  Card {row, clear}
+    Card
+      Title("Sign in") {normal}
+      Text("Use the email of your Supabase account. The first emails have a link and no code: open the link, and you're in.") {gray} if diaryHome is "Supabase"
+      Text("Type any email. The code shows in the terminal where the server is running.") {gray} if diaryHome is "My own server"
+    Card
+      Title("Write a note") {normal}
+      Text("Then reload the page. It's still there, because it came back from the backend.") {gray}
+    Card
+      Title("Be someone else") {normal}
+      Text("Sign out, and sign in with another email. The diary is empty: they can't see yours.") {gray} if diaryHome is "My own server"
+      Text("Sign out. The notes go too: nobody sees them without signing in.") {gray} if diaryHome is "Supabase"
+
+  Title("Before you share it") {huge}
+  Text("Until you set up your own email service, Supabase only emails people on your own Supabase team, about two an hour. Set one up under SMTP Settings, then put {{ .Token }} in the Magic link and Confirm sign up emails so they show the code.") {gray} if diaryHome is "Supabase"
+  Text("The practice server isn't for real people. Yours needs a database, real emails and an https:// address. The Docs have the list to give whoever builds it.") {gray} if diaryHome is "My own server"
+  Button("Read it in the Docs") {ghost} → /docs then: docPage is "Sign people in" if diaryHome is "Supabase"
+  Button("Read it in the Docs") {ghost} → /docs then: docPage is "Before others use your server" if diaryHome is "My own server"
+
+  Divider
+  Card {row, clear}
+    Button("‹ All lessons") {ghost} → /learn
+    Button("Next: Make your own plugin") → /wave
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Says it couldn't load diary? With Supabase, check that you pressed Run on the table. With your own server, check that its terminal is still open.") {gray}
+    Text("Use supabase: or server: in app.glide, not both.") {gray}
+    Text("No email? Look in spam, and wait an hour if you've asked a few times. Supabase only sends a couple an hour at first.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

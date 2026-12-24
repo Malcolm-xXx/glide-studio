@@ -137,6 +137,10 @@ Screen(Lists, in: Learn)
   Text("Who may read or write a table is decided by the table's own rules in Supabase, not by the app, so nobody can get around them.") {gray}
   Text("When a table refuses, the reason it gives shows in a Toast in its own words. A screen showing one row, like a snack's page, changes with it after a Change.") {gray}
 
+  Card {drop} → /diary
+    Title("Build one: a diary that saves online") {large}
+    Text("Every step to copy, with Supabase or a server of your own.") {gray}
+
   Title("A bit further") {huge}
   Card {row, clear}
     Card

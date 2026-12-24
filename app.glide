@@ -63,5 +63,10 @@ pluginTab is "Example"
 spokenNote is ""
 foundPlace is empty
 
+-- Build a diary: where its notes will live, and the try-it phone's notes and words.
+diaryHome is "Supabase"
+tryNotes is empty
+tryWords is ""
+
 Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Plugins → /gallery, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)
   Button("Get started") {drop} → /learn

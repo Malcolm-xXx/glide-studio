@@ -46,6 +46,10 @@ Screen(Plugins, in: Learn)
       Title("Eight plugins to start with") {huge}
       Text("Turn talking into words, read out loud, find where someone is, save a date, print a page and more. Try each one on a live phone.") {gray}
       Button("Try the plugins") → /gallery
+    Card {clear}
+      Title("Or make your own") {huge}
+      Text("One line starts a plugin that already works. Then change what it does, step by step.") {gray}
+      Button("Make your own plugin") {ghost} → /wave
 
   Title("Good to know") {huge}
   Card {row, clear}

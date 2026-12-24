@@ -72,6 +72,16 @@ Screen(Learn)
           Title("Put it in Drop") {normal}
           Text("Share your app with everyone.") {small, gray}
 
+  Title("Then build something bigger") {huge}
+  Text("Two guides that go step by step, with everything to copy.") {gray}
+  Card {row, clear}
+    Card {drop} → /diary
+      Title("A diary that saves online") {large}
+      Text("Sign people in and keep their notes, with Supabase or a server of your own.") {gray}
+    Card {drop} → /wave
+      Title("Your own plugin") {large}
+      Text("Give Glide a new word, and use it in any app.") {gray}
+
   Card {row, clear}
     Card {teal, orb, drop}
       Image("mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole, small}

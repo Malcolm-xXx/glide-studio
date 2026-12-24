@@ -1,0 +1,99 @@
+-- Make your own plugin: one line starts it, change what it does, give it a setting, and check it.
+Screen(Wave, in: Learn)
+  Text("Build it: a plugin") {gray}
+  Title("Make your own plugin.") {giant}
+  Text("Your plugin will be called Wave, and it says hello. It takes a little JavaScript, and you can copy all of it. Do lesson 9 first if plugins are new to you.") {gray}
+  Card {teal, drop}
+    Text("Only want to reuse a few lines of Glide?") {bold}
+    Text("Make a Part instead. It needs no JavaScript, and lesson 9 shows how.")
+
+  Title("1. Start it") {huge}
+  Text("Open the terminal in your app's folder, the one with app.glide in it, and type this.") {gray}
+  Card {code, copy}
+    Badge("In the terminal") {gray}
+    Text("npx glide plugin new wave")
+  Text("Glide makes a folder, plugins/wave, with two small files in it.") {gray}
+  Card {row, clear}
+    Card
+      Title("wave.glide") {normal}
+      Text("Says what the plugin is called and how to use it.") {gray}
+    Card
+      Title("wave.js") {normal}
+      Text("Says what it does. This is the JavaScript part.") {gray}
+
+  Title("2. Use it") {huge}
+  Card {row, clear}
+    Card {clear}
+      Text("It works already. Put this on a screen, save, and tap the button.") {gray}
+      Card {code, copy}
+        Badge("screens/Home.glide") {gray}
+        Text("Button(\"Say hello\") → Wave(\"Ada\")")
+      Text("Ada goes to your plugin, and the words it gives back show at the edge of the screen.") {gray}
+    Card {phone}
+      Title("Hello") {huge}
+      Button("Say hello") → Toast("Hello, Ada!")
+
+  Title("3. Change what it does") {huge}
+  Text("Open plugins/wave/wave.js and put this in place of what's there. Now it says good morning before noon.") {gray}
+  Card {code, copy}
+    Badge("plugins/wave/wave.js") {gray}
+    Text("export default function wave(who) {")
+    Text("  if (!who) throw new Error(\"Say who to greet.\");")
+    Text("  const hour = new Date().getHours();")
+    Text("  if (hour < 12) return `Good morning, ${who}!`;")
+    Text("  return `Hello, ${who}!`;")
+    Text("}")
+  Card {row, clear}
+    Card
+      Title("who") {normal}
+      Text("What you put in the brackets: Wave(\"Ada\") sends Ada.") {gray}
+    Card
+      Title("return") {normal}
+      Text("What it gives back. Those words show on the screen.") {gray}
+    Card
+      Title("throw new Error") {normal}
+      Text("What to say when something's wrong. Write it in plain words, because people will read it.") {gray}
+
+  Title("4. Keep the answer") {huge}
+  Text("You don't have to show the words straight away. Keep them in a value, and use them anywhere.") {gray}
+  Card {code, copy}
+    Badge("screens/Home.glide") {gray}
+    Text("greeting is \"\"")
+    Text("")
+    Text("Screen(Home)")
+    Text("  Text(greeting)")
+    Text("  Button(\"Say hello\") → greeting is Wave(\"Ada\")")
+
+  Title("5. Give it a setting") {huge}
+  Text("Say each app that uses Wave has its own shop name. needs: asks for it, and the app fills it in once.") {gray}
+  Card {code, copy}
+    Badge("plugins/wave/wave.glide, the last line") {gray}
+    Text("Action(Wave, from: \"plugins/wave/wave.js\", needs: shopName)")
+  Card {code, copy}
+    Badge("app.glide") {gray}
+    Text("shopName: \"Ada's Bakery\"")
+  Card {code, copy}
+    Badge("plugins/wave/wave.js") {gray}
+    Text("export default function wave(who, { shopName }) {")
+    Text("  if (!who) throw new Error(\"Say who to greet.\");")
+    Text("  return `Hello, ${who}! Welcome to ${shopName}.`;")
+    Text("}")
+  Text("If an app leaves it out, Glide says which setting is missing. Never put a secret key in a setting: anyone who opens the app could read it.") {gray}
+
+  Title("6. Check it") {huge}
+  Text("This looks for anything missing or unsafe, and says how to fix it. It'll ask you to write what your plugin does on the first line of wave.glide.") {gray}
+  Card {code, copy}
+    Badge("In the terminal") {gray}
+    Text("npx glide plugin check wave")
+  Text("To share it, give someone the plugins/wave folder. They put it in their own app's plugins folder, and it works there too.") {gray}
+
+  Divider
+  Card {row, clear}
+    Button("‹ All lessons") {ghost} → /learn
+    Button("See the ready-made plugins") → /gallery
+  Button("I'm stuck") {ghost} → Sheet
+    Title("Stuck? Try these.") {large}
+    Text("Type the commands inside your app's folder, the one with app.glide in it.") {gray}
+    Text("Two words in the name? Put - between them: good-morning. In your app it's GoodMorning.") {gray}
+    Text("Keep npm run dev going while you work. It says what's wrong, with the line, each time you save.") {gray}
+    Link("Open the cheat sheet", to: "/symbols")

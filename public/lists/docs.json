@@ -709,8 +709,361 @@
    "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
   ],
   "prev": "Data()",
-  "next": "Nav",
+  "next": "Choose a backend",
   "words": []
+ },
+ {
+  "name": "Choose a backend",
+  "group": "Data",
+  "sum": "A backend is a computer on the internet that keeps what people save, so it is there on every phone. You only need one if people sign in or share things.",
+  "lines": [
+   "-- 1. Nothing to set up: kept on this phone",
+   "remember notes is empty",
+   "",
+   "-- 2. Supabase: free to start, no server to write",
+   "supabase: \"https://your-project.supabase.co\"",
+   "supabaseKey: \"sb_publishable_...\"",
+   "",
+   "-- 3. A server of your own",
+   "server: \"https://api.example.com\""
+  ],
+  "prev": "Saving",
+  "next": "Connect Supabase",
+  "words": [
+   {
+    "word": "remember",
+    "means": "For one person on one phone, like a to-do list. Start here if you can"
+   },
+   {
+    "word": "supabase:",
+    "means": "For signing in and sharing, when you have no server. Pick this one if you are not sure"
+   },
+   {
+    "word": "server:",
+    "means": "For when you have a server already, or someone who writes them"
+   },
+   {
+    "word": "Not both",
+    "means": "An app uses supabase: or server:, never the two together"
+   }
+  ]
+ },
+ {
+  "name": "Connect Supabase",
+  "group": "Data",
+  "sum": "Supabase keeps your lists online. Two lines in app.glide connect your app to it.",
+  "steps": [
+   "Make a free account at supabase.com, then make a new project. Any name works.",
+   "In the project, open Project Settings, then Data API. Copy the address it shows, the one ending in supabase.co.",
+   "Open API Keys, next to it. Copy the publishable key. It starts with sb_publishable_.",
+   "Put both in app.glide, as below."
+  ],
+  "lines": [
+   "supabase: \"https://your-project.supabase.co\"",
+   "supabaseKey: \"sb_publishable_...\""
+  ],
+  "after": [
+   "The publishable key is safe in your app. Never use the secret key: Glide stops you if you try.",
+   "Next, make a table for your app to read. The next page has one to copy."
+  ],
+  "prev": "Choose a backend",
+  "next": "Make a private table",
+  "words": [
+   {
+    "word": "supabase:",
+    "means": "Your project's address"
+   },
+   {
+    "word": "supabaseKey:",
+    "means": "The key that says which project it is. It opens nothing by itself"
+   }
+  ]
+ },
+ {
+  "name": "Make a private table",
+  "group": "Data",
+  "sum": "A table is a list kept online. This one is a diary where people only ever see their own notes.",
+  "steps": [
+   "In your Supabase project, open the SQL Editor.",
+   "Copy the lines below into it, and press Run. This part is not Glide. It is SQL, the language tables are made with, and you only need it once."
+  ],
+  "lines": [
+   "create table diary (",
+   "  id uuid primary key default gen_random_uuid(),",
+   "  text text not null,",
+   "  done boolean not null default false,",
+   "  owner uuid not null default auth.uid() references auth.users on delete cascade",
+   ");",
+   "grant select, insert, update, delete on diary to authenticated;",
+   "alter table diary enable row level security;",
+   "create policy \"Only my own notes\" on diary for all to authenticated",
+   "  using (owner = auth.uid()) with check (owner = auth.uid());"
+  ],
+  "after": [
+   "Your app can use it now: diary is Data(\"diary\").",
+   "For another table, change diary to its name and text to what you keep in it. Leave the rest."
+  ],
+  "prev": "Connect Supabase",
+  "next": "Sign people in",
+  "words": [
+   {
+    "word": "owner",
+    "means": "Who wrote the row. Supabase fills it in by itself"
+   },
+   {
+    "word": "grant",
+    "means": "Lets people who are signed in use the table"
+   },
+   {
+    "word": "policy",
+    "means": "The rule that keeps notes private. Supabase checks it, so nobody can get around it"
+   }
+  ]
+ },
+ {
+  "name": "Sign people in",
+  "group": "Data",
+  "sum": "People type their email, get a code, and they are in. There are no passwords, and the first time makes their account.",
+  "steps": [
+   "With your own server, this works as it is. Your server sends the code.",
+   "With Supabase, open Authentication, then URL Configuration. Add http://localhost:5180/** under Redirect URLs, and your app's own address when it has one."
+  ],
+  "lines": [
+   "email is \"\"",
+   "code is \"\"",
+   "codeSent is false",
+   "",
+   "Screen(Home)",
+   "  Input(email, hint: \"Your email\") if not signedIn",
+   "  Button(\"Email me a code\") → sendCode[email] then: codeSent is true if not signedIn",
+   "  Input(code, hint: \"The code from the email\") if codeSent and not signedIn",
+   "  Button(\"Sign in\") → signIn[code] if codeSent and not signedIn",
+   "  Text(\"Signed in as \" me.email) if signedIn",
+   "  Button(\"Sign out\") → signOut if signedIn"
+  ],
+  "after": [
+   "At first, Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in.",
+   "Before other people use your app, set up your own email service in Supabase, under SMTP Settings. Then put {{ .Token }} in the Magic link and Confirm sign up emails, and they show the code."
+  ],
+  "prev": "Make a private table",
+  "next": "Use your own server",
+  "words": [
+   {
+    "word": "signedIn",
+    "means": "Yes when someone is signed in"
+   },
+   {
+    "word": "me.email",
+    "means": "Their email"
+   },
+   {
+    "word": "me.id",
+    "means": "Their own id"
+   }
+  ]
+ },
+ {
+  "name": "Use your own server",
+  "group": "Data",
+  "sum": "Have a server, or a friend who writes them? Give Glide its address, and every word works the same. This starts a practice server on your computer.",
+  "steps": [
+   "Open a second terminal in your app's folder. The first one keeps running your app.",
+   "Type the lines below. The first gets the practice server, and the second starts it."
+  ],
+  "lines": [
+   "curl -o server.mjs https://glidelang.dev/server.mjs",
+   "node server.mjs"
+  ],
+  "after": [
+   "It says Ready. Put server: \"http://localhost:3000\" in app.glide, and take out supabase: and supabaseKey: if you have them.",
+   "When someone asks for a code, it shows in this terminal. No email is sent.",
+   "The practice server forgets everything when it stops, so it is only for trying things out."
+  ],
+  "prev": "Sign people in",
+  "next": "What your server answers",
+  "words": [
+   {
+    "word": "server:",
+    "means": "Your server's address. It starts with https://, or http://localhost while you build"
+   },
+   {
+    "word": "Upload",
+    "means": "Sending pictures needs Supabase for now"
+   }
+  ]
+ },
+ {
+  "name": "What your server answers",
+  "group": "Data",
+  "sum": "For whoever writes the server: this is all Glide asks for. Everything sent and answered is JSON.",
+  "lines": [
+   "GET /diary              a list of rows, each with an id",
+   "POST /diary             adds the row it is sent",
+   "PUT /diary              this person's one row, added or changed",
+   "PATCH /diary/7          changes row 7",
+   "DELETE /diary/7         deletes row 7",
+   "POST /sendCode          { email }  sends a code",
+   "POST /signIn            { email, code }  gives { token, user: { id, email } }",
+   "POST /signOut           ends the sign-in"
+  ],
+  "prev": "Use your own server",
+  "next": "Before others use your server",
+  "words": [
+   {
+    "word": "Data",
+    "means": "GET"
+   },
+   {
+    "word": "Add",
+    "means": "POST"
+   },
+   {
+    "word": "Save",
+    "means": "PUT"
+   },
+   {
+    "word": "Change",
+    "means": "PATCH"
+   },
+   {
+    "word": "Delete",
+    "means": "DELETE"
+   },
+   {
+    "word": "Ask(\"name\")",
+    "means": "POST to /name, and the answer comes back"
+   },
+   {
+    "word": "Signed in",
+    "means": "Every request brings Authorization: Bearer and the token"
+   },
+   {
+    "word": "Saying no",
+    "means": "Answer with an error status and { \"error\": \"That name is taken.\" }. People see those words"
+   },
+   {
+    "word": "401",
+    "means": "Signs the person out"
+   },
+   {
+    "word": "CORS",
+    "means": "Your server has to let in your app's address, or the browser blocks it"
+   }
+  ]
+ },
+ {
+  "name": "Before others use your server",
+  "group": "Data",
+  "sum": "The practice server is for learning. A server real people use needs four more things, and none of them change your app.",
+  "steps": [
+   "Keep the rows in a database, so they are still there after a restart.",
+   "Email the sign-in codes, and stop showing them in the terminal. Limit how often one person can ask.",
+   "Let in only your app's own address, where the practice server lets in everyone.",
+   "Put it on a web host that runs Node and gives you an https:// address."
+  ],
+  "lines": [
+   "server: \"https://api.example.com\""
+  ],
+  "after": [
+   "Put the new address in app.glide, as above, and build again.",
+   "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it.",
+   "If this sounds like a lot, use Supabase. It does all four for you."
+  ],
+  "prev": "What your server answers",
+  "next": "Add a plugin",
+  "words": []
+ },
+ {
+  "name": "Add a plugin",
+  "group": "Plugins",
+  "sum": "A plugin gives your app something new, like listening or printing. One line adds it.",
+  "steps": [
+   "Pick one on the Plugins page, where you can try each of them.",
+   "Open the terminal in your app's folder, the one with app.glide in it.",
+   "Type its line, like the one below."
+  ],
+  "lines": [
+   "npx glide add listen"
+  ],
+  "after": [
+   "Glide copies it into plugins/listen, and says how to use it.",
+   "Use its name after an arrow: Button(\"Speak a note\") → note is Listen.",
+   "To take it out, delete its folder and the lines that use it.",
+   "To get a newer one, delete its folder and add it again."
+  ],
+  "prev": "Before others use your server",
+  "next": "Make a plugin",
+  "words": [
+   {
+    "word": "npx glide add",
+    "means": "On its own, shows every plugin"
+   }
+  ]
+ },
+ {
+  "name": "Make a plugin",
+  "group": "Plugins",
+  "sum": "A plugin of your own is a folder with two small files. One line makes it, and it works straight away.",
+  "steps": [
+   "Open the terminal in your app's folder.",
+   "Type the first line below. Change wave to your plugin's name.",
+   "Type the second line when you have finished it, to see if anything needs fixing."
+  ],
+  "lines": [
+   "npx glide plugin new wave",
+   "npx glide plugin check wave"
+  ],
+  "after": [
+   "plugins/wave/wave.glide says what it is called and how to use it.",
+   "plugins/wave/wave.js says what it does. This part is JavaScript.",
+   "Try it: Button(\"Say hello\") → Wave(\"Ada\").",
+   "To share it, give someone the folder. They put it in their own plugins folder."
+  ],
+  "prev": "Add a plugin",
+  "next": "Plugin settings",
+  "words": [
+   {
+    "word": "good-morning",
+    "means": "Two words? Put - between them. In your app it is GoodMorning"
+   },
+   {
+    "word": "Only Glide?",
+    "means": "If you just want to reuse a few lines, make a Part instead. It needs no JavaScript"
+   }
+  ]
+ },
+ {
+  "name": "Plugin settings",
+  "group": "Plugins",
+  "sum": "Some plugins need something from each app, like a shop's name or a map key. needs: asks for it.",
+  "lines": [
+   "-- plugins/wave/wave.glide",
+   "Action(Wave, from: \"plugins/wave/wave.js\", needs: shopName)",
+   "",
+   "-- app.glide",
+   "shopName: \"Ada's Bakery\"",
+   "",
+   "// plugins/wave/wave.js",
+   "export default function wave(who, { shopName }) {",
+   "  return `Hello, ${who}! Welcome to ${shopName}.`;",
+   "}"
+  ],
+  "prev": "Make a plugin",
+  "next": "Nav",
+  "words": [
+   {
+    "word": "needs:",
+    "means": "The settings it asks for. For more than one, put a comma between them"
+   },
+   {
+    "word": "Left out?",
+    "means": "Glide says which setting is missing"
+   },
+   {
+    "word": "Secret keys",
+    "means": "Never put one here. Anyone who opens the app could read it"
+   }
+  ]
  },
  {
   "name": "Nav",
@@ -720,7 +1073,7 @@
    "Nav(top, Start → /, Learn → /learn)",
    "  Button(\"Get started\") → /learn"
   ],
-  "prev": "Saving",
+  "prev": "Plugin settings",
   "next": "Screens and [ ]",
   "words": []
  },
