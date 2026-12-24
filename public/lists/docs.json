@@ -68,7 +68,8 @@
   "sum": "Your AI can write Glide, and you can read what it wrote. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
   "steps": [
    "New app? The guide is already in its folder, so there is nothing to do.",
-   "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays."
+   "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
+   "After that, npm run dev and npm run build update the guide each time you get a newer Glide."
   ],
   "lines": [
    "npm install @glide-dev/cli@latest",
