@@ -17,7 +17,7 @@ Screen(Gallery)
             Title(p.name) {large, teal}
             Text(p.what)
             Text(p.fact) {small, gray}
-          Card {code, copy, wide}
+          Card {code, copy}
             Text(p.add)
       Otherwise
         Card {clear}
