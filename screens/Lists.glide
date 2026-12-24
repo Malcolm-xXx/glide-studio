@@ -156,7 +156,7 @@ Screen(Lists, in: Learn)
         Text("Button(\"Fill in\") → site is Ask(\"read-manifest\", link: link)")
     Card
       Title("Signed in, and staying in") {large}
-      Text("sendCode emails a code and signIn checks it. A sign-in that runs out is renewed by itself, once, so people aren't thrown out halfway.") {gray}
+      Text("sendCode emails a code and signIn checks it. A sign-in that runs out is renewed by itself, once, so people aren't thrown out halfway. What they read while signed in always comes from the internet, so the next person on that phone never sees it. Lists everyone can read still show offline.") {gray}
       Card {code}
         Text("Button(\"Email me a code\") → sendCode[email]")
         Text("Button(\"Sign in\") → signIn[code]")

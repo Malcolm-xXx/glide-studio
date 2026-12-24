@@ -60,6 +60,9 @@ Screen(Plugins, in: Learn)
       Title("Some use JavaScript.") {normal}
       Text("For things plain Glide can't do yet, like confetti. That code runs in your app, so only add plugins you trust.") {gray}
     Card
+      Title("Some give an answer back.") {normal}
+      Text("Write → place is Location, and the answer is kept in place. If someone closes it without answering, nothing changes.") {gray}
+    Card
       Title("npx glide add on its own lists them.") {normal}
       Text("Every plugin says what it does and how to use it, right after you add it.") {gray}
   Card {depth}
