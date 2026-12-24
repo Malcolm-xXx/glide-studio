@@ -54,5 +54,10 @@ counting is false
 -- Lesson 7: the two-step drawer, on its second step.
 stayStep is false
 
+-- The Plugins page: the plugin that's picked, and what its phone has heard and found.
+pluginPick is "Listen"
+spokenNote is ""
+foundPlace is empty
+
 Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)
   Button("Get started") {drop} → /learn

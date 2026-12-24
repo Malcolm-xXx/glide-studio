@@ -1,0 +1,11 @@
+-- The Plugins page: what the picked plugin does, and the two lines that put it in your app.
+Part(PluginInfo, what, more, add, line)
+  Card {clear}
+    Title(what) {huge}
+    Text(more) {gray}
+    Card {code}
+      Badge("In the terminal") {gray}
+      Text(add)
+      Text("")
+      Badge("In a screen") {gray}
+      Text(line)

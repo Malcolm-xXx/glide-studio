@@ -41,33 +41,11 @@ Screen(Plugins, in: Learn)
       Badge("screens/Home.glide") {gray}
       Text("Button(\"I did it\") → Confetti")
 
-  Title("The gallery") {huge}
-  Text("Plugins that come with Glide. Each one works on this page.") {gray}
   Card {row, clear}
-    Card
-      Badge("confetti") {coral}
-      Title("A moment worth cheering.") {normal}
-      Text("Colored paper across the screen, for a few seconds.") {gray}
-      Text("Add it: npx glide add confetti") {small, gray}
-      Card {code}
-        Text("→ Confetti")
-      Button("Try it") {ghost} → Confetti
-    Card
-      Badge("share") {blue}
-      Title("Send it to a friend.") {normal}
-      Text("The phone's own share sheet. On a computer, it copies instead.") {gray}
-      Text("Add it: npx glide add share") {small, gray}
-      Card {code}
-        Text("→ Share(\"words\", \"link\")")
-      Button("Try it") {ghost} → Share("I'm learning to make apps in plain English with Glide.")
-    Card
-      Badge("cards") {purple}
-      Title("Cards, ready to use.") {normal}
-      Text("A number, a quote and a tip, made in plain Glide.") {gray}
-      Text("Add it: npx glide add cards") {small, gray}
-      Card {code}
-        Text("Stat(10, \"lessons\")")
-      Stat(10, "lessons")
+    Card {clear}
+      Title("Eight plugins to start with") {huge}
+      Text("Turn talking into words, read out loud, find where someone is, save a date, print a page and more. Try each one on a live phone.") {gray}
+      Button("Try the plugins") → /gallery
 
   Title("Good to know") {huge}
   Card {row, clear}
