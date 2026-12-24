@@ -31,6 +31,10 @@
    "npm run dev",
    "npm run build"
   ],
+  "after": [
+   "npm run dev tells you when a newer Glide is out, at most once a day. It only asks npm for the latest version number, and it never updates by itself.",
+   "Don't want the notice? Set GLIDE_UPDATES=off on your computer."
+  ],
   "prev": "Install Glide",
   "next": "Your first app",
   "words": []
