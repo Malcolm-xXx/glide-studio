@@ -76,7 +76,7 @@
  {
   "name": "Write Glide with AI",
   "group": "Get started",
-  "sum": "Your AI can write Glide, and you can read what it wrote. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
+  "sum": "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
   "steps": [
    "New app? The guide is already in its folder, so there is nothing to do.",
    "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
