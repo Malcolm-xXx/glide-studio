@@ -54,8 +54,12 @@ counting is false
 -- Lesson 7: the two-step drawer, on its second step.
 stayStep is false
 
--- The Plugins page: the plugin that's picked, and what its phone has heard and found.
-pluginPick is "Listen"
+-- Plugins: the list (in a file), what's typed in its search, the kind that's picked, the tab that's open, and what the phone has heard and found.
+plugins is Data("lists/plugins.json")
+pluginKinds is Data("lists/plugin-kinds.json")
+pluginSearch is ""
+pluginKind is "All plugins"
+pluginTab is "Example"
 spokenNote is ""
 foundPlace is empty
 

@@ -1,80 +1,33 @@
--- Plugins: pick one, and the phone beside it does it for real.
+-- Plugins: search for what you want your app to do. Each plugin opens its own page, with a phone that runs it for real.
+-- The plugins are in public/lists/plugins.json: what each does, where it works, what it asks for, and its example lines.
 Screen(Gallery)
-  Title("Add a plugin. Your app can do more.") {giant}
-  Text("Each one is a single command and a single line of Glide. Pick one and try it on the phone.") {gray}
-  Choice(pluginPick, "Listen", "Speak", "Location", "Calendar", "Print", "Share", "Confetti", "Cards")
+  Title("What should your app do?") {giant}
+  Input(pluginSearch, hint: "Search plugins: voice, map, date…") {drop}
+  Text("Plugins add new things to your app. Each takes one command, and you can try it here first.") {gray}
+
+  Card {side}
+    Card {clear}
+      Text("Show") {small, bold, gray}
+      List(each k in pluginKinds)
+        KindLink(k)
+
+    List(each p in plugins if p.words has pluginSearch and p.kinds has pluginKind)
+      Card → pluginTab is "Example" then: /plugin[p]
+        Card {row, clear}
+          Card {clear}
+            Title(p.name) {large, teal}
+            Text(p.what)
+            Text(p.fact) {small, gray}
+          Card {code, wide}
+            Text(p.add)
+      Otherwise
+        Card {clear}
+          Title("No plugin does that yet.") {large}
+          Text("Try another word, or make it yourself: a part of your own takes a few lines.") {gray}
+          Button("Show them all") {ghost} → pluginSearch is "" then: pluginKind is "All plugins"
 
   Card {row, clear}
     Card {clear}
-      PluginInfo("Turn talking into words.", "It stops by itself when they stop talking. The phone asks before it turns on the microphone. Works in Chrome, Edge and Safari.", "npx glide add listen", "Button(\"Speak a note\") → note is Listen") if pluginPick is "Listen"
-      PluginInfo("Read words out loud.", "It uses the phone's own voice, so there's nothing to download. Speak with nothing in the quotes goes quiet.", "npx glide add speak", "Button(\"Read to me\") → Speak(story)") if pluginPick is "Speak"
-      PluginInfo("Know where they are.", "The phone asks first, and the place stays in your app. You get the numbers and a map link.", "npx glide add location", "Button(\"Find me\") → place is Location") if pluginPick is "Location"
-      PluginInfo("Put it in their calendar.", "It makes an event that every phone and computer calendar can open. Write days and times the way you'd say them.", "npx glide add calendar", "Button(\"Save the date\") → Calendar(\"Rooftop party\", on: \"31 December\", at: \"9pm\")") if pluginPick is "Calendar"
-      PluginInfo("Print it, or keep a PDF.", "The paper comes out white with dark words. The menu and the buttons are left out.", "npx glide add print", "Button(\"Print\") → Print") if pluginPick is "Print"
-      PluginInfo("Send it to a friend.", "It opens the phone's own share menu. On most computers it copies the link instead.", "npx glide add share", "Button(\"Tell a friend\") → Share(\"Learn Glide with me\", \"https://…\")") if pluginPick is "Share"
-      PluginInfo("Cheer for them.", "Colored paper falls for a moment, then it's gone. Phones set to less motion skip it.", "npx glide add confetti", "Button(\"I did it\") → Confetti") if pluginPick is "Confetti"
-      PluginInfo("Cards, ready to use.", "A number, a quote and a tip. They're written in plain Glide, so you can open them and change anything.", "npx glide add cards", "Stat(8, \"glasses today\")") if pluginPick is "Cards"
-    Card {phone}
-      Card {clear} if pluginPick is "Listen"
-        Title("Notes") {huge}
-        Card {purple}
-          Text("Say what you need to remember.") {gray} if spokenNote is ""
-          Title(spokenNote) {normal} if spokenNote is not ""
-        Button("Speak a note") → spokenNote is Listen
-      Card {clear} if pluginPick is "Speak"
-        Title("Bedtime") {huge}
-        Card {blue}
-          Title("Ray looked up at the moon, spread his wings, and glided home.") {normal}
-        Button("Read to me") → Speak("Ray looked up at the moon, spread his wings, and glided home.")
-        Button("Stop") {ghost} → Speak("")
-      Card {clear} if pluginPick is "Location"
-        Title("Where am I?") {huge}
-        Card {teal}
-          Text("Tap the button to find out.") {gray} if not foundPlace.lat
-          Title(foundPlace.lat ", " foundPlace.lng) {normal} if foundPlace.lat
-          Link("See it on a map", to: foundPlace.map)
-        Button("Find me") → foundPlace is Location
-      Card {clear} if pluginPick is "Calendar"
-        Title("You're invited") {huge}
-        Card {coral}
-          Title("Rooftop party") {large}
-          Text("31 December, 9pm")
-          Text("Lagos") {gray}
-        Button("Save the date") → Calendar("Rooftop party", on: "31 December", at: "9pm", place: "Lagos")
-      Card {clear} if pluginPick is "Print"
-        Title("Jollof rice") {huge}
-        Card {amber}
-          Text("Rice, 3 cups")
-          Text("Tomatoes, 6")
-          Text("Peppers, 2")
-          Text("Stock, 3 cups")
-        Button("Print") → Print
-        Text("Here, it prints this page.") {small, gray}
-      Card {clear} if pluginPick is "Share"
-        Title("Good news") {huge}
-        Card {blue}
-          Title("You can make an app in plain English.") {normal}
-          Text("Someone you know would like this.") {gray}
-        Button("Tell a friend") → Share("I'm learning to make apps in plain English with Glide.")
-      Card {clear} if pluginPick is "Confetti"
-        Title("Day 7") {huge}
-        Card {green}
-          Title("A whole week of water.") {large}
-          Text("Eight glasses, seven days in a row.") {gray}
-        Button("I did it") → Confetti
-      Card {clear} if pluginPick is "Cards"
-        Stat(8, "glasses today")
-        Quote("Mantas don't flap. They glide.", "Ray")
-        Tip("Drink a glass when you wake up.")
-
-  Title("Before you add one") {huge}
-  Card {row, clear}
-    Card {clear}
-      Title("It's a folder you can open.") {normal}
-      Text("A plugin is copied into your app, in plugins. Read it, change it, or delete the folder and its lines to take it out.") {gray}
-    Card {clear}
-      Title("It runs inside your app.") {normal}
-      Text("Most use a little JavaScript, which can see what your app sees. Only add plugins you trust.") {gray}
-  Card {row, clear}
-    Button("Make your own part") → /plugins
-    Button("Read the docs") {ghost} → /docs
+      Title("Want one that isn't here?") {huge}
+      Text("Lesson 9 shows how to make a part of your own and use it on every screen.") {gray}
+      Button("Make your own part") → /plugins

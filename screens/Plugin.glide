@@ -1,0 +1,75 @@
+-- One plugin's page: what it does, how to add it, and a phone that runs it for real.
+Screen(Plugin[plugin], in: Gallery)
+  Link("‹ All plugins", to: "/gallery")
+  Card {row, clear}
+    Card {clear}
+      Title(plugin.name) {giant}
+      Title(plugin.what) {large}
+      Card {code}
+        Text(plugin.add)
+      Text(plugin.fact) {gray}
+      Choice(pluginTab, "Example", "Add it", "Good to know")
+      Card {code} if pluginTab is "Example"
+        List(each l in plugin.lines)
+          Text(l)
+      Card {clear} if pluginTab is "Add it"
+        Text("1. Open the terminal in your app's folder, the one with app.glide in it.")
+        Text("2. Type the line above and press Enter.")
+        Text("3. Copy the example into a screen, and save.")
+      Card {clear} if pluginTab is "Good to know"
+        List(each n in plugin.notes)
+          Text(n)
+        Text(plugin.made)
+        Text("A plugin is a folder inside your app. Its code can see what your app sees, so only add plugins you trust.") {gray}
+    Card {phone}
+      Card {clear} if plugin.name is "Listen"
+        Title("Notes") {huge}
+        Card {purple}
+          Text("Say what you need to remember.") {gray} if spokenNote is ""
+          Title(spokenNote) {normal} if spokenNote is not ""
+        Button("Speak a note") → spokenNote is Listen
+      Card {clear} if plugin.name is "Speak"
+        Title("Bedtime") {huge}
+        Card {blue}
+          Title("Ray looked up at the moon, spread his wings, and glided home.") {normal}
+        Button("Read to me") → Speak("Ray looked up at the moon, spread his wings, and glided home.")
+        Button("Stop") {ghost} → Speak("")
+      Card {clear} if plugin.name is "Location"
+        Title("Where am I?") {huge}
+        Card {teal}
+          Text("Tap the button to find out.") {gray} if not foundPlace.lat
+          Title(foundPlace.lat ", " foundPlace.lng) {normal} if foundPlace.lat
+          Link("See it on a map", to: foundPlace.map)
+        Button("Find me") → foundPlace is Location
+      Card {clear} if plugin.name is "Calendar"
+        Title("You're invited") {huge}
+        Card {coral}
+          Title("Rooftop party") {large}
+          Text("31 December, 9pm")
+          Text("Lagos") {gray}
+        Button("Save the date") → Calendar("Rooftop party", on: "31 December", at: "9pm", place: "Lagos")
+      Card {clear} if plugin.name is "Print"
+        Title("Jollof rice") {huge}
+        Card {amber}
+          Text("Rice, 3 cups")
+          Text("Tomatoes, 6")
+          Text("Peppers, 2")
+          Text("Stock, 3 cups")
+        Button("Print") → Print
+        Text("Here, it prints this page.") {small, gray}
+      Card {clear} if plugin.name is "Share"
+        Title("Good news") {huge}
+        Card {blue}
+          Title("You can make an app in plain English.") {normal}
+          Text("Someone you know would like this.") {gray}
+        Button("Tell a friend") → Share("I'm learning to make apps in plain English with Glide.")
+      Card {clear} if plugin.name is "Confetti"
+        Title("Day 7") {huge}
+        Card {green}
+          Title("A whole week of water.") {large}
+          Text("Eight glasses, seven days in a row.") {gray}
+        Button("I did it") → Confetti
+      Card {clear} if plugin.name is "Cards"
+        Stat(8, "glasses today")
+        Quote("Mantas don't flap. They glide.", "Ray")
+        Tip("Drink a glass when you wake up.")

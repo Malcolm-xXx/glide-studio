@@ -1,0 +1,160 @@
+[
+ {
+  "id": "listen",
+  "name": "Listen",
+  "what": "Turn talking into words.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Listen Turn talking into words. voice speech microphone dictate notes type hear talk speak",
+  "add": "npx glide add listen",
+  "lines": [
+   "note is \"\"",
+   "",
+   "Screen(Home)",
+   "  Text(note)",
+   "  Button(\"Speak a note\") → note is Listen"
+  ],
+  "notes": [
+   "It stops by itself when they stop talking. Tapping the Listening button ends it early.",
+   "If they say nothing, the note stays as it was.",
+   "To turn speech into words, some browsers send the sound to the company that makes them."
+  ],
+  "kinds": "All plugins, Talking",
+  "fact": "Works in Chrome, Edge and Safari. The phone asks before it turns on the microphone."
+ },
+ {
+  "id": "speak",
+  "name": "Speak",
+  "what": "Read words out loud.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Speak Read words out loud. voice talk sound audio read aloud story hear",
+  "add": "npx glide add speak",
+  "lines": [
+   "Screen(Home)",
+   "  Button(\"Read to me\") → Speak(\"Time for a glass of water\")",
+   "  Button(\"Stop\") → Speak(\"\")"
+  ],
+  "notes": [
+   "It uses the voice already on the phone, so every phone sounds a little different.",
+   "New words take over from old ones. Speak(\"\") goes quiet.",
+   "What comes after then: waits until it has finished."
+  ],
+  "kinds": "All plugins, Talking",
+  "fact": "Works in every main browser. Needs no permission."
+ },
+ {
+  "id": "location",
+  "name": "Location",
+  "what": "Find where someone is.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Location Find where someone is. map place gps where near address",
+  "add": "npx glide add location",
+  "lines": [
+   "place is empty",
+   "",
+   "Screen(Home)",
+   "  Button(\"Find me\") → place is Location",
+   "  Link(\"See it on a map\", to: place.map)"
+  ],
+  "notes": [
+   "place.lat and place.lng are the numbers. place.map is a web page with the spot marked.",
+   "The place stays in your app. It only goes anywhere if you send it.",
+   "If they say no, the app says how to turn it on later."
+  ],
+  "kinds": "All plugins, Places and dates",
+  "fact": "Works in every main browser. The phone asks before it shares where they are."
+ },
+ {
+  "id": "calendar",
+  "name": "Calendar",
+  "what": "Save a date to their own calendar.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Calendar Save a date to their own calendar. event date time party reminder day schedule",
+  "add": "npx glide add calendar",
+  "lines": [
+   "Screen(Home)",
+   "  Button(\"Save the date\") → Calendar(\"Rooftop party\", on: \"31 December\", at: \"9pm\", place: \"Lagos\")"
+  ],
+  "notes": [
+   "Write the day as \"tomorrow\", \"31 December\" or \"2026-12-31\". Leave out on: for today.",
+   "Write the time as \"9pm\" or \"21:30\". Leave out at: for the whole day.",
+   "It makes an event file. They open it, and their calendar adds it. An event lasts an hour."
+  ],
+  "kinds": "All plugins, Places and dates",
+  "fact": "Works in every main browser. Needs no permission."
+ },
+ {
+  "id": "print",
+  "name": "Print",
+  "what": "Print a screen, or keep it as a PDF.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Print Print a screen, or keep it as a PDF. paper pdf save document receipt recipe",
+  "add": "npx glide add print",
+  "lines": [
+   "Screen(Home)",
+   "  Button(\"Print\") → Print"
+  ],
+  "notes": [
+   "The paper is white with dark words.",
+   "The menu and the buttons are left out.",
+   "To keep a PDF, they pick Save as PDF in the print box."
+  ],
+  "kinds": "All plugins, Sending and saving",
+  "fact": "Works in every main browser. Needs no permission."
+ },
+ {
+  "id": "share",
+  "name": "Share",
+  "what": "Send something to a friend.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Share Send something to a friend. send message link copy invite whatsapp",
+  "add": "npx glide add share",
+  "lines": [
+   "Screen(Home)",
+   "  Button(\"Tell a friend\") → Share(\"Look at this\", \"https://example.com\")"
+  ],
+  "notes": [
+   "It opens the phone's own share menu.",
+   "Where there's no share menu, like on many computers, it copies the link and says so."
+  ],
+  "kinds": "All plugins, Sending and saving",
+  "fact": "Works in every main browser. Needs no permission."
+ },
+ {
+  "id": "confetti",
+  "name": "Confetti",
+  "what": "Cheer when something goes well.",
+  "made": "Written in JavaScript, so you don't have to.",
+  "words": "Confetti Cheer when something goes well. celebrate party fun win paper done animation",
+  "add": "npx glide add confetti",
+  "lines": [
+   "Screen(Home)",
+   "  Button(\"I did it\") → Confetti then: Toast(\"Well done!\")"
+  ],
+  "notes": [
+   "It falls for under three seconds, then it's gone.",
+   "Phones set to less motion skip it."
+  ],
+  "kinds": "All plugins, Looks",
+  "fact": "Works in every main browser. Needs no permission."
+ },
+ {
+  "id": "cards",
+  "name": "Cards",
+  "what": "A number, a quote and a tip, ready to use.",
+  "made": "Written in plain Glide.",
+  "words": "Cards A number, a quote and a tip, ready to use. stat quote tip design look number parts",
+  "add": "npx glide add cards",
+  "lines": [
+   "Screen(Home)",
+   "  Stat(8, \"glasses today\")",
+   "  Quote(\"Mantas don't flap. They glide.\", \"Ray\")",
+   "  Tip(\"Drink a glass when you wake up.\")"
+  ],
+  "notes": [
+   "All three are written in plain Glide. Open plugins/cards/cards.glide to see how.",
+   "Change their colors and sizes there, and every card in your app changes."
+  ],
+  "kinds": "All plugins, Looks",
+  "fact": "Works in every browser. Needs no permission."
+ }
+]

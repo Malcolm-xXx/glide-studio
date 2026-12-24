@@ -1,0 +1,6 @@
+-- One kind of plugin in the menu beside the list: lit up while it's the one showing.
+Part(KindLink, k)
+  Card {row, teal, drop} if pluginKind is k.name
+    Text(k.name) {bold}
+  Card {row, clear} → pluginKind is k.name  if not pluginKind is k.name
+    Text(k.name) {gray}
