@@ -59,5 +59,5 @@ pluginPick is "Listen"
 spokenNote is ""
 foundPlace is empty
 
-Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)
+Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Plugins → /gallery, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)
   Button("Get started") {drop} → /learn

@@ -1,5 +1,5 @@
 -- Plugins: pick one, and the phone beside it does it for real.
-Screen(Gallery, in: Learn)
+Screen(Gallery)
   Title("Add a plugin. Your app can do more.") {giant}
   Text("Each one is a single command and a single line of Glide. Pick one and try it on the phone.") {gray}
   Choice(pluginPick, "Listen", "Speak", "Location", "Calendar", "Print", "Share", "Confetti", "Cards")
