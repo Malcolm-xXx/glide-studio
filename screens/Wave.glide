@@ -85,7 +85,11 @@ Screen(Wave, in: Learn)
   Card {code, copy}
     Badge("In the terminal") {gray}
     Text("npx glide plugin check wave")
-  Text("To share it, give someone the plugins/wave folder. They put it in their own app's plugins folder, and it works there too.") {gray}
+
+  Title("7. Share it") {huge}
+  Text("Send it to the shared list on GitHub. A person reads every plugin first. Once yours is in, anyone can add it with npx glide add.") {gray}
+  Link("How to send your plugin", to: "https://github.com/Malcolm-xXx/glide-plugins/blob/main/CONTRIBUTING.md")
+  Text("Just for a friend? Give them the plugins/wave folder. They put it in their own app's plugins folder, and it works there too.") {gray}
 
   Divider
   Card {row, clear}

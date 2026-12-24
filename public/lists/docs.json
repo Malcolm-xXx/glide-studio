@@ -1091,6 +1091,10 @@
     "means": "On its own, shows every plugin"
    },
    {
+    "word": "Made by other people:",
+    "means": "Shared plugins are listed under these words. A person read each one, but its JavaScript can see everything in your app, so look through its files first"
+   },
+   {
     "word": "→ place is Location",
     "means": "Some plugins find something out. This keeps the answer in place"
    },
@@ -1119,7 +1123,8 @@
    "plugins/wave/wave.glide says what it is called and how to use it.",
    "plugins/wave/wave.js says what it does. This part is JavaScript.",
    "Try it: Button(\"Say hello\") → Wave(\"Ada\").",
-   "To share it, give someone the folder. They put it in their own plugins folder."
+   "To share it with everyone, send it to github.com/Malcolm-xXx/glide-plugins. A person reads it first, then anyone can add it with npx glide add.",
+   "Just for a friend? Give them the folder. They put it in their own plugins folder."
   ],
   "prev": "Add a plugin",
   "next": "Plugin settings",

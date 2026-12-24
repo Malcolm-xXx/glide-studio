@@ -66,9 +66,10 @@ Screen(Plugins, in: Learn)
       Title("npx glide add on its own lists them.") {normal}
       Text("Every plugin says what it does and how to use it, right after you add it.") {gray}
   Card {depth}
-    Badge("Coming to Glide") {gray}
+    Badge("New") {teal}
     Title("Share your own plugins.") {large}
-    Text("Made a part other people would like? Next, there'll be a place to share plugins and add other people's. It'll be in What's new when it lands.") {gray}
+    Text("Made a plugin other people would like? Send it to the shared list on GitHub. A person reads it first, and then anyone can add it with npx glide add.") {gray}
+    Link("Share a plugin on GitHub", to: "https://github.com/Malcolm-xXx/glide-plugins")
 
   Divider
   Card {row, clear}

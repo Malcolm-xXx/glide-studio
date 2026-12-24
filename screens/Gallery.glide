@@ -29,5 +29,9 @@ Screen(Gallery)
   Card {row, clear}
     Card {clear}
       Title("Want one that isn't here?") {huge}
-      Text("Lesson 9 shows how to make a part of your own and use it on every screen.") {gray}
-      Button("Make your own part") → /plugins
+      Text("Make it yourself, step by step. The first line gives you a plugin that already works.") {gray}
+      Button("Make your own plugin") → /wave
+    Card {clear}
+      Title("Made one? Share it.") {huge}
+      Text("Send it to the shared list on GitHub. A person reads every plugin before anyone can add it.") {gray}
+      Link("Share a plugin on GitHub", to: "https://github.com/Malcolm-xXx/glide-plugins")
