@@ -5,11 +5,11 @@ Screen(Plugin[plugin], in: Gallery)
     Card {clear}
       Title(plugin.name) {giant}
       Title(plugin.what) {large}
-      Card {code}
+      Card {code, copy}
         Text(plugin.add)
       Text(plugin.fact) {gray}
       Choice(pluginTab, "Example", "Add it", "Good to know")
-      Card {code} if pluginTab is "Example"
+      Card {code, copy} if pluginTab is "Example"
         List(each l in plugin.lines)
           Text(l)
       Card {clear} if pluginTab is "Add it"
@@ -20,6 +20,7 @@ Screen(Plugin[plugin], in: Gallery)
         List(each n in plugin.notes)
           Text(n)
         Text(plugin.made)
+        Text("To get a newer version, delete the plugin's folder and add it again. Changes you made in that folder go too.")
         Text("A plugin is a folder inside your app. Its code can see what your app sees, so only add plugins you trust.") {gray}
     Card {phone}
       Card {clear} if plugin.name is "Listen"
@@ -73,3 +74,24 @@ Screen(Plugin[plugin], in: Gallery)
         Stat(8, "glasses today")
         Quote("Mantas don't flap. They glide.", "Ray")
         Tip("Drink a glass when you wake up.")
+
+  Title("Every way to write it") {huge}
+  List(each w in plugin.ways)
+    Card {row, clear}
+      Card {clear}
+        Text(w.does)
+      Card {code, copy}
+        Text(w.write)
+
+  Title("What you get back") {huge}
+  List(each b in plugin.back)
+    Text(b)
+
+  Title("If something goes wrong") {huge} if plugin.wrong.count
+  Text("You don't have to write any of this. The plugin does it for you.") {gray} if plugin.wrong.count
+  List(each x in plugin.wrong)
+    Card {row, clear}
+      Card {clear}
+        Text(x.when) {bold}
+      Card {clear}
+        Text(x.then) {gray}

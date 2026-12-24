@@ -19,7 +19,43 @@
    "To turn speech into words, some browsers send the sound to the company that makes them."
   ],
   "kinds": "All plugins, Talking",
-  "fact": "Works in Chrome, Edge and Safari. The phone asks before it turns on the microphone."
+  "fact": "Version 1.0. Works in Chrome, Edge and Safari. The phone asks before it turns on the microphone.",
+  "ways": [
+   {
+    "write": "Button(\"Speak a note\") → note is Listen",
+    "does": "Listens, then keeps what they said in note."
+   },
+   {
+    "write": "Button(\"Speak\") → note is Listen then: Toast(\"Saved\")",
+    "does": "Does something next, once it has heard them."
+   },
+   {
+    "write": "Button(\"Speak\") → note is Listen catch: Toast(\"Try typing it\")",
+    "does": "Says your own words when it can't listen."
+   }
+  ],
+  "back": [
+   "The words they said, as text.",
+   "If they end it without saying anything, note stays as it was."
+  ],
+  "wrong": [
+   {
+    "when": "They say no to the microphone",
+    "then": "The app tells them they can turn it on in the browser's settings."
+   },
+   {
+    "when": "It hears nothing",
+    "then": "It asks them to try again, a little closer."
+   },
+   {
+    "when": "There's no internet",
+    "then": "It says that listening needs the internet."
+   },
+   {
+    "when": "The browser can't listen, like Firefox",
+    "then": "It suggests Chrome or Safari."
+   }
+  ]
  },
  {
   "id": "speak",
@@ -39,7 +75,38 @@
    "What comes after then: waits until it has finished."
   ],
   "kinds": "All plugins, Talking",
-  "fact": "Works in every main browser. Needs no permission."
+  "fact": "Version 1.0. Works in every main browser. Needs no permission.",
+  "ways": [
+   {
+    "write": "Button(\"Read to me\") → Speak(\"Time for a glass of water\")",
+    "does": "Reads those words out loud."
+   },
+   {
+    "write": "Button(\"Read to me\") → Speak(story)",
+    "does": "Reads what's in a value, like a story or a note."
+   },
+   {
+    "write": "Button(\"Read to me\") → Speak(story) then: Toast(\"The end\")",
+    "does": "Waits until the reading is over, then does the next thing."
+   },
+   {
+    "write": "Button(\"Stop\") → Speak(\"\")",
+    "does": "Goes quiet."
+   }
+  ],
+  "back": [
+   "Nothing. It only speaks."
+  ],
+  "wrong": [
+   {
+    "when": "The browser can't read out loud",
+    "then": "The app says so."
+   },
+   {
+    "when": "They tap again while it's reading",
+    "then": "The new words take over from the old ones."
+   }
+  ]
  },
  {
   "id": "location",
@@ -61,7 +128,39 @@
    "If they say no, the app says how to turn it on later."
   ],
   "kinds": "All plugins, Places and dates",
-  "fact": "Works in every main browser. The phone asks before it shares where they are."
+  "fact": "Version 1.0. Works in every main browser. The phone asks before it shares where they are.",
+  "ways": [
+   {
+    "write": "Button(\"Find me\") → place is Location",
+    "does": "Finds where they are, and keeps it in place."
+   },
+   {
+    "write": "Text(place.lat \", \" place.lng)",
+    "does": "Shows the two numbers."
+   },
+   {
+    "write": "Link(\"See it on a map\", to: place.map)",
+    "does": "Opens a web map with the spot marked."
+   },
+   {
+    "write": "Button(\"Find me\") → place is Location catch: Toast(\"Type your town\")",
+    "does": "Says your own words when it can't find them."
+   }
+  ],
+  "back": [
+   "place.lat and place.lng are the two numbers that say where they are.",
+   "place.map is the address of a web page with the spot marked."
+  ],
+  "wrong": [
+   {
+    "when": "They say no",
+    "then": "The app tells them they can turn it on in the browser's settings."
+   },
+   {
+    "when": "Their location is off, or can't be found",
+    "then": "It asks them to check that location is on, then try again."
+   }
+  ]
  },
  {
   "id": "calendar",
@@ -80,7 +179,34 @@
    "It makes an event file. They open it, and their calendar adds it. An event lasts an hour."
   ],
   "kinds": "All plugins, Places and dates",
-  "fact": "Works in every main browser. Needs no permission."
+  "fact": "Version 1.0. Works in every main browser. Needs no permission.",
+  "ways": [
+   {
+    "write": "Button(\"Save the date\") → Calendar(\"Rooftop party\", on: \"31 December\", at: \"9pm\", place: \"Lagos\")",
+    "does": "The name, the day, the time and the place."
+   },
+   {
+    "write": "Button(\"Remind me\") → Calendar(\"Water the plants\", on: \"tomorrow\")",
+    "does": "With no time, it lasts the whole day."
+   },
+   {
+    "write": "Button(\"Save it\") → Calendar(event.name, on: event.day, at: event.time)",
+    "does": "Uses what's in your own list."
+   }
+  ],
+  "back": [
+   "Nothing in your app. They get an event file to open, and their calendar adds it."
+  ],
+  "wrong": [
+   {
+    "when": "It can't read the day",
+    "then": "The app shows how to write one, like 31 December or 2026-12-31."
+   },
+   {
+    "when": "It can't read the time",
+    "then": "The app shows how to write one, like 9pm or 21:30."
+   }
+  ]
  },
  {
   "id": "print",
@@ -99,7 +225,26 @@
    "To keep a PDF, they pick Save as PDF in the print box."
   ],
   "kinds": "All plugins, Sending and saving",
-  "fact": "Works in every main browser. Needs no permission."
+  "fact": "Version 1.0. Works in every main browser. Needs no permission.",
+  "ways": [
+   {
+    "write": "Button(\"Print\") → Print",
+    "does": "Opens the print box with the screen they're on."
+   }
+  ],
+  "back": [
+   "Nothing. The print box takes over."
+  ],
+  "wrong": [
+   {
+    "when": "The browser can't print",
+    "then": "The app says so."
+   },
+   {
+    "when": "They close the print box",
+    "then": "The app is just as they left it."
+   }
+  ]
  },
  {
   "id": "share",
@@ -117,7 +262,34 @@
    "Where there's no share menu, like on many computers, it copies the link and says so."
   ],
   "kinds": "All plugins, Sending and saving",
-  "fact": "Works in every main browser. Needs no permission."
+  "fact": "Version 1.0. Works in every main browser. Needs no permission.",
+  "ways": [
+   {
+    "write": "Button(\"Tell a friend\") → Share(\"Look at this\", \"https://example.com\")",
+    "does": "Shares some words and a link."
+   },
+   {
+    "write": "Button(\"Share\") → Share(app.name, app.link)",
+    "does": "Shares what's in your own list."
+   },
+   {
+    "write": "Button(\"Share\") → Share(\"I drank 8 glasses today\")",
+    "does": "Shares words, with no link."
+   }
+  ],
+  "back": [
+   "Nothing. Your app isn't told who they sent it to."
+  ],
+  "wrong": [
+   {
+    "when": "There's no share menu, like on many computers",
+    "then": "It copies the link and says so."
+   },
+   {
+    "when": "They close the share menu",
+    "then": "Nothing happens."
+   }
+  ]
  },
  {
   "id": "confetti",
@@ -135,7 +307,26 @@
    "Phones set to less motion skip it."
   ],
   "kinds": "All plugins, Looks",
-  "fact": "Works in every main browser. Needs no permission."
+  "fact": "Version 1.0. Works in every main browser. Needs no permission.",
+  "ways": [
+   {
+    "write": "Button(\"I did it\") → Confetti",
+    "does": "Throws confetti from the top of the screen."
+   },
+   {
+    "write": "Button(\"I did it\") → Confetti then: Toast(\"Well done!\")",
+    "does": "Waits until it has fallen, then does the next thing."
+   }
+  ],
+  "back": [
+   "Nothing. It's just for joy."
+  ],
+  "wrong": [
+   {
+    "when": "Their phone is set to less motion",
+    "then": "It skips the confetti and carries on."
+   }
+  ]
  },
  {
   "id": "cards",
@@ -155,6 +346,24 @@
    "Change their colors and sizes there, and every card in your app changes."
   ],
   "kinds": "All plugins, Looks",
-  "fact": "Works in every browser. Needs no permission."
+  "fact": "Version 1.0. Works in every browser. Needs no permission.",
+  "ways": [
+   {
+    "write": "Stat(8, \"glasses today\")",
+    "does": "A big number with a few words under it."
+   },
+   {
+    "write": "Quote(\"Mantas don't flap. They glide.\", \"Ray\")",
+    "does": "Someone's words, and who said them."
+   },
+   {
+    "write": "Tip(\"Drink a glass when you wake up.\")",
+    "does": "A small piece of advice with a Tip badge."
+   }
+  ],
+  "back": [
+   "Nothing. They're parts you put in a screen, like a Card or a Text."
+  ],
+  "wrong": []
  }
 ]

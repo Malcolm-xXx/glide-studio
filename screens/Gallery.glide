@@ -7,7 +7,6 @@ Screen(Gallery)
 
   Card {side}
     Card {clear}
-      Text("Show") {small, bold, gray}
       List(each k in pluginKinds)
         KindLink(k)
 
@@ -18,7 +17,7 @@ Screen(Gallery)
             Title(p.name) {large, teal}
             Text(p.what)
             Text(p.fact) {small, gray}
-          Card {code, wide}
+          Card {code, copy, wide}
             Text(p.add)
       Otherwise
         Card {clear}
