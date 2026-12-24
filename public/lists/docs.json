@@ -59,8 +59,39 @@
    "count is 0"
   ],
   "prev": "Your first app",
-  "next": "The 12 symbols",
+  "next": "Write Glide with AI",
   "words": []
+ },
+ {
+  "name": "Write Glide with AI",
+  "group": "Get started",
+  "sum": "Your AI can write Glide, and you can read what it wrote. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
+  "steps": [
+   "New app? The guide is already in its folder, so there is nothing to do.",
+   "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays."
+  ],
+  "lines": [
+   "npm install @glide-dev/cli@latest",
+   "npx glide ai"
+  ],
+  "after": [
+   "Tell your AI what you want in your own words, like: make a screen that counts how many pages I read today.",
+   "Read the .glide files it wrote, out loud if it helps. If a line doesn't say what you meant, ask for a change.",
+   "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them.",
+   "Using an AI chat instead? Give it glidelang.dev/llms.txt first. It's the same guide."
+  ],
+  "prev": "Files and folders",
+  "next": "The 12 symbols",
+  "words": [
+   {
+    "word": "AGENTS.md",
+    "means": "The guide to Glide, for AI coding tools"
+   },
+   {
+    "word": "CLAUDE.md",
+    "means": "One line that points Claude Code to the same guide"
+   }
+  ]
  },
  {
   "name": "The 12 symbols",
@@ -70,7 +101,7 @@
    "Button(\"Save\") {teal} → Toast(\"Saved\")",
    "Text(user.name | \"Friend\")"
   ],
-  "prev": "Files and folders",
+  "prev": "Write Glide with AI",
   "next": "Values that change",
   "words": []
  },
