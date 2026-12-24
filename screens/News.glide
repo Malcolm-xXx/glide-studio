@@ -19,21 +19,43 @@ Screen(News)
   Title("This week") {huge} if news.count
   List(each p in news if p.recent and not p.top) if news.count
     Card {drop}
-      Text(p.date) {small, bold, teal}
-      Title(p.title) {large}
-      Text(p.text) {small, gray}
-      Card {code} if p.code
-        Text(p.code)
-      Link(p.linkWords | "Read more", to: p.link)
+      Card {row, clear} if p.picture
+        Card {clear}
+          Image(p.picture, about: "A picture for this post: " p.title)
+        Card {clear}
+          Text(p.date) {small, bold, teal}
+          Title(p.title) {large}
+          Text(p.text) {small, gray}
+          Card {code} if p.code
+            Text(p.code)
+          Link(p.linkWords | "Read more", to: p.link)
+      Card {clear} if not p.picture
+        Text(p.date) {small, bold, teal}
+        Title(p.title) {large}
+        Text(p.text) {small, gray}
+        Card {code} if p.code
+          Text(p.code)
+        Link(p.linkWords | "Read more", to: p.link)
   Title("Earlier") {huge} if news.count
   List(each p in news if not p.recent and not p.top) if news.count
     Card {drop}
-      Text(p.date) {small, bold, teal}
-      Title(p.title) {large}
-      Text(p.text) {small, gray}
-      Card {code} if p.code
-        Text(p.code)
-      Link(p.linkWords | "Read more", to: p.link)
+      Card {row, clear} if p.picture
+        Card {clear}
+          Image(p.picture, about: "A picture for this post: " p.title)
+        Card {clear}
+          Text(p.date) {small, bold, teal}
+          Title(p.title) {large}
+          Text(p.text) {small, gray}
+          Card {code} if p.code
+            Text(p.code)
+          Link(p.linkWords | "Read more", to: p.link)
+      Card {clear} if not p.picture
+        Text(p.date) {small, bold, teal}
+        Title(p.title) {large}
+        Text(p.text) {small, gray}
+        Card {code} if p.code
+          Text(p.code)
+        Link(p.linkWords | "Read more", to: p.link)
 
   -- Today's posts, for when there's nothing in the table yet or no connection.
   -- The newest post, told big.
