@@ -378,12 +378,12 @@
     "means": "A menu beside the rest, like this page"
    },
    {
-    "word": "{clear}",
-    "means": "No box, just the parts"
-   },
-   {
     "word": "{side}, then a word",
     "means": "Start the menu with Text(\"Show\"), and on a phone it is a button with a list under it"
+   },
+   {
+    "word": "{clear}",
+    "means": "No box, just the parts"
    },
    {
     "word": "{story}",
