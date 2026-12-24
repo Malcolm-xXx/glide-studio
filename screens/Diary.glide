@@ -30,11 +30,11 @@ Screen(Diary, in: Learn)
     Card {row, clear}
       Card
         Title("Make a project") {normal}
-        Text("Make a free account at supabase.com, then a new project. Any name works.") {gray}
+        Text("Make a free account at supabase.com, then a new project. Any name works. The free plan allows two at a time.") {gray}
         Link("Open Supabase", to: "https://supabase.com")
       Card
         Title("Copy two things") {normal}
-        Text("In Project Settings, open Data API for the address, then API Keys for the publishable key. Leave the secret key alone.") {gray}
+        Text("In Project Settings, open Data API and copy the API URL, then open API Keys for the publishable key. Leave the secret key alone.") {gray}
       Card
         Title("Let your app in") {normal}
         Text("In Authentication, open URL Configuration, and add this under Redirect URLs.") {gray}
@@ -133,7 +133,7 @@ Screen(Diary, in: Learn)
       Text("Sign out. The notes go too: nobody sees them without signing in.") {gray} if diaryHome is "Supabase"
 
   Title("Before you share it") {huge}
-  Text("Until you set up your own email service, Supabase only emails people on your own Supabase team, about two an hour. Set one up under SMTP Settings, then put {{ .Token }} in the Magic link and Confirm sign up emails so they show the code.") {gray} if diaryHome is "Supabase"
+  Text("Until you set up your own email service, Supabase only emails people on your own Supabase team, about two an hour. Set one up in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails so they show the code.") {gray} if diaryHome is "Supabase"
   Text("The practice server isn't for real people. Yours needs a database, real emails and an https:// address. The Docs have the list to give whoever builds it.") {gray} if diaryHome is "My own server"
   Button("Read it in the Docs") {ghost} → /docs then: docPage is "Sign people in" if diaryHome is "Supabase"
   Button("Read it in the Docs") {ghost} → /docs then: docPage is "Before others use your server" if diaryHome is "My own server"

@@ -753,8 +753,8 @@
   "group": "Data",
   "sum": "Supabase keeps your lists online. Two lines in app.glide connect your app to it.",
   "steps": [
-   "Make a free account at supabase.com, then make a new project. Any name works.",
-   "In the project, open Project Settings, then Data API. Copy the address it shows, the one ending in supabase.co.",
+   "Make a free account at supabase.com, then make a new project. Any name works. The free plan allows two at a time.",
+   "In the project, open Project Settings, then Data API. Copy the address under API URL. Paste it just as it is.",
    "Open API Keys, next to it. Copy the publishable key. It starts with sb_publishable_.",
    "Put both in app.glide, as below."
   ],
@@ -843,7 +843,7 @@
   ],
   "after": [
    "At first, Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in.",
-   "Before other people use your app, set up your own email service in Supabase, under SMTP Settings. Then put {{ .Token }} in the Magic link and Confirm sign up emails, and they show the code."
+   "Before other people use your app, set up your own email service in Supabase, in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails, and they show the code."
   ],
   "prev": "Make a private table",
   "next": "Use your own server",
