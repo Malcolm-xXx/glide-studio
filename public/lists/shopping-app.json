@@ -1,0 +1,22 @@
+{
+  "add": {
+    "about": "Start with a box to type in, a button that adds it, and a list that shows everything.",
+    "code": "items is empty\nitem is \"\"\nScreen(Home)\n  Title(\"Shopping List\") {huge}\n  Card\n    Input(item, hint: \"Milk, bread, tomatoes…\")\n    Button(\"Add it\") → Add(items, name: item, got: false) then: item is \"\" if item is not \"\"\n  List(each thing in items)\n    Card\n      Text(thing.name)",
+    "aloud": "Out loud: items is empty. Type a thing, and Add it puts it in items, not got yet. Then the box is cleared. For each thing in items, show a card with its name. The last part, if item is not \"\", means the button does nothing when the box is empty."
+  },
+  "tick": {
+    "about": "Add a few things, then tap one. It leaves the list, because you've got it.",
+    "code": "items is empty\nitem is \"\"\nScreen(Home)\n  Title(\"Shopping List\") {huge}\n  Card\n    Input(item, hint: \"Milk, bread, tomatoes…\")\n    Button(\"Add it\") → Add(items, name: item, got: false) then: item is \"\" if item is not \"\"\n  Title(\"To buy\") {large}\n  List(each thing in items if not thing.got)\n    Card → Change(items, thing.id, got: true)\n      Text(thing.name)",
+    "aloud": "Out loud: under To buy, show each thing that's not got. Tapping its card changes it to got."
+  },
+  "basket": {
+    "about": "Show what you've got in a second list. Tap a thing there to put it back.",
+    "code": "items is empty\nitem is \"\"\nScreen(Home)\n  Title(\"Shopping List\") {huge}\n  Card\n    Input(item, hint: \"Milk, bread, tomatoes…\")\n    Button(\"Add it\") → Add(items, name: item, got: false) then: item is \"\" if item is not \"\"\n  Title(\"To buy\") {large}\n  List(each thing in items if not thing.got)\n    Card → Change(items, thing.id, got: true)\n      Text(thing.name)\n  Title(\"In the basket\") {large}\n  List(each thing in items if thing.got)\n    Card {clear} → Change(items, thing.id, got: false)\n      Text(thing.name) {gray}",
+    "aloud": "Out loud: under In the basket, show each thing that's got, in gray. Tapping it changes it back to not got."
+  },
+  "keep": {
+    "about": "Make the phone keep the list, and add a button that clears the basket.",
+    "code": "remember items is empty\nitem is \"\"\nScreen(Home)\n  Title(\"Shopping List\") {huge}\n  Card\n    Input(item, hint: \"Milk, bread, tomatoes…\")\n    Button(\"Add it\") → Add(items, name: item, got: false) then: item is \"\" if item is not \"\"\n  Title(\"To buy\") {large}\n  List(each thing in items if not thing.got)\n    Card → Change(items, thing.id, got: true)\n      Text(thing.name)\n  Title(\"In the basket\") {large}\n  List(each thing in items if thing.got)\n    Card {clear} → Change(items, thing.id, got: false)\n      Text(thing.name) {gray}\n  Button(\"Empty the basket\") {ghost} → Delete(items, got: true)",
+    "aloud": "Out loud: remember items, so the list is still there when you open the app again. Empty the basket deletes everything that's got."
+  }
+}

@@ -1,0 +1,67 @@
+-- Make a shopping list app: the main parts of the real one in Drop, built in four steps on the page.
+-- The steps are in public/lists/shopping-app.json, because each is several lines long.
+Screen(ShoppingListApp, in: Learn, title: "How to make a shopping list app, step by step · Glide", about: "Make your own shopping list app for iPhone and Android, for free. Four steps with all the code to copy, a phone to try it on, and the finished app to see.")
+  Text("Build it: a shopping list") {gray}
+  Title("How to make a shopping list app.") {giant}
+  Text("Type what you need, tap it when it's in your basket, and it moves to a second list. Here's how to make that in four steps, with all the code. It's free, works on iPhone and Android, and has no ads unless you add them.") {gray}
+
+  Title("Build it here") {huge}
+  Text("Pick a step and try it on the phone. Each step adds a little to the one before.") {gray}
+  Choice(listStep, "1. Add", "2. Tick off", "3. Basket", "4. Keep it")
+  Card {clear} if listStep is "1. Add"
+    Text(listSteps.add.about)
+    TryApp(listSteps.add)
+    Button("Change this code below") → listCode is listSteps.add.code
+  Card {clear} if listStep is "2. Tick off"
+    Text(listSteps.tick.about)
+    TryApp(listSteps.tick)
+    Button("Change this code below") → listCode is listSteps.tick.code
+  Card {clear} if listStep is "3. Basket"
+    Text(listSteps.basket.about)
+    TryApp(listSteps.basket)
+    Button("Change this code below") → listCode is listSteps.basket.code
+  Card {clear} if listStep is "4. Keep it"
+    Text(listSteps.keep.about)
+    TryApp(listSteps.keep)
+    Button("Change this code below") → listCode is listSteps.keep.code
+  Card {clear} if listCode is not ""
+    Title("Make it yours") {huge}
+    Text("Change the title, the words on the buttons, or the hint in the box. If something's wrong, a message under the phone says what, in plain English.") {gray}
+    Card {row, clear}
+      Card {clear}
+        Input(listCode, hint: "Type here…") {code}
+        Button("Close") {ghost} → listCode is ""
+      Card {phone}
+        Run(listCode)
+
+  Card {row, clear}
+    Card {clear}
+      Title("See the finished one") {huge}
+      Text("This is Shopping List, a real app in Drop, the store for Glide apps. It's made from the same parts you just used, plus pictures, a color and kinder words for when the list is empty. Its whole screen is under 30 lines of code.") {gray}
+      Button("Find it in the Showcase") {drop} → /showcase
+    Card {phone}
+      Image("shots/shopping-list.jpg", about: "Shopping List, a Glide app, with things to buy and things in the basket") {whole}
+
+  Title("Put it on your phone") {huge}
+  Text("You need a computer for this part. Make a new app, copy the code from step 4 into its screens/Home.glide, and put it online. Lesson 2 shows every command. After that, the list opens from your home screen, even with no signal in the shop.") {gray}
+  Button("Show me how") → /phone
+
+  Title("Good ideas to add next") {huge}
+  Card {row, clear}
+    Card
+      Title("How many") {normal}
+      Text("Type it with the name, like 2 milk. That needs no new code at all.") {gray}
+    Card
+      Title("Share it with family") {normal}
+      Text("This app keeps its list on one phone. To see the same list on two, it has to be saved online. The diary guide shows how saving online works.") {gray}
+      Link("Read the diary guide", to: "/diary")
+    Card
+      Title("Your own look") {normal}
+      Text("Pick a color, a size and a picture for the icon. Lesson 4 shows them all.") {gray}
+      Link("Open lesson 4", to: "/looks")
+
+  Title("New to this?") {huge}
+  Text("Lesson 1 starts with four short lines, and you don't need to know anything first.") {gray}
+  Card {row, clear}
+    Button("Start lesson 1") {drop} → /first
+    Button("Make an app without AI") {ghost} → /without-ai

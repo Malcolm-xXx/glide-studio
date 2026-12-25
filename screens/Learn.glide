@@ -75,8 +75,11 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
           Text("Share your app with everyone.") {small, gray}
 
   Title("Then build something bigger") {huge}
-  Text("Two guides that go step by step, with everything to copy.") {gray}
+  Text("Three guides that go step by step, with everything to copy.") {gray}
   Card {row, clear}
+    Card {drop} → /shopping-list-app
+      Title("A shopping list") {large}
+      Text("Add things, tick them off, and keep the list on your phone.") {gray}
     Card {drop} → /diary
       Title("A diary that saves online") {large}
       Text("Sign people in and keep their notes, with Supabase or a server of your own.") {gray}

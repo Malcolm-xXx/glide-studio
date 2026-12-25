@@ -80,5 +80,10 @@ ownSteps is Data("lists/without-ai.json")
 ownStep is "1. A name"
 ownCode is ""
 
+-- Make a shopping list app: its four steps (in a file), the one picked, and the code being changed.
+listSteps is Data("lists/shopping-app.json")
+listStep is "1. Add"
+listCode is ""
+
 Nav(top, Start → /, Learn → /learn if not site.pageLearn.hidden, Plugins → /gallery, Showcase → /showcase if not site.pageShowcase.hidden, News → /news if not site.pageNews.hidden, Docs → /docs)
   Button("Get started") {drop} → /learn
