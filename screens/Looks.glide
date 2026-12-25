@@ -1,5 +1,5 @@
 -- Lesson 4, How it looks: words in { } say how a part looks. Try sizes and colors, lay parts out, and make them move.
-Screen(Looks, in: Learn)
+Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glide", about: "Change how a Glide app looks with plain words like Large, teal and row.")
   Text("Lesson 4 of 10: How it looks") {gray}
   Meter(4, of: 10) {teal}
   Title(site.looksTitle.text | "Make it look how you want.") {giant}

@@ -1,6 +1,6 @@
 -- Plugins: search for what you want your app to do. Each plugin opens its own page, with a phone that runs it for real.
 -- The plugins are in public/lists/plugins.json: what each does, where it works, what it asks for, and its example lines.
-Screen(Gallery)
+Screen(Gallery, title: "Glide plugins: add more to your app", about: "Plugins that add more to a Glide app, each with an example you can copy.")
   Title("What should your app do?") {giant}
   Input(pluginSearch, hint: "Search plugins: voice, map, date…") {drop}
   Text("Plugins add new things to your app. Each takes one command, and you can try it here first.") {gray}

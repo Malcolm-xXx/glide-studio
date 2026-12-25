@@ -1,5 +1,5 @@
 -- Make your own plugin: one line starts it, change what it does, give it a setting, and check it.
-Screen(Wave, in: Learn)
+Screen(Wave, in: Learn, title: "Make your own Glide plugin, step by step", about: "Start a plugin, change what it does, and share it with other people who build with Glide.")
   Text("Build it: a plugin") {gray}
   Title("Make your own plugin.") {giant}
   Text("Your plugin will be called Wave, and it says hello. It takes a little JavaScript, and you can copy all of it. Do lesson 9 first if plugins are new to you.") {gray}

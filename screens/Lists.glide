@@ -1,5 +1,5 @@
 -- Lesson 5, Real data: most apps are a list of real things. A list comes from a file, a table or the web, and one line shows it.
-Screen(Lists, in: Learn)
+Screen(Lists, in: Learn, title: "Show a list from a file, table or web address · Glide", about: "Show a list of real things in your app, and pick which ones people see.")
   Text("Lesson 5 of 10: Real data") {gray}
   Meter(5, of: 10) {teal}
   Title(site.listsTitle.text | "Show a list of real things.") {giant}

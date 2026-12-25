@@ -1,6 +1,6 @@
 -- Page 3, Components: a gallery, not a list. Each card is the real part; tap it to turn it over and see the line that makes it.
 -- Buttons on a card do their own thing, and typing in a box doesn't turn the card.
-Screen(Components, in: Learn)
+Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide", about: "See every part you can put in a Glide app, working, with the line of plain English that makes it.")
   Text("Lesson 3 of 10: The parts") {gray}
   Meter(3, of: 10) {teal}
   Title(site.componentsTitle.text | "Every part, the real thing.") {giant}

@@ -1,5 +1,5 @@
 -- Showcase: real apps made with Glide, straight from the Drop store. Only what anyone can see in Drop.
-Screen(Showcase)
+Screen(Showcase, title: "Real apps made with Glide", about: "See apps written in Glide and open them in your browser: games, notes, timers and more.")
   Title(site.showcaseTitle.text | "Made with Glide.") {giant}
   Text(site.showcaseText.text | "Real apps, written in plain English and running on phones today. Every one of them is in Drop, the store for Glide apps.") {gray}
 

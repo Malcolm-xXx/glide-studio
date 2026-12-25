@@ -1,5 +1,5 @@
 -- Learn: the start of the journey. What an app is, what you need, and the ten lessons in order.
-Screen(Learn)
+Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an app in plain English. Ten short lessons, starting with your first app, right in your browser.")
   Title(site.learnTitle.text | "Learn Glide.") {giant}
   Text(site.learnText.text | "Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
   Button("Start lesson 1") {drop} → /first

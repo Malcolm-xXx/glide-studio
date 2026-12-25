@@ -1,7 +1,7 @@
 -- Docs: a reference to read and look things up in, like a framework's docs site. The lessons teach in order; this is for checking how something works.
 -- A menu on the left (searchable, in groups) stays in view; the page you picked reads on the right, with Previous and Next at its foot.
 -- The pages live in public/lists/docs.json: each has a name, a group, a summary, its example lines, and the pages before and after it.
-Screen(Docs)
+Screen(Docs, title: "Glide docs: the language, parts and publishing", about: "Look up how anything in Glide works: install it, the symbols, every part, saving data, sign-in and publishing.")
   Card {side}
     Card {clear}
       Input(docSearch, hint: "Search the docs") {drop}

@@ -1,5 +1,5 @@
 -- Lesson 6, Screens: an app is a few screens. → goes to one, [ ] takes something along, and back comes home.
-Screen(Screens, in: Learn)
+Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", about: "Give your app more than one screen, and take what someone tapped along to the next one.")
   Text("Lesson 6 of 10: Screens") {gray}
   Meter(6, of: 10) {teal}
   Title(site.screensTitle.text | "Move between screens.") {giant}

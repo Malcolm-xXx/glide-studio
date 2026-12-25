@@ -1,5 +1,5 @@
 -- Lesson 8, Notifications: one line sends a message to the phone. Three examples to copy, and a real one to try.
-Screen(Notifications, in: Learn)
+Screen(Notifications, in: Learn, title: "Reminders and notifications · Glide", about: "Show a message, or set a reminder, from an app written in Glide.")
   Text("Lesson 8 of 10: Notifications") {gray}
   Meter(8, of: 10) {teal}
   Title(site.notificationsTitle.text | "Reach the phone.") {giant}

@@ -1,5 +1,5 @@
 -- Page 1, Your First App: you type, it runs. Each step shows once the one before is in your code.
-Screen(First, in: Learn)
+Screen(First, in: Learn, title: "Your first app in four lines · Glide", about: "Type four lines of plain English and watch your first app run beside them. Nothing to install.")
   Text("Lesson 1 of 10: Your first app") {gray}
   Meter(1, of: 10) {teal}
   Title(site.firstTitle.text | "Your first app") {giant}

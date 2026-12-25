@@ -1,6 +1,6 @@
 -- Build a diary that saves online: sign in, write a note, and only you can read it. With Supabase, or a server of your own.
 -- The code here is Glide's own example app, examples/own-server. The phone keeps its notes on this page only.
-Screen(Diary, in: Learn)
+Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", about: "A step-by-step guide to a diary app with sign-in and private notes saved online, written in plain English.")
   Text("Build it: a diary") {gray}
   Title("Build a diary that saves online.") {giant}
   Text("People sign in with their email, write notes, and find them on any phone. Nobody else can read them. Do lesson 2 first, so you have an app running on your computer.") {gray}
