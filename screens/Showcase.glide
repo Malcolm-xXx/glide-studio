@@ -15,7 +15,7 @@ Screen(Showcase, title: "Real apps made with Glide", about: "See apps written in
         Badge("Works offline") {teal, drop}
     Card {clear}
       Card {phone}
-        Image(site.showcasePicture.picture | "shots/store-home.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week")
+        Image(site.showcasePicture.picture | "shots/store-home.jpg", light: site.showcasePicture.picture | "shots/store-home-light.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week")
 
   -- How it works, said plainly, with Ray holding the sign.
   Card {row, clear}

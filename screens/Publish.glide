@@ -25,7 +25,7 @@ Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide
       Text("Drop is the store for Glide apps. Tap Put your app in Drop, sign in with your email, and paste the address. Drop reads your app's name, icon and screenshots by itself, and gives it a page like this one, with a Get button.") {gray}
     Card {purple}
       Card {phone}
-        Image("shots/store-app.jpg", about: "An app's page in Drop: its icon, a Get button, Works offline and Checked by Drop badges, and pictures of the app")
+        Image("shots/store-app.jpg", light: "shots/store-app-light.jpg", about: "An app's page in Drop: its icon, a Get button, Works offline and Checked by Drop badges, and pictures of the app")
 
   Title("What happens next") {huge}
   Card {row, clear}

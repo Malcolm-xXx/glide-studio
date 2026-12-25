@@ -9,14 +9,14 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
       Button("Start learning") {drop} → /learn
     Slides(every: 6)
       Card {teal, drop}
-        Image("shots/first-app.jpg", about: "Lesson 1: four lines of Glide typed in, a phone running them, and Ray cheering")
+        Image("shots/first-app.jpg", light: "shots/first-app-light.jpg", about: "Lesson 1: four lines of Glide typed in, a phone running them, and Ray cheering")
         Title("Ten short lessons, starting with your first app.") {normal}
         Link("Start learning", to: "/learn")
       Card {blue, drop}
         Image("mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole}
         Title("It installs on any phone and works offline.") {normal}
       Card {purple, drop}
-        Image("shots/store-home.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week") {whole}
+        Image("shots/store-home.jpg", light: "shots/store-home-light.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week") {whole}
         Title("Real apps, made with Glide.") {normal}
         Link("See the showcase", to: "/showcase")
       Card {coral, drop}
@@ -69,7 +69,7 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
       Title(site.pwaTitle.text | "Straight onto any phone.") {giant}
       Text(site.pwaText.text | "Every app you make with Glide installs from the web and opens with no signal. Put it in Drop and people install it in one tap.") {gray}
     Card {phone}
-      Image("shots/store-home.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week")
+      Image("shots/store-home.jpg", light: "shots/store-home-light.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week")
 
   -- The twelve lines beside the app they make: tap I drank one.
   Card {row, clear}
@@ -158,7 +158,7 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
         Button("See") {small, drop} → /showcase
     Card {clear}
       Card {phone}
-        Image("shots/store-home.jpg", about: "Drop's home screen: Orbit Run as app of the day, then apps new this week")
+        Image("shots/store-home.jpg", light: "shots/store-home-light.jpg", about: "Drop's home screen: Orbit Run as app of the day, then apps new this week")
 
   -- Ray, Glide's manta ray: the friendly face of the language.
   Title(site.rayTitle.text | "Meet Ray.") {huge}

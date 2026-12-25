@@ -133,7 +133,7 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
   Card {row, clear}
     Card
       Card {phone, small}
-        Image("shots/store-app.jpg", about: "An app's page in Drop")
+        Image("shots/store-app.jpg", light: "shots/store-app-light.jpg", about: "An app's page in Drop")
       Card {code}
         Text("Card {phone}")
         Text("  Image(\"shots/home.jpg\")")

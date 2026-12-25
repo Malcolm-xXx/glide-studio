@@ -764,7 +764,7 @@
       "motion: lively"
     ],
     "prev": "Story and orb",
-    "next": "Data()",
+    "next": "Light and dark",
     "words": [
       {
         "word": "color:",
@@ -781,6 +781,42 @@
     ],
     "path": "/docs-fonts-and-motion",
     "prevPath": "/docs-story-and-orb",
+    "nextPath": "/docs-light-and-dark"
+  },
+  {
+    "name": "Light and dark",
+    "group": "Looks",
+    "sum": "Your app can be light, dark, or follow the person's phone. One line at the top of app.glide decides, and Glide picks colors that stay easy to read in both.",
+    "lines": [
+      "name: \"My App\"",
+      "theme: auto",
+      "",
+      "Screen(Home)",
+      "  Title(\"Good morning\") {huge}",
+      "  Text(\"Light by day, dark by night.\") {gray}"
+    ],
+    "prev": "Fonts, glow and motion",
+    "next": "Data()",
+    "words": [
+      {
+        "word": "theme: auto",
+        "means": "Follows the phone or computer, and changes when it does. You get this if you leave the line out"
+      },
+      {
+        "word": "theme: light",
+        "means": "Always light"
+      },
+      {
+        "word": "theme: dark",
+        "means": "Always dark"
+      },
+      {
+        "word": "light: \"photo.jpg\"",
+        "means": "On an Image: another picture to show when the app looks light. Image(\"home.jpg\", light: \"home-light.jpg\")"
+      }
+    ],
+    "path": "/docs-light-and-dark",
+    "prevPath": "/docs-fonts-and-motion",
     "nextPath": "/docs-data"
   },
   {
@@ -792,7 +828,7 @@
       "latest is Data(\"comments\", sort: at, newest, first: 3)",
       "words is Data(\"site_words\", by: id)"
     ],
-    "prev": "Fonts, glow and motion",
+    "prev": "Light and dark",
     "next": "Saving",
     "words": [
       {
@@ -801,7 +837,7 @@
       }
     ],
     "path": "/docs-data",
-    "prevPath": "/docs-fonts-and-motion",
+    "prevPath": "/docs-light-and-dark",
     "nextPath": "/docs-saving"
   },
   {

@@ -5,7 +5,7 @@ name: "Glide Studio"
 about: "Learn Glide: write an app in plain English, see it run as you type, and put it in Drop."
 icon: "logo.png"
 address: "https://glidelang.dev"
-theme: dark
+theme: auto   -- light or dark, like the visitor's device
 layout: site
 install: off
 

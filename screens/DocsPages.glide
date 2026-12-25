@@ -82,6 +82,9 @@ Screen(DocsStoryAndOrb, in: Docs, title: "Story cards and glowing orbs · Glide 
 Screen(DocsFontsAndMotion, in: Docs, title: "Fonts, glow and motion · Glide docs", about: "Lines at the top of app.glide set the look of the whole app: its color, its fonts, how wide it is, how much it glows and how lively it moves.")
   DocPage("Fonts, glow and motion", "Looks", "Lines at the top of app.glide set the look of the whole app: its color, its fonts, how wide it is, how much it glows and how lively it moves.")
 
+Screen(DocsLightAndDark, in: Docs, title: "Light and dark mode for your app · Glide docs", about: "Your app can be light, dark, or follow the person's phone. One line at the top of app.glide decides, and Glide picks colors that stay easy to read in both.")
+  DocPage("Light and dark", "Looks", "Your app can be light, dark, or follow the person's phone. One line at the top of app.glide decides, and Glide picks colors that stay easy to read in both.")
+
 Screen(DocsData, in: Docs, title: "Show data from a file, a table or the web · Glide docs", about: "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.")
   DocPage("Data()", "Data", "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.")
 
