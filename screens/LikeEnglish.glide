@@ -1,0 +1,97 @@
+-- A programming language that looks like English: what that means, three real apps to change, and other languages that tried it.
+-- The three apps are in public/lists/like-english.json, because each is several lines long.
+Screen(LikeEnglish, in: Learn, title: "A programming language that looks like English · Glide", about: "Glide is a free programming language that looks like English. See three real phone apps, change their code, and compare it with COBOL, AppleScript and Python.")
+  Text("Glide in plain words") {gray}
+  Title("A programming language that looks like English.") {giant}
+  Text("Glide is a free programming language for making phone apps, and its code reads like short English sentences. Here is a whole button that counts:") {gray}
+  Card {code}
+    Text("Button(\"I drank one\") → waters is waters + 1")
+  Text("Out loud: a button that says I drank one. Tap it, and waters goes up by one.") {gray}
+
+  Title("Three real apps to try") {huge}
+  Text("Pick one and tap around in it. The code you see is the whole app, with nothing left out.") {gray}
+  Choice(englishPick, "Water counter", "Shopping list", "Quiz question")
+  List(each app in englishApps if app.name is englishPick)
+    Card {clear}
+      Card {row, clear}
+        Card {clear}
+          Card {code, copy}
+            Text(app.code)
+          Button("Change this code below") → englishCode is app.code
+        Card {phone}
+          Run(app.code)
+  Card {clear} if englishCode is not ""
+    Title("Your turn") {huge}
+    Text("Change any words between quotes and watch the phone. If something's wrong, a message under it says what, in plain English.") {gray}
+    Card {row, clear}
+      Card {clear}
+        Input(englishCode, hint: "Type here…") {code}
+        Button("Close") {ghost} → englishCode is ""
+      Card {phone}
+        Run(englishCode)
+
+  Title("How it reads") {huge}
+  Card {row, clear}
+    Card
+      Title("is") {normal}
+      Card {code}
+        Text("waters is 0")
+      Text("Gives something a value, or checks it.") {small, gray}
+    Card
+      Title("if") {normal}
+      Card {code}
+        Text("Text(\"Well done!\") if waters is more than 7")
+      Text("Shows a part only when something is true.") {small, gray}
+    Card
+      Title("each, in") {normal}
+      Card {code}
+        Text("List(each item in items)")
+      Text("Repeats a part for everything in a list.") {small, gray}
+
+  Title("Is it really English?") {huge}
+  Text("Not quite, and it helps to know that before you start. You can't write any sentence you like. Glide has a small set of words, and quotes, brackets and spaces have to be in the right place.") {gray}
+  Text("That's also why you can trust it. No AI guesses what you meant, so the same code always makes the same app.") {gray}
+
+  Title("Other languages that look like English") {huge}
+  Text("The idea is more than sixty years old. Each of these is good at something different.") {gray}
+  Card {row, clear}
+    Card
+      Title("COBOL") {normal}
+      Text("1959, for business") {small, gray}
+      Card {code}
+        Text("MULTIPLY HOURS BY RATE GIVING PAY")
+      Text("Made so office rules could be read as sentences. Long programs get very wordy.") {small, gray}
+    Card
+      Title("AppleScript") {normal}
+      Text("1993, for the Mac") {small, gray}
+      Card {code}
+        Text("tell application \"Music\" to play")
+      Text("Tells Mac apps what to do. It only works on a Mac.") {small, gray}
+  Card {row, clear}
+    Card
+      Title("Inform 7") {normal}
+      Text("2006, for text adventures") {small, gray}
+      Card {code}
+        Text("The lamp is in the Kitchen.")
+      Text("The closest to real English here, made for stories you play by typing.") {small, gray}
+    Card
+      Title("Python") {normal}
+      Text("1991, for almost anything") {small, gray}
+      Card {code}
+        Text("if \"milk\" in shopping:")
+      Text("Not English, but easy to read. A better pick for data, science or a programming job.") {small, gray}
+
+  Title("When to pick Glide") {huge}
+  Card {row, clear}
+    Card {drop}
+      Title("Good for") {normal}
+      Text("Your first app. Lists, trackers, quizzes, diaries and small tools that people open on a phone, even with no signal.") {gray}
+    Card {drop}
+      Title("Not made for") {normal}
+      Text("Big 3D games, data science, or programs that run on a server. Glide is also new, so fewer people can help than with Python.") {gray}
+
+  Title("Write your first four lines.") {huge}
+  Text("Lesson 1 runs in your browser. There's nothing to install and no account to make.") {gray}
+  Card {row, clear}
+    Button("Start lesson 1") {drop} → /first
+    Button("See every word in Glide") {ghost} → /symbols

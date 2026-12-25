@@ -12,6 +12,7 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
     Card {drop}
       Title("Code is instructions") {normal}
       Text("Glide's are plain English. Button(\"Save\") is a button that says Save.") {gray}
+      Link("How it looks like English", to: "/like-english")
     Card {drop}
       Title("You need nothing yet") {normal}
       Text("The first lessons run right here in your browser. No download and no account.") {gray}
