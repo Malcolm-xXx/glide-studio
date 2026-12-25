@@ -53,7 +53,6 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
     Card {clear}
       Text("Turn on flight mode and tap your app's icon. It still opens and still works, because Glide saved it on the phone. That's what makes it a PWA: a website that installs like an app.") {gray}
-      Text("Glide's download opens soon. Until then, every lesson works right here in your browser.") {small, gray}
 
   Divider
   Card {row, clear}

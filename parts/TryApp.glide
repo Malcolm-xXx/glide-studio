@@ -1,0 +1,10 @@
+-- One small app to try: its code, what it says out loud, and the app running on a phone beside it.
+Part(TryApp, app)
+  -- Waits for the code to arrive, so the box is never drawn empty.
+  Card {row, clear} if app.code
+    Card {clear}
+      Card {code, copy}
+        Text(app.code)
+      Text(app.aloud) {gray}
+    Card {phone}
+      Run(app.code)

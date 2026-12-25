@@ -1,0 +1,26 @@
+{
+  "title": {
+    "name": "1. A name",
+    "about": "Every app starts with a screen. This one has a big title. Put your own words between the quotes.",
+    "code": "Screen(Home)\n  Title(\"Game night\") {huge}",
+    "aloud": "Out loud: a screen called Home, with a huge title that says Game night."
+  },
+  "score": {
+    "name": "2. A score",
+    "about": "Now a card with the red team's score, and a button that adds a point.",
+    "code": "remember red is 0\nScreen(Home)\n  Title(\"Game night\") {huge}\n  Card\n    Title(\"Red: \" red)\n    Button(\"Red scored\") → red is red + 1",
+    "aloud": "Out loud: remember red is 0. Show red's score. When someone taps Red scored, red goes up by one. Remember keeps the score when you close the app."
+  },
+  "teams": {
+    "name": "3. Two teams",
+    "about": "The blue team is the same few lines again, with blue in place of red.",
+    "code": "remember red is 0\nremember blue is 0\nScreen(Home)\n  Title(\"Game night\") {huge}\n  Card\n    Title(\"Red: \" red)\n    Button(\"Red scored\") → red is red + 1\n  Card\n    Title(\"Blue: \" blue)\n    Button(\"Blue scored\") → blue is blue + 1",
+    "aloud": "Out loud: remember blue is 0 too. Show blue's score, and add one when someone taps Blue scored."
+  },
+  "winner": {
+    "name": "4. A winner",
+    "about": "Say who won at 10 points, and add a button that starts again.",
+    "code": "remember red is 0\nremember blue is 0\nScreen(Home)\n  Title(\"Game night\") {huge}\n  Card\n    Title(\"Red: \" red)\n    Button(\"Red scored\") → red is red + 1\n  Card\n    Title(\"Blue: \" blue)\n    Button(\"Blue scored\") → blue is blue + 1\n  Text(\"Red wins!\") {teal} if red is more than 9\n  Text(\"Blue wins!\") {teal} if blue is more than 9\n  Button(\"New game\") {ghost} → red is 0 then: blue is 0",
+    "aloud": "Out loud: say Red wins if red is more than 9. Say Blue wins if blue is more than 9. New game makes red 0, then makes blue 0."
+  }
+}

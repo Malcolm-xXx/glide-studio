@@ -11,16 +11,15 @@ Screen(LikeEnglish, in: Learn, title: "A programming language that looks like En
   Title("Three real apps to try") {huge}
   Text("Pick one and tap around in it. The code you see is the whole app, with nothing left out.") {gray}
   Choice(englishPick, "Water counter", "Shopping list", "Quiz question")
-  List(each app in englishApps if app.name is englishPick)
-    Card {clear}
-      Card {row, clear}
-        Card {clear}
-          Card {code, copy}
-            Text(app.code)
-          Text(app.aloud) {gray}
-          Button("Change this code below") → englishCode is app.code
-        Card {phone}
-          Run(app.code)
+  Card {clear} if englishPick is "Water counter"
+    TryApp(englishApps.water)
+    Button("Change this code below") → englishCode is englishApps.water.code
+  Card {clear} if englishPick is "Shopping list"
+    TryApp(englishApps.shopping)
+    Button("Change this code below") → englishCode is englishApps.shopping.code
+  Card {clear} if englishPick is "Quiz question"
+    TryApp(englishApps.quiz)
+    Button("Change this code below") → englishCode is englishApps.quiz.code
   Card {clear} if englishCode is not ""
     Title("Your turn") {huge}
     Text("Change any words between quotes and watch the phone. If something's wrong, a message under it says what, in plain English.") {gray}
@@ -96,3 +95,4 @@ Screen(LikeEnglish, in: Learn, title: "A programming language that looks like En
   Card {row, clear}
     Button("Start lesson 1") {drop} → /first
     Button("See every word in Glide") {ghost} → /symbols
+  Link("How to make an app without AI", to: "/without-ai")

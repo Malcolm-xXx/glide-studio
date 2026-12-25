@@ -16,6 +16,7 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
     Card {drop}
       Title("You need nothing yet") {normal}
       Text("The first lessons run right here in your browser. No download and no account.") {gray}
+      Link("Make an app without AI", to: "/without-ai")
 
   Title("The lessons") {huge}
   -- Each lesson with its number drawn in outline; two columns on a wide window.

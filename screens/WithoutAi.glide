@@ -1,0 +1,85 @@
+-- Make an app without AI: a score keeper in four steps, running on the page, then how it gets onto a phone.
+-- The steps are in public/lists/without-ai.json, because each is several lines long.
+Screen(WithoutAi, in: Learn, title: "How to make an app without AI, step by step · Glide", about: "Make a phone app yourself, for free, with no AI and no coding experience. Build a score keeper in four short steps, right on this page.")
+  Text("Made by you") {gray}
+  Title("How to make an app without AI.") {giant}
+  Text("Write what you want in short, plain lines, and watch it run. You don't need AI or any coding experience, and it's free. Here's a score keeper for game night, in four steps you can try on this page.") {gray}
+
+  Title("Build one now") {huge}
+  Text("Pick a step. The phone runs exactly the code you see.") {gray}
+  Choice(ownStep, "1. A name", "2. A score", "3. Two teams", "4. A winner")
+  Card {clear} if ownStep is "1. A name"
+    Text(ownSteps.title.about | "")
+    TryApp(ownSteps.title)
+    Button("Change this code below") → ownCode is ownSteps.title.code
+  Card {clear} if ownStep is "2. A score"
+    Text(ownSteps.score.about | "")
+    TryApp(ownSteps.score)
+    Button("Change this code below") → ownCode is ownSteps.score.code
+  Card {clear} if ownStep is "3. Two teams"
+    Text(ownSteps.teams.about | "")
+    TryApp(ownSteps.teams)
+    Button("Change this code below") → ownCode is ownSteps.teams.code
+  Card {clear} if ownStep is "4. A winner"
+    Text(ownSteps.winner.about | "")
+    TryApp(ownSteps.winner)
+    Button("Change this code below") → ownCode is ownSteps.winner.code
+  Card {clear} if ownCode is not ""
+    Title("Make it yours") {huge}
+    Text("Try your own team names, or play to 5 by changing each 9 to a 4. If something's wrong, a message under the phone says what, in plain English.") {gray}
+    Card {row, clear}
+      Card {clear}
+        Input(ownCode, hint: "Type here…") {code}
+        Button("Close") {ghost} → ownCode is ""
+      Card {phone}
+        Run(ownCode)
+
+  Title("Put it on a phone") {huge}
+  Text("For this part you need a computer. Everything here is free to use.") {gray}
+  Card {row, clear}
+    Card
+      Title("Make it") {normal}
+      Text("Install Node from nodejs.org, then type a few commands we give you. They make a folder with your app in it.") {gray}
+    Card
+      Title("Put it online") {normal}
+      Text("Upload the finished folder to a website host. Many have a free plan.") {gray}
+    Card
+      Title("Install it") {normal}
+      Text("Open its address on your phone and add it to your home screen. It opens with no signal too.") {gray}
+  Button("Show me each step") → /phone
+
+  Title("Three ways to make an app yourself") {huge}
+  Text("Glide isn't the only way to do it without AI. Pick the one that suits you.") {gray}
+  Card {row, clear}
+    Card
+      Title("Snap blocks together") {normal}
+      Text("MIT App Inventor is free and made for beginners. You drag parts onto a screen, then join colored blocks to say what they do. Good for children and classrooms.") {gray}
+      Link("See App Inventor", to: "https://appinventor.mit.edu")
+    Card
+      Title("Write plain lines") {normal}
+      Text("This is Glide. You type short lines you can read out loud. Your app installs from the web, so it doesn't need the App Store or Google Play.") {gray}
+      Link("See how it reads like English", to: "/like-english")
+    Card
+      Title("Write the usual code") {normal}
+      Text("Swift for iPhone, or Kotlin for Android. They can do the most, but they take much longer to learn. Pick these for big games or a job making apps.") {gray}
+
+  Title("Why do it yourself?") {huge}
+  Card {row, clear}
+    Card {drop}
+      Title("You know what's in it") {normal}
+      Text("You wrote every line, so you can change any of them later.") {gray}
+    Card {drop}
+      Title("Nothing runs out") {normal}
+      Text("There are no AI credits to buy, and no waiting for an answer.") {gray}
+    Card {drop}
+      Title("It does what it says") {normal}
+      Text("The same lines always make the same app. Nothing guesses what you meant.") {gray}
+
+  Title("Does Glide use AI?") {huge}
+  Text("No. Glide reads your lines by fixed rules, with no AI inside. If you'd ever like an AI to help you write them, the Docs show how, but you never have to.") {gray}
+
+  Title("Ready to type your own?") {huge}
+  Text("Lesson 1 starts from an empty box and tells you what to type next. No download and no account.") {gray}
+  Card {row, clear}
+    Button("Start lesson 1") {drop} → /first
+    Button("See all ten lessons") {ghost} → /learn
