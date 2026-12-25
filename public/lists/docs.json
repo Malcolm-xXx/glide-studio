@@ -1,1234 +1,1277 @@
 [
- {
-  "name": "Install Glide",
-  "group": "Get started",
-  "sum": "Four short lines make your first app and open it. You need a computer and Node, which is free.",
-  "steps": [
-   "Get Node from nodejs.org, version 20 or newer. Pick the one marked LTS and install it like any other program.",
-   "Open the terminal, the window where you type commands. On a Mac it is called Terminal. On Windows it is called Command Prompt.",
-   "Type the lines below one at a time, and press Enter after each. my-app is your app's name, so change it if you like."
-  ],
-  "lines": [
-   "npm create glide my-app",
-   "cd my-app",
-   "npm install",
-   "npm run dev"
-  ],
-  "after": [
-   "The last line shows an address, like http://localhost:5180. Open it in your browser and your app is there.",
-   "Open the my-app folder in any text editor, change a line in screens/Home.glide and save. The page changes by itself.",
-   "When you want the finished app to share, type npm run build."
-  ],
-  "prev": "",
-  "next": "Run an app",
-  "words": [],
-  "nextGroup": "Get started"
- },
- {
-  "name": "Run an app",
-  "group": "Get started",
-  "sum": "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.",
-  "lines": [
-   "npm run dev",
-   "npm run build"
-  ],
-  "after": [
-   "npm run dev tells you when a newer Glide is out, at most once a day. It only asks npm for the latest version number, and it never updates by itself.",
-   "Don't want the notice? Set GLIDE_UPDATES=off on your computer."
-  ],
-  "prev": "Install Glide",
-  "next": "Your first app",
-  "words": [],
-  "prevGroup": "Get started",
-  "nextGroup": "Get started"
- },
- {
-  "name": "Your first app",
-  "group": "Get started",
-  "sum": "An app is a file of plain English. A Screen with a Title inside it is already an app.",
-  "lines": [
-   "Screen(Home)",
-   "  Title(\"Hello\") {huge}",
-   "  Button(\"Tap me\") → Toast(\"Hi!\")"
-  ],
-  "prev": "Run an app",
-  "next": "Files and folders",
-  "words": [],
-  "prevGroup": "Get started",
-  "nextGroup": "Get started"
- },
- {
-  "name": "Files and folders",
-  "group": "Get started",
-  "sum": "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.",
-  "lines": [
-   "name: \"My app\"",
-   "theme: dark",
-   "",
-   "count is 0"
-  ],
-  "prev": "Your first app",
-  "next": "Write Glide with AI",
-  "words": [],
-  "prevGroup": "Get started",
-  "nextGroup": "Get started"
- },
- {
-  "name": "Write Glide with AI",
-  "group": "Get started",
-  "sum": "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
-  "steps": [
-   "New app? The guide is already in its folder, so there is nothing to do.",
-   "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
-   "After that, npm run dev and npm run build update the guide each time you get a newer Glide."
-  ],
-  "lines": [
-   "npm install @glide-dev/cli@latest",
-   "npx glide ai"
-  ],
-  "after": [
-   "Tell your AI what you want in your own words, like: make a screen that counts how many pages I read today.",
-   "Read the .glide files it wrote, out loud if it helps. If a line doesn't say what you meant, ask for a change.",
-   "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them.",
-   "Using an AI chat instead? Give it glidelang.dev/llms.txt first. It's the same guide."
-  ],
-  "prev": "Files and folders",
-  "next": "The 12 symbols",
-  "words": [
-   {
-    "word": "AGENTS.md",
-    "means": "The guide to Glide, for AI coding tools"
-   },
-   {
-    "word": "CLAUDE.md",
-    "means": "One line that points Claude Code to the same guide"
-   }
-  ],
-  "prevGroup": "Get started",
-  "nextGroup": "The language"
- },
- {
-  "name": "The 12 symbols",
-  "group": "The language",
-  "sum": "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".",
-  "lines": [
-   "Button(\"Save\") {teal} → Toast(\"Saved\")",
-   "Text(user.name | \"Friend\")"
-  ],
-  "prev": "Write Glide with AI",
-  "next": "Values that change",
-  "words": [],
-  "prevGroup": "Get started",
-  "nextGroup": "The language"
- },
- {
-  "name": "Values that change",
-  "group": "The language",
-  "sum": "is sets up a value and changes it later. Anything that shows the value updates by itself.",
-  "lines": [
-   "count is 0",
-   "",
-   "Screen(Home)",
-   "  Title(count \" taps\") {huge}",
-   "  Button(\"Add one\") → count is count + 1"
-  ],
-  "prev": "The 12 symbols",
-  "next": "if, and, or",
-  "words": [],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "if, and, or",
-  "group": "The language",
-  "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question, and is more than or is less than checks a number.",
-  "lines": [
-   "Button(\"Start over\") → count is 0  if not count is 0",
-   "Card if app.name has search",
-   "Card if category is \"All\" or app.category is category",
-   "Text(\"Almost there\") if left is less than 10"
-  ],
-  "prev": "Values that change",
-  "next": "Values that work themselves out",
-  "words": [],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "Values that work themselves out",
-  "group": "The language",
-  "sum": "Write a name, then if, then a question. Glide keeps the answer up to date for you, so you never set it yourself. Handy when you'd write the same if more than once.",
-  "lines": [
-   "glasses is 0",
-   "full if glasses is 8",
-   "",
-   "Screen(Home)",
-   "  Title(glasses \" glasses today\") {huge}",
-   "  Text(\"Well done, that's your water for today!\") if full",
-   "  Button(\"Drink one\") → glasses is glasses + 1 if not full"
-  ],
-  "prev": "if, and, or",
-  "next": "Remember",
-  "words": [],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "Remember",
-  "group": "The language",
-  "sum": "Put remember in front of a value and it stays on the phone after the app is closed. End it with each day and it starts again every morning. Nothing is sent anywhere.",
-  "lines": [
-   "remember best is 0",
-   "remember glasses is 0 each day",
-   "",
-   "Screen(Home)",
-   "  Title(glasses \" glasses today\") {huge}",
-   "  Text(\"Most in one day: \" best) {gray}",
-   "  Button(\"Drink one\") → glasses is glasses + 1"
-  ],
-  "prev": "Values that work themselves out",
-  "next": "A list you keep",
-  "words": [
-   {
-    "word": "remember",
-    "means": "Kept on this phone, for next time"
-   },
-   {
-    "word": "each day",
-    "means": "Starts again when a new day begins"
-   },
-   {
-    "word": "today",
-    "means": "Today's date. yesterday is the day before"
-   }
-  ],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "A list you keep",
-  "group": "The language",
-  "sum": "empty starts a list with nothing in it. Add puts something in, Change changes one, and Delete takes one out. No quotes means a list in your app; quotes mean a table on the internet.",
-  "lines": [
-   "remember notes is empty",
-   "note is \"\"",
-   "",
-   "Screen(Home)",
-   "  Input(\"Write something\", note)",
-   "  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"",
-   "  List(each n in notes)",
-   "    Card {row}",
-   "      Text(n.text)",
-   "      Button(\"Delete\") → Delete(notes, n.id)",
-   "    Otherwise",
-   "      Text(\"Nothing here yet.\")"
-  ],
-  "prev": "Remember",
-  "next": "Find and any",
-  "words": [
-   {
-    "word": "first",
-    "means": "Add(notes, first, text: note) puts it at the top"
-   },
-   {
-    "word": "id",
-    "means": "Every row gets its own, so Change and Delete know which one you mean"
-   },
-   {
-    "word": "done: true",
-    "means": "Delete(notes, done: true) deletes every row that matches"
-   }
-  ],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "Find and any",
-  "group": "The language",
-  "sum": "Find gives you the first row in a list that fits. any asks whether at least one does. Both read just as you would say them.",
-  "lines": [
-   "remember tasks is empty",
-   "task is \"\"",
-   "chosen is \"\"",
-   "",
-   "allDone if not any t in tasks where t.done is false",
-   "",
-   "Screen(Home)",
-   "  Title(\"All done!\") if allDone",
-   "  Input(\"What needs doing?\", task)",
-   "  Button(\"Add it\") → Add(tasks, text: task, done: false) then: task is \"\" if task is not \"\"",
-   "  Button(\"What's next?\") → chosen is Find(each t in tasks if t.done is false)",
-   "  Text(\"Next: \" chosen.text) if chosen is not \"\"",
-   "  Button(\"Finish them all\") → Change(each t in tasks, done: true)"
-  ],
-  "prev": "A list you keep",
-  "next": "Random",
-  "words": [
-   {
-    "word": "Find(each t in tasks if …)",
-    "means": "The first row that fits, or empty if none does"
-   },
-   {
-    "word": "any t in tasks where …",
-    "means": "True when at least one fits. Put not in front for none"
-   },
-   {
-    "word": "Change(each …), Delete(each …)",
-    "means": "Every row that fits, all together"
-   }
-  ],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "Random",
-  "group": "The language",
-  "sum": "Random picks for you: a number between two, one of some words, or something from a list. It goes in a value, so what it picked stays picked.",
-  "lines": [
-   "dice is Random(1, 6)",
-   "",
-   "Screen(Home)",
-   "  Title(dice) {huge}",
-   "  Button(\"Roll\") → dice is Random(1, 6)"
-  ],
-  "prev": "Find and any",
-  "next": "Every",
-  "words": [
-   {
-    "word": "Random(1, 6)",
-    "means": "A whole number. Both ends can come up"
-   },
-   {
-    "word": "Random(\"Heads\", \"Tails\")",
-    "means": "One of the words"
-   },
-   {
-    "word": "Random(words)",
-    "means": "One from your list"
-   }
-  ],
-  "prevGroup": "The language",
-  "nextGroup": "The language"
- },
- {
-  "name": "Every",
-  "group": "The language",
-  "sum": "Every does something again and again while it is on the screen. Add if and it runs only while that is true. Use it for a countdown, a timer or a game.",
-  "lines": [
-   "left is 60",
-   "running is false",
-   "",
-   "Screen(Home)",
-   "  Title(left) {huge, clock}",
-   "  Every(\"1 second\") → left is left - 1 if running and left is more than 0",
-   "  Button(\"Start\") → running is true if not running",
-   "  Button(\"Pause\") → running is false if running"
-  ],
-  "prev": "Random",
-  "next": "Screen",
-  "words": [
-   {
-    "word": "\"1 second\"",
-    "means": "How often: seconds, minutes or hours"
-   },
-   {
-    "word": "{clock}",
-    "means": "Shows seconds like a clock: 90 is 1:30"
-   }
-  ],
-  "prevGroup": "The language",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Screen",
-  "group": "Parts",
-  "sum": "A Screen is a page of the app. Everything on it is indented under it, and its name is its address.",
-  "lines": [
-   "Screen(Saved)",
-   "  Title(\"Saved\") {huge}"
-  ],
-  "prev": "Every",
-  "next": "Card",
-  "words": [],
-  "prevGroup": "The language",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Card",
-  "group": "Parts",
-  "sum": "A Card is a box that holds other parts. Style words change its shape and how its parts sit.",
-  "lines": [
-   "Card {row, drop} → /saved",
-   "  Title(\"Saved\")",
-   "  Text(\"3 apps\") {gray}"
-  ],
-  "prev": "Screen",
-  "next": "Button",
-  "words": [
-   {
-    "word": "{row}",
-    "means": "Its parts sit side by side"
-   },
-   {
-    "word": "{columns}",
-    "means": "Two columns on a wide window"
-   },
-   {
-    "word": "{side}",
-    "means": "A menu beside the rest, like this page"
-   },
-   {
-    "word": "{side}, then a word",
-    "means": "Start the menu with Text(\"Show\"), and on a phone it is a button with a list under it"
-   },
-   {
-    "word": "{clear}",
-    "means": "No box, just the parts"
-   },
-   {
-    "word": "{story}",
-    "means": "A tall glowing story card"
-   },
-   {
-    "word": "{orb}",
-    "means": "A soft glow in its corner"
-   },
-   {
-    "word": "{phone}",
-    "means": "A phone frame with an app inside"
-   },
-   {
-    "word": "{code}",
-    "means": "Numbered lines of Glide"
-   },
-   {
-    "word": "{board: 3}",
-    "means": "Equal squares, 3 across, for a game or a keypad"
-   },
-   {
-    "word": "{copy}",
-    "means": "A copy icon in the corner: Card {code, copy}"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Button",
-  "group": "Parts",
-  "sum": "A Button shows words and does something when tapped. → after it says what it does.",
-  "lines": [
-   "Button(\"Add\") → count is count + 1",
-   "Button(\"More\") {ghost, drop} → Sheet",
-   "  Title(\"More\")"
-  ],
-  "prev": "Card",
-  "next": "Text and Title",
-  "words": [
-   {
-    "word": "{ghost}",
-    "means": "An outline button, for the less important choice"
-   },
-   {
-    "word": "{small}",
-    "means": "A compact button"
-   },
-   {
-    "word": "{drop}",
-    "means": "One sharp corner and a small drop before the words"
-   },
-   {
-    "word": "{stay}",
-    "means": "In a Sheet: does its thing and keeps the Sheet open"
-   },
-   {
-    "word": "{teal, blue, purple, coral}",
-    "means": "Its color"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Text and Title",
-  "group": "Parts",
-  "sum": "Title is for headings and Text for everything else. Size and color words change how they look.",
-  "lines": [
-   "Title(\"Today\") {giant}",
-   "Text(\"Six of eight glasses.\") {gray}"
-  ],
-  "prev": "Button",
-  "next": "List",
-  "words": [
-   {
-    "word": "{small, normal, large, huge, giant}",
-    "means": "Text size 12 · 16 · 24 · 32 · 48"
-   },
-   {
-    "word": "{bold}",
-    "means": "Thick text"
-   },
-   {
-    "word": "{gray}",
-    "means": "Quieter text"
-   },
-   {
-    "word": "{outline}",
-    "means": "On a Title: letters drawn as outlines"
-   },
-   {
-    "word": "{money}",
-    "means": "Writes 1250 as 1,250.00"
-   },
-   {
-    "word": "(bill / 2)",
-    "means": "A sum in ( ) can sit beside words: Text(\"Each pays \" (bill / 2))"
-   },
-   {
-    "word": "{copy}",
-    "means": "On a Title: an icon after the words that copies them"
-   },
-   {
-    "word": "Link(\"Call us\", to: \"tel:…\")",
-    "means": "Opens a page, a call (tel:), a text (sms:) or an email (mailto:)"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Parts"
- },
- {
-  "name": "List",
-  "group": "Parts",
-  "sum": "A List shows each thing in a list the same way, and can keep only some with if.",
-  "lines": [
-   "List(each app in apps if app.name has search)",
-   "  Card → /detail[app]",
-   "    Title(app.name)",
-   "  Otherwise",
-   "    Text(\"Nothing matches \" search)"
-  ],
-  "prev": "Text and Title",
-  "next": "Input",
-  "words": [
-   {
-    "word": "{tiles}",
-    "means": "Small tiles side by side"
-   },
-   {
-    "word": "{swipe}",
-    "means": "Slides you swipe through"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Input",
-  "group": "Parts",
-  "sum": "An Input is a box to type in. What's typed goes straight into its value.",
-  "lines": [
-   "search is \"\"",
-   "",
-   "Input(search, hint: \"Search apps\") {drop}"
-  ],
-  "prev": "List",
-  "next": "Meter",
-  "words": [
-   {
-    "word": "{private}",
-    "means": "Shows dots, not what's typed"
-   },
-   {
-    "word": "{code}",
-    "means": "A box to type Glide in"
-   },
-   {
-    "word": "{number}",
-    "means": "Brings up the number keys and takes only a number"
-   },
-   {
-    "word": "{tall}",
-    "means": "Room for many lines. It grows as you write"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Meter",
-  "group": "Parts",
-  "sum": "A Meter shows how much of something there is. Add ring for a round dial, with anything you like in the middle.",
-  "lines": [
-   "glasses is 5",
-   "",
-   "Screen(Home)",
-   "  Meter(glasses, of: 8) {ring}",
-   "    Title(glasses) {giant}",
-   "    Text(\"of 8 glasses\") {gray}",
-   "  Button(\"Drink a glass\") → glasses is glasses + 1 if glasses is less than 8"
-  ],
-  "prev": "Input",
-  "next": "Sheet",
-  "words": [
-   {
-    "word": "of:",
-    "means": "How much is full"
-   },
-   {
-    "word": "{ring}",
-    "means": "A round dial. What you indent under it sits in the middle"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Parts"
- },
- {
-  "name": "Sheet",
-  "group": "Parts",
-  "sum": "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.",
-  "lines": [
-   "Button(\"Rate it\") → Sheet {popup}",
-   "  Title(\"How was it?\")",
-   "  Button(\"Next\") {stay} → step is 2"
-  ],
-  "prev": "Meter",
-  "next": "Style words",
-  "words": [
-   {
-    "word": "{popup}",
-    "means": "Opens in the middle instead of from the bottom"
-   },
-   {
-    "word": "{stay}",
-    "means": "On a Button inside: the Sheet stays open"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Looks"
- },
- {
-  "name": "Style words",
-  "group": "Looks",
-  "sum": "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.",
-  "lines": [
-   "Title(\"Hi\") {huge, teal}",
-   "Card {row, clear}",
-   "Button(\"Get\") {small, ghost, drop}"
-  ],
-  "prev": "Sheet",
-  "next": "Board",
-  "words": [
-   {
-    "word": "{drop}",
-    "means": "One sharp corner on a Card, Button, Input, Badge or Sheet"
-   },
-   {
-    "word": "{sticky}",
-    "means": "Stays in view at the bottom while you scroll"
-   },
-   {
-    "word": "{wide}",
-    "means": "Shows only on a wide window"
-   },
-   {
-    "word": "{money}",
-    "means": "Writes a number as money: 1250 shows as 1,250.00"
-   },
-   {
-    "word": "{clock}",
-    "means": "Writes seconds like a clock: 90 shows as 1:30"
-   },
-   {
-    "word": "{animate: pop}",
-    "means": "Appears with motion: fade, slide-up or pop"
-   }
-  ],
-  "prevGroup": "Parts",
-  "nextGroup": "Looks"
- },
- {
-  "name": "Board",
-  "group": "Looks",
-  "sum": "board turns a Card into equal squares, for a game or a keypad. The number says how many go across, from 2 to 20, and it stays that way on a phone and on a computer.",
-  "lines": [
-   "picked is \"nothing yet\"",
-   "",
-   "Screen(Home)",
-   "  Title(\"You picked \" picked) {huge}",
-   "  Card {board: 2}",
-   "    Card {coral} → picked is \"red\"",
-   "      Title(\"Red\")",
-   "    Card {blue} → picked is \"blue\"",
-   "      Title(\"Blue\")",
-   "    Card {green} → picked is \"green\"",
-   "      Title(\"Green\")",
-   "    Card {amber} → picked is \"yellow\"",
-   "      Title(\"Yellow\")"
-  ],
-  "prev": "Style words",
-  "next": "Things that move",
-  "words": [],
-  "prevGroup": "Looks",
-  "nextGroup": "Looks"
- },
- {
-  "name": "Things that move",
-  "group": "Looks",
-  "sum": "Give an Image x and y inside a board and it stands on that square. Change the numbers and it slides there. Swipe hears a finger or an arrow key, so you can make a game.",
-  "lines": [
-   "lane is 3",
-   "",
-   "Screen(Home)",
-   "  Card {board: 5, down: 6}",
-   "    Image(\"images/Glide.svg\", about: \"Your piece\", x: lane, y: 5)",
-   "  Card {row, clear}",
-   "    Button(\"Left\") → lane is lane - 1 if lane is more than 1",
-   "    Button(\"Right\") → lane is lane + 1 if lane is less than 5",
-   "  Swipe(left) → lane is lane - 1 if lane is more than 1",
-   "  Swipe(right) → lane is lane + 1 if lane is less than 5"
-  ],
-  "prev": "Board",
-  "next": "Story and orb",
-  "words": [
-   {
-    "word": "x: and y:",
-    "means": "Which square, counted from the top left. Halves are fine"
-   },
-   {
-    "word": "size: 2",
-    "means": "Two squares wide"
-   },
-   {
-    "word": "{down: 6}",
-    "means": "How many squares the board has from top to bottom"
-   },
-   {
-    "word": "Swipe(left)",
-    "means": "A swipe, or the arrow key: left, right, up or down"
-   }
-  ],
-  "prevGroup": "Looks",
-  "nextGroup": "Looks"
- },
- {
-  "name": "Story and orb",
-  "group": "Looks",
-  "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.",
-  "lines": [
-   "Card {teal, story}",
-   "  Title(\"Built with Glide\")",
-   "Card {purple, orb}",
-   "  Title(app.name)"
-  ],
-  "prev": "Things that move",
-  "next": "Fonts, glow and motion",
-  "words": [],
-  "prevGroup": "Looks",
-  "nextGroup": "Looks"
- },
- {
-  "name": "Fonts, glow and motion",
-  "group": "Looks",
-  "sum": "Lines at the top of app.glide set the look of the whole app: its color, its fonts, how wide it is, how much it glows and how lively it moves.",
-  "lines": [
-   "color: blue",
-   "layout: narrow",
-   "headings: \"fonts/Display.woff2\"",
-   "glow: soft",
-   "motion: lively"
-  ],
-  "prev": "Story and orb",
-  "next": "Data()",
-  "words": [
-   {
-    "word": "color:",
-    "means": "Your app's own color, for buttons and highlights: a name or a hex like #7C5CFF"
-   },
-   {
-    "word": "layout: narrow",
-    "means": "On a big window, a small app stays about as wide as a phone"
-   },
-   {
-    "word": "layout: site",
-    "means": "A website: a bar across the top and wider pages"
-   }
-  ],
-  "prevGroup": "Looks",
-  "nextGroup": "Data"
- },
- {
-  "name": "Data()",
-  "group": "Data",
-  "sum": "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.",
-  "lines": [
-   "apps is Data(\"apps\", sort: rating)",
-   "latest is Data(\"comments\", sort: at, newest, first: 3)",
-   "words is Data(\"site_words\", by: id)"
-  ],
-  "prev": "Fonts, glow and motion",
-  "next": "Saving",
-  "words": [
-   {
-    "word": "No internet?",
-    "means": "Lists everyone can read still show. What someone reads while signed in waits for the internet"
-   }
-  ],
-  "prevGroup": "Looks",
-  "nextGroup": "Data"
- },
- {
-  "name": "Saving",
-  "group": "Data",
-  "sum": "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.",
-  "lines": [
-   "Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
-   "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
-  ],
-  "prev": "Data()",
-  "next": "Choose a backend",
-  "words": [],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "Choose a backend",
-  "group": "Data",
-  "sum": "A backend is a computer on the internet that keeps what people save, so it is there on every phone. You only need one if people sign in or share things.",
-  "lines": [
-   "-- 1. Nothing to set up: kept on this phone",
-   "remember notes is empty",
-   "",
-   "-- 2. Supabase: free to start, no server to write",
-   "supabase: \"https://your-project.supabase.co\"",
-   "supabaseKey: \"sb_publishable_...\"",
-   "",
-   "-- 3. A server of your own",
-   "server: \"https://api.example.com\""
-  ],
-  "prev": "Saving",
-  "next": "Connect Supabase",
-  "words": [
-   {
-    "word": "remember",
-    "means": "For one person on one phone, like a to-do list. Start here if you can"
-   },
-   {
-    "word": "supabase:",
-    "means": "For signing in and sharing, when you have no server. Pick this one if you are not sure"
-   },
-   {
-    "word": "server:",
-    "means": "For when you have a server already, or someone who writes them"
-   },
-   {
-    "word": "Not both",
-    "means": "An app uses supabase: or server:, never the two together"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "Connect Supabase",
-  "group": "Data",
-  "sum": "Supabase keeps your lists online. Two lines in app.glide connect your app to it.",
-  "steps": [
-   "Make a free account at supabase.com, then make a new project. Any name works. The free plan allows two at a time.",
-   "In the project, open Project Settings, then Data API. Copy the address under API URL. Paste it just as it is.",
-   "Open API Keys, next to it. Copy the publishable key. It starts with sb_publishable_.",
-   "Put both in app.glide, as below."
-  ],
-  "lines": [
-   "supabase: \"https://your-project.supabase.co\"",
-   "supabaseKey: \"sb_publishable_...\""
-  ],
-  "after": [
-   "The publishable key is safe in your app. Never use the secret key: Glide stops you if you try.",
-   "Next, make a table for your app to read. The next page has one to copy."
-  ],
-  "prev": "Choose a backend",
-  "next": "Make a private table",
-  "words": [
-   {
-    "word": "supabase:",
-    "means": "Your project's address"
-   },
-   {
-    "word": "supabaseKey:",
-    "means": "The key that says which project it is. It opens nothing by itself"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "Make a private table",
-  "group": "Data",
-  "sum": "A table is a list kept online. This one is a diary where people only ever see their own notes.",
-  "steps": [
-   "In your Supabase project, open the SQL Editor.",
-   "Copy the lines below into it, and press Run. This part is not Glide. It is SQL, the language tables are made with, and you only need it once."
-  ],
-  "lines": [
-   "create table diary (",
-   "  id uuid primary key default gen_random_uuid(),",
-   "  text text not null,",
-   "  done boolean not null default false,",
-   "  owner uuid not null default auth.uid() references auth.users on delete cascade",
-   ");",
-   "grant select, insert, update, delete on diary to authenticated;",
-   "alter table diary enable row level security;",
-   "create policy \"Only my own notes\" on diary for all to authenticated",
-   "  using (owner = auth.uid()) with check (owner = auth.uid());"
-  ],
-  "after": [
-   "Your app can use it now: diary is Data(\"diary\").",
-   "For another table, change diary to its name and text to what you keep in it. Leave the rest."
-  ],
-  "prev": "Connect Supabase",
-  "next": "Sign people in",
-  "words": [
-   {
-    "word": "owner",
-    "means": "Who wrote the row. Supabase fills it in by itself"
-   },
-   {
-    "word": "grant",
-    "means": "Lets people who are signed in use the table"
-   },
-   {
-    "word": "policy",
-    "means": "The rule that keeps notes private. Supabase checks it, so nobody can get around it"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "Sign people in",
-  "group": "Data",
-  "sum": "People type their email, get a code, and they are in. There are no passwords, and the first time makes their account.",
-  "steps": [
-   "With your own server, this works as it is. Your server sends the code.",
-   "With Supabase, open Authentication, then URL Configuration. Add http://localhost:5180/** under Redirect URLs, and your app's own address when it has one."
-  ],
-  "lines": [
-   "email is \"\"",
-   "code is \"\"",
-   "codeSent is false",
-   "",
-   "Screen(Home)",
-   "  Input(email, hint: \"Your email\") if not signedIn",
-   "  Button(\"Email me a code\") → sendCode[email] then: codeSent is true if not signedIn",
-   "  Input(code, hint: \"The code from the email\") if codeSent and not signedIn",
-   "  Button(\"Sign in\") → signIn[code] if codeSent and not signedIn",
-   "  Text(\"Signed in as \" me.email) if signedIn",
-   "  Button(\"Sign out\") → signOut if signedIn"
-  ],
-  "after": [
-   "At first, Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in.",
-   "Before other people use your app, set up your own email service in Supabase, in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails, and they show the code."
-  ],
-  "prev": "Make a private table",
-  "next": "Use your own server",
-  "words": [
-   {
-    "word": "signedIn",
-    "means": "Yes when someone is signed in"
-   },
-   {
-    "word": "me.email",
-    "means": "Their email"
-   },
-   {
-    "word": "me.id",
-    "means": "Their own id"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "Use your own server",
-  "group": "Data",
-  "sum": "Have a server, or a friend who writes them? Give Glide its address, and every word works the same. This starts a practice server on your computer.",
-  "steps": [
-   "Open a second terminal in your app's folder. The first one keeps running your app.",
-   "Type the lines below. The first gets the practice server, and the second starts it."
-  ],
-  "lines": [
-   "curl -o server.mjs https://glidelang.dev/server.mjs",
-   "node server.mjs"
-  ],
-  "after": [
-   "It says Ready. Put server: \"http://localhost:3000\" in app.glide, and take out supabase: and supabaseKey: if you have them.",
-   "When someone asks for a code, it shows in this terminal. No email is sent.",
-   "The practice server forgets everything when it stops, so it is only for trying things out."
-  ],
-  "prev": "Sign people in",
-  "next": "What your server answers",
-  "words": [
-   {
-    "word": "server:",
-    "means": "Your server's address. It starts with https://, or http://localhost while you build"
-   },
-   {
-    "word": "Upload",
-    "means": "Sending pictures needs Supabase for now"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "What your server answers",
-  "group": "Data",
-  "sum": "For whoever writes the server: this is all Glide asks for. Everything sent and answered is JSON.",
-  "lines": [
-   "GET /diary              a list of rows, each with an id",
-   "POST /diary             adds the row it is sent",
-   "PUT /diary              this person's one row, added or changed",
-   "PATCH /diary/7          changes row 7",
-   "DELETE /diary/7         deletes row 7",
-   "POST /sendCode          { email }  sends a code",
-   "POST /signIn            { email, code }  gives { token, user: { id, email } }",
-   "POST /signOut           ends the sign-in"
-  ],
-  "prev": "Use your own server",
-  "next": "Before others use your server",
-  "words": [
-   {
-    "word": "Data",
-    "means": "GET"
-   },
-   {
-    "word": "Add",
-    "means": "POST"
-   },
-   {
-    "word": "Save",
-    "means": "PUT"
-   },
-   {
-    "word": "Change",
-    "means": "PATCH"
-   },
-   {
-    "word": "Delete",
-    "means": "DELETE"
-   },
-   {
-    "word": "Ask(\"name\")",
-    "means": "POST to /name, and the answer comes back"
-   },
-   {
-    "word": "Signed in",
-    "means": "Every request brings Authorization: Bearer and the token"
-   },
-   {
-    "word": "Saying no",
-    "means": "Answer with an error status and { \"error\": \"That name is taken.\" }. People see those words"
-   },
-   {
-    "word": "401",
-    "means": "Signs the person out"
-   },
-   {
-    "word": "CORS",
-    "means": "Your server has to let in your app's address, or the browser blocks it"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Data"
- },
- {
-  "name": "Before others use your server",
-  "group": "Data",
-  "sum": "The practice server is for learning. A server real people use needs four more things, and none of them change your app.",
-  "steps": [
-   "Keep the rows in a database, so they are still there after a restart.",
-   "Email the sign-in codes, and stop showing them in the terminal. Limit how often one person can ask.",
-   "Let in only your app's own address, where the practice server lets in everyone.",
-   "Put it on a web host that runs Node and gives you an https:// address."
-  ],
-  "lines": [
-   "server: \"https://api.example.com\""
-  ],
-  "after": [
-   "Put the new address in app.glide, as above, and build again.",
-   "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it.",
-   "If this sounds like a lot, use Supabase. It does all four for you."
-  ],
-  "prev": "What your server answers",
-  "next": "Add a plugin",
-  "words": [],
-  "prevGroup": "Data",
-  "nextGroup": "Plugins"
- },
- {
-  "name": "Add a plugin",
-  "group": "Plugins",
-  "sum": "A plugin gives your app something new, like listening or printing. One line adds it.",
-  "steps": [
-   "Pick one on the Plugins page, where you can try each of them.",
-   "Open the terminal in your app's folder, the one with app.glide in it.",
-   "Type its line, like the one below."
-  ],
-  "lines": [
-   "npx glide add listen"
-  ],
-  "after": [
-   "Glide copies it into plugins/listen, and says how to use it.",
-   "Use its name after an arrow: Button(\"Speak a note\") → note is Listen.",
-   "To take it out, delete its folder and the lines that use it.",
-   "To get a newer one, delete its folder and add it again."
-  ],
-  "prev": "Before others use your server",
-  "next": "Make a plugin",
-  "words": [
-   {
-    "word": "npx glide add",
-    "means": "On its own, shows every plugin"
-   },
-   {
-    "word": "Made by other people:",
-    "means": "Shared plugins are listed under these words. A person read each one, but its JavaScript can see everything in your app, so look through its files first"
-   },
-   {
-    "word": "→ place is Location",
-    "means": "Some plugins find something out. This keeps the answer in place"
-   },
-   {
-    "word": "Closed without an answer?",
-    "means": "The value stays as it was, and the rest of the line does not run"
-   }
-  ],
-  "prevGroup": "Data",
-  "nextGroup": "Plugins"
- },
- {
-  "name": "Make a plugin",
-  "group": "Plugins",
-  "sum": "A plugin of your own is a folder with two small files. One line makes it, and it works straight away.",
-  "steps": [
-   "Open the terminal in your app's folder.",
-   "Type the first line below. Change wave to your plugin's name.",
-   "Type the second line when you have finished it, to see if anything needs fixing."
-  ],
-  "lines": [
-   "npx glide plugin new wave",
-   "npx glide plugin check wave"
-  ],
-  "after": [
-   "plugins/wave/wave.glide says what it is called and how to use it.",
-   "plugins/wave/wave.js says what it does. This part is JavaScript.",
-   "Try it: Button(\"Say hello\") → Wave(\"Ada\").",
-   "To share it with everyone, send it to github.com/Malcolm-xXx/glide-plugins. A person reads it first, then anyone can add it with npx glide add.",
-   "Just for a friend? Give them the folder. They put it in their own plugins folder."
-  ],
-  "prev": "Add a plugin",
-  "next": "Plugin settings",
-  "words": [
-   {
-    "word": "good-morning",
-    "means": "Two words? Put - between them. In your app it is GoodMorning"
-   },
-   {
-    "word": "Only Glide?",
-    "means": "If you just want to reuse a few lines, make a Part instead. It needs no JavaScript"
-   }
-  ],
-  "prevGroup": "Plugins",
-  "nextGroup": "Plugins"
- },
- {
-  "name": "Plugin settings",
-  "group": "Plugins",
-  "sum": "Some plugins need something from each app, like a shop's name or a map key. needs: asks for it.",
-  "lines": [
-   "-- plugins/wave/wave.glide",
-   "Action(Wave, from: \"plugins/wave/wave.js\", needs: shopName)",
-   "",
-   "-- app.glide",
-   "shopName: \"Ada's Bakery\"",
-   "",
-   "// plugins/wave/wave.js",
-   "export default function wave(who, { shopName }) {",
-   "  return `Hello, ${who}! Welcome to ${shopName}.`;",
-   "}"
-  ],
-  "prev": "Make a plugin",
-  "next": "Nav",
-  "words": [
-   {
-    "word": "needs:",
-    "means": "The settings it asks for. For more than one, put a comma between them"
-   },
-   {
-    "word": "Left out?",
-    "means": "Glide says which setting is missing"
-   },
-   {
-    "word": "Secret keys",
-    "means": "Never put one here. Anyone who opens the app could read it"
-   }
-  ],
-  "prevGroup": "Plugins",
-  "nextGroup": "Going places"
- },
- {
-  "name": "Nav",
-  "group": "Going places",
-  "sum": "Nav is the app's menu: a bar at the bottom of a phone, or at the top of a website.",
-  "lines": [
-   "Nav(top, Start → /, Learn → /learn)",
-   "  Button(\"Get started\") → /learn"
-  ],
-  "prev": "Plugin settings",
-  "next": "Screens and [ ]",
-  "words": [],
-  "prevGroup": "Plugins",
-  "nextGroup": "Going places"
- },
- {
-  "name": "Screens and [ ]",
-  "group": "Going places",
-  "sum": "→ /name goes to a screen. [ ] takes something along, and → back comes back.",
-  "lines": [
-   "Card → /detail[app]",
-   "Screen(Detail[app])",
-   "  Button(\"‹\") → back"
-  ],
-  "prev": "Nav",
-  "next": "Toast and Notify",
-  "words": [],
-  "prevGroup": "Going places",
-  "nextGroup": "Actions and publishing"
- },
- {
-  "name": "Toast and Notify",
-  "group": "Actions and publishing",
-  "sum": "Toast shows a short message on the screen. Notify sends one to the phone, now or later.",
-  "lines": [
-   "Button(\"Save\") → Toast(\"Saved\")",
-   "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
-  ],
-  "prev": "Screens and [ ]",
-  "next": "Put it in Drop",
-  "words": [],
-  "prevGroup": "Going places",
-  "nextGroup": "Actions and publishing"
- },
- {
-  "name": "Put it in Drop",
-  "group": "Actions and publishing",
-  "sum": "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.",
-  "lines": [
-   "npm run build"
-  ],
-  "prev": "Toast and Notify",
-  "next": "",
-  "words": [],
-  "prevGroup": "Actions and publishing"
- }
+  {
+    "name": "Install Glide",
+    "group": "Get started",
+    "sum": "Four short lines make your first app and open it. You need a computer and Node, which is free.",
+    "steps": [
+      "Get Node from nodejs.org, version 20 or newer. Pick the one marked LTS and install it like any other program.",
+      "Open the terminal, the window where you type commands. On a Mac it is called Terminal. On Windows it is called Command Prompt.",
+      "Type the lines below one at a time, and press Enter after each. my-app is your app's name, so change it if you like."
+    ],
+    "lines": [
+      "npm create glide my-app",
+      "cd my-app",
+      "npm install",
+      "npm run dev"
+    ],
+    "after": [
+      "The last line shows an address, like http://localhost:5180. Open it in your browser and your app is there.",
+      "Open the my-app folder in any text editor, change a line in screens/Home.glide and save. The page changes by itself.",
+      "When you want the finished app to share, type npm run build."
+    ],
+    "prev": "",
+    "next": "Run an app",
+    "words": [],
+    "path": "/docs-install",
+    "nextPath": "/docs-run-an-app"
+  },
+  {
+    "name": "Run an app",
+    "group": "Get started",
+    "sum": "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.",
+    "lines": [
+      "npm run dev",
+      "npm run build"
+    ],
+    "after": [
+      "npm run dev tells you when a newer Glide is out, at most once a day. It only asks npm for the latest version number, and it never updates by itself.",
+      "Don't want the notice? Set GLIDE_UPDATES=off on your computer."
+    ],
+    "prev": "Install Glide",
+    "next": "Your first app",
+    "words": [],
+    "path": "/docs-run-an-app",
+    "prevPath": "/docs-install",
+    "nextPath": "/docs-first-app"
+  },
+  {
+    "name": "Your first app",
+    "group": "Get started",
+    "sum": "An app is a file of plain English. A Screen with a Title inside it is already an app.",
+    "lines": [
+      "Screen(Home)",
+      "  Title(\"Hello\") {huge}",
+      "  Button(\"Tap me\") → Toast(\"Hi!\")"
+    ],
+    "prev": "Run an app",
+    "next": "Files and folders",
+    "words": [],
+    "path": "/docs-first-app",
+    "prevPath": "/docs-run-an-app",
+    "nextPath": "/docs-files"
+  },
+  {
+    "name": "Files and folders",
+    "group": "Get started",
+    "sum": "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.",
+    "lines": [
+      "name: \"My app\"",
+      "theme: dark",
+      "",
+      "count is 0"
+    ],
+    "prev": "Your first app",
+    "next": "Write Glide with AI",
+    "words": [],
+    "path": "/docs-files",
+    "prevPath": "/docs-first-app",
+    "nextPath": "/docs-write-with-ai"
+  },
+  {
+    "name": "Write Glide with AI",
+    "group": "Get started",
+    "sum": "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
+    "steps": [
+      "New app? The guide is already in its folder, so there is nothing to do.",
+      "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
+      "After that, npm run dev and npm run build update the guide each time you get a newer Glide."
+    ],
+    "lines": [
+      "npm install @glide-dev/cli@latest",
+      "npx glide ai"
+    ],
+    "after": [
+      "Tell your AI what you want in your own words, like: make a screen that counts how many pages I read today.",
+      "Read the .glide files it wrote, out loud if it helps. If a line doesn't say what you meant, ask for a change.",
+      "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them.",
+      "Using an AI chat instead? Give it glidelang.dev/llms.txt first. It's the same guide."
+    ],
+    "prev": "Files and folders",
+    "next": "The 12 symbols",
+    "words": [
+      {
+        "word": "AGENTS.md",
+        "means": "The guide to Glide, for AI coding tools"
+      },
+      {
+        "word": "CLAUDE.md",
+        "means": "One line that points Claude Code to the same guide"
+      }
+    ],
+    "path": "/docs-write-with-ai",
+    "prevPath": "/docs-files",
+    "nextPath": "/docs-symbols"
+  },
+  {
+    "name": "The 12 symbols",
+    "group": "The language",
+    "sum": "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".",
+    "lines": [
+      "Button(\"Save\") {teal} → Toast(\"Saved\")",
+      "Text(user.name | \"Friend\")"
+    ],
+    "prev": "Write Glide with AI",
+    "next": "Values that change",
+    "words": [],
+    "path": "/docs-symbols",
+    "prevPath": "/docs-write-with-ai",
+    "nextPath": "/docs-values"
+  },
+  {
+    "name": "Values that change",
+    "group": "The language",
+    "sum": "is sets up a value and changes it later. Anything that shows the value updates by itself.",
+    "lines": [
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(count \" taps\") {huge}",
+      "  Button(\"Add one\") → count is count + 1"
+    ],
+    "prev": "The 12 symbols",
+    "next": "if, and, or",
+    "words": [],
+    "path": "/docs-values",
+    "prevPath": "/docs-symbols",
+    "nextPath": "/docs-if-and-or"
+  },
+  {
+    "name": "if, and, or",
+    "group": "The language",
+    "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question, and is more than or is less than checks a number.",
+    "lines": [
+      "Button(\"Start over\") → count is 0  if not count is 0",
+      "Card if app.name has search",
+      "Card if category is \"All\" or app.category is category",
+      "Text(\"Almost there\") if left is less than 10"
+    ],
+    "prev": "Values that change",
+    "next": "Values that work themselves out",
+    "words": [],
+    "path": "/docs-if-and-or",
+    "prevPath": "/docs-values",
+    "nextPath": "/docs-worked-out-values"
+  },
+  {
+    "name": "Values that work themselves out",
+    "group": "The language",
+    "sum": "Write a name, then if, then a question. Glide keeps the answer up to date for you, so you never set it yourself. Handy when you'd write the same if more than once.",
+    "lines": [
+      "glasses is 0",
+      "full if glasses is 8",
+      "",
+      "Screen(Home)",
+      "  Title(glasses \" glasses today\") {huge}",
+      "  Text(\"Well done, that's your water for today!\") if full",
+      "  Button(\"Drink one\") → glasses is glasses + 1 if not full"
+    ],
+    "prev": "if, and, or",
+    "next": "Remember",
+    "words": [],
+    "path": "/docs-worked-out-values",
+    "prevPath": "/docs-if-and-or",
+    "nextPath": "/docs-remember"
+  },
+  {
+    "name": "Remember",
+    "group": "The language",
+    "sum": "Put remember in front of a value and it stays on the phone after the app is closed. End it with each day and it starts again every morning. Nothing is sent anywhere.",
+    "lines": [
+      "remember best is 0",
+      "remember glasses is 0 each day",
+      "",
+      "Screen(Home)",
+      "  Title(glasses \" glasses today\") {huge}",
+      "  Text(\"Most in one day: \" best) {gray}",
+      "  Button(\"Drink one\") → glasses is glasses + 1"
+    ],
+    "prev": "Values that work themselves out",
+    "next": "A list you keep",
+    "words": [
+      {
+        "word": "remember",
+        "means": "Kept on this phone, for next time"
+      },
+      {
+        "word": "each day",
+        "means": "Starts again when a new day begins"
+      },
+      {
+        "word": "today",
+        "means": "Today's date. yesterday is the day before"
+      }
+    ],
+    "path": "/docs-remember",
+    "prevPath": "/docs-worked-out-values",
+    "nextPath": "/docs-keep-list"
+  },
+  {
+    "name": "A list you keep",
+    "group": "The language",
+    "sum": "empty starts a list with nothing in it. Add puts something in, Change changes one, and Delete takes one out. No quotes means a list in your app; quotes mean a table on the internet.",
+    "lines": [
+      "remember notes is empty",
+      "note is \"\"",
+      "",
+      "Screen(Home)",
+      "  Input(\"Write something\", note)",
+      "  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"",
+      "  List(each n in notes)",
+      "    Card {row}",
+      "      Text(n.text)",
+      "      Button(\"Delete\") → Delete(notes, n.id)",
+      "    Otherwise",
+      "      Text(\"Nothing here yet.\")"
+    ],
+    "prev": "Remember",
+    "next": "Find and any",
+    "words": [
+      {
+        "word": "first",
+        "means": "Add(notes, first, text: note) puts it at the top"
+      },
+      {
+        "word": "id",
+        "means": "Every row gets its own, so Change and Delete know which one you mean"
+      },
+      {
+        "word": "done: true",
+        "means": "Delete(notes, done: true) deletes every row that matches"
+      }
+    ],
+    "path": "/docs-keep-list",
+    "prevPath": "/docs-remember",
+    "nextPath": "/docs-find-and-any"
+  },
+  {
+    "name": "Find and any",
+    "group": "The language",
+    "sum": "Find gives you the first row in a list that fits. any asks whether at least one does. Both read just as you would say them.",
+    "lines": [
+      "remember tasks is empty",
+      "task is \"\"",
+      "chosen is \"\"",
+      "",
+      "allDone if not any t in tasks where t.done is false",
+      "",
+      "Screen(Home)",
+      "  Title(\"All done!\") if allDone",
+      "  Input(\"What needs doing?\", task)",
+      "  Button(\"Add it\") → Add(tasks, text: task, done: false) then: task is \"\" if task is not \"\"",
+      "  Button(\"What's next?\") → chosen is Find(each t in tasks if t.done is false)",
+      "  Text(\"Next: \" chosen.text) if chosen is not \"\"",
+      "  Button(\"Finish them all\") → Change(each t in tasks, done: true)"
+    ],
+    "prev": "A list you keep",
+    "next": "Random",
+    "words": [
+      {
+        "word": "Find(each t in tasks if …)",
+        "means": "The first row that fits, or empty if none does"
+      },
+      {
+        "word": "any t in tasks where …",
+        "means": "True when at least one fits. Put not in front for none"
+      },
+      {
+        "word": "Change(each …), Delete(each …)",
+        "means": "Every row that fits, all together"
+      }
+    ],
+    "path": "/docs-find-and-any",
+    "prevPath": "/docs-keep-list",
+    "nextPath": "/docs-random"
+  },
+  {
+    "name": "Random",
+    "group": "The language",
+    "sum": "Random picks for you: a number between two, one of some words, or something from a list. It goes in a value, so what it picked stays picked.",
+    "lines": [
+      "dice is Random(1, 6)",
+      "",
+      "Screen(Home)",
+      "  Title(dice) {huge}",
+      "  Button(\"Roll\") → dice is Random(1, 6)"
+    ],
+    "prev": "Find and any",
+    "next": "Every",
+    "words": [
+      {
+        "word": "Random(1, 6)",
+        "means": "A whole number. Both ends can come up"
+      },
+      {
+        "word": "Random(\"Heads\", \"Tails\")",
+        "means": "One of the words"
+      },
+      {
+        "word": "Random(words)",
+        "means": "One from your list"
+      }
+    ],
+    "path": "/docs-random",
+    "prevPath": "/docs-find-and-any",
+    "nextPath": "/docs-every"
+  },
+  {
+    "name": "Every",
+    "group": "The language",
+    "sum": "Every does something again and again while it is on the screen. Add if and it runs only while that is true. Use it for a countdown, a timer or a game.",
+    "lines": [
+      "left is 60",
+      "running is false",
+      "",
+      "Screen(Home)",
+      "  Title(left) {huge, clock}",
+      "  Every(\"1 second\") → left is left - 1 if running and left is more than 0",
+      "  Button(\"Start\") → running is true if not running",
+      "  Button(\"Pause\") → running is false if running"
+    ],
+    "prev": "Random",
+    "next": "Screen",
+    "words": [
+      {
+        "word": "\"1 second\"",
+        "means": "How often: seconds, minutes or hours"
+      },
+      {
+        "word": "{clock}",
+        "means": "Shows seconds like a clock: 90 is 1:30"
+      }
+    ],
+    "path": "/docs-every",
+    "prevPath": "/docs-random",
+    "nextPath": "/docs-screen"
+  },
+  {
+    "name": "Screen",
+    "group": "Parts",
+    "sum": "A Screen is a page of the app. Everything on it is indented under it, and its name is its address.",
+    "lines": [
+      "Screen(Saved)",
+      "  Title(\"Saved\") {huge}"
+    ],
+    "prev": "Every",
+    "next": "Card",
+    "words": [],
+    "path": "/docs-screen",
+    "prevPath": "/docs-every",
+    "nextPath": "/docs-card"
+  },
+  {
+    "name": "Card",
+    "group": "Parts",
+    "sum": "A Card is a box that holds other parts. Style words change its shape and how its parts sit.",
+    "lines": [
+      "Card {row, drop} → /saved",
+      "  Title(\"Saved\")",
+      "  Text(\"3 apps\") {gray}"
+    ],
+    "prev": "Screen",
+    "next": "Button",
+    "words": [
+      {
+        "word": "{row}",
+        "means": "Its parts sit side by side"
+      },
+      {
+        "word": "{columns}",
+        "means": "Two columns on a wide window"
+      },
+      {
+        "word": "{side}",
+        "means": "A menu beside the rest, like this page"
+      },
+      {
+        "word": "{side}, then a word",
+        "means": "Start the menu with Text(\"Show\"), and on a phone it is a button with a list under it"
+      },
+      {
+        "word": "{clear}",
+        "means": "No box, just the parts"
+      },
+      {
+        "word": "{story}",
+        "means": "A tall glowing story card"
+      },
+      {
+        "word": "{orb}",
+        "means": "A soft glow in its corner"
+      },
+      {
+        "word": "{phone}",
+        "means": "A phone frame with an app inside"
+      },
+      {
+        "word": "{code}",
+        "means": "Numbered lines of Glide"
+      },
+      {
+        "word": "{board: 3}",
+        "means": "Equal squares, 3 across, for a game or a keypad"
+      },
+      {
+        "word": "{copy}",
+        "means": "A copy icon in the corner: Card {code, copy}"
+      }
+    ],
+    "path": "/docs-card",
+    "prevPath": "/docs-screen",
+    "nextPath": "/docs-button"
+  },
+  {
+    "name": "Button",
+    "group": "Parts",
+    "sum": "A Button shows words and does something when tapped. → after it says what it does.",
+    "lines": [
+      "Button(\"Add\") → count is count + 1",
+      "Button(\"More\") {ghost, drop} → Sheet",
+      "  Title(\"More\")"
+    ],
+    "prev": "Card",
+    "next": "Text and Title",
+    "words": [
+      {
+        "word": "{ghost}",
+        "means": "An outline button, for the less important choice"
+      },
+      {
+        "word": "{small}",
+        "means": "A compact button"
+      },
+      {
+        "word": "{drop}",
+        "means": "One sharp corner and a small drop before the words"
+      },
+      {
+        "word": "{stay}",
+        "means": "In a Sheet: does its thing and keeps the Sheet open"
+      },
+      {
+        "word": "{teal, blue, purple, coral}",
+        "means": "Its color"
+      }
+    ],
+    "path": "/docs-button",
+    "prevPath": "/docs-card",
+    "nextPath": "/docs-text-and-title"
+  },
+  {
+    "name": "Text and Title",
+    "group": "Parts",
+    "sum": "Title is for headings and Text for everything else. Size and color words change how they look.",
+    "lines": [
+      "Title(\"Today\") {giant}",
+      "Text(\"Six of eight glasses.\") {gray}"
+    ],
+    "prev": "Button",
+    "next": "List",
+    "words": [
+      {
+        "word": "{small, normal, large, huge, giant}",
+        "means": "Text size 12 · 16 · 24 · 32 · 48"
+      },
+      {
+        "word": "{bold}",
+        "means": "Thick text"
+      },
+      {
+        "word": "{gray}",
+        "means": "Quieter text"
+      },
+      {
+        "word": "{outline}",
+        "means": "On a Title: letters drawn as outlines"
+      },
+      {
+        "word": "{money}",
+        "means": "Writes 1250 as 1,250.00"
+      },
+      {
+        "word": "(bill / 2)",
+        "means": "A sum in ( ) can sit beside words: Text(\"Each pays \" (bill / 2))"
+      },
+      {
+        "word": "{copy}",
+        "means": "On a Title: an icon after the words that copies them"
+      },
+      {
+        "word": "Link(\"Call us\", to: \"tel:…\")",
+        "means": "Opens a page, a call (tel:), a text (sms:) or an email (mailto:)"
+      }
+    ],
+    "path": "/docs-text-and-title",
+    "prevPath": "/docs-button",
+    "nextPath": "/docs-list"
+  },
+  {
+    "name": "List",
+    "group": "Parts",
+    "sum": "A List shows each thing in a list the same way, and can keep only some with if.",
+    "lines": [
+      "List(each app in apps if app.name has search)",
+      "  Card → /detail[app]",
+      "    Title(app.name)",
+      "  Otherwise",
+      "    Text(\"Nothing matches \" search)"
+    ],
+    "prev": "Text and Title",
+    "next": "Input",
+    "words": [
+      {
+        "word": "{tiles}",
+        "means": "Small tiles side by side"
+      },
+      {
+        "word": "{swipe}",
+        "means": "Slides you swipe through"
+      }
+    ],
+    "path": "/docs-list",
+    "prevPath": "/docs-text-and-title",
+    "nextPath": "/docs-input"
+  },
+  {
+    "name": "Input",
+    "group": "Parts",
+    "sum": "An Input is a box to type in. What's typed goes straight into its value.",
+    "lines": [
+      "search is \"\"",
+      "",
+      "Input(search, hint: \"Search apps\") {drop}"
+    ],
+    "prev": "List",
+    "next": "Meter",
+    "words": [
+      {
+        "word": "{private}",
+        "means": "Shows dots, not what's typed"
+      },
+      {
+        "word": "{code}",
+        "means": "A box to type Glide in"
+      },
+      {
+        "word": "{number}",
+        "means": "Brings up the number keys and takes only a number"
+      },
+      {
+        "word": "{tall}",
+        "means": "Room for many lines. It grows as you write"
+      }
+    ],
+    "path": "/docs-input",
+    "prevPath": "/docs-list",
+    "nextPath": "/docs-meter"
+  },
+  {
+    "name": "Meter",
+    "group": "Parts",
+    "sum": "A Meter shows how much of something there is. Add ring for a round dial, with anything you like in the middle.",
+    "lines": [
+      "glasses is 5",
+      "",
+      "Screen(Home)",
+      "  Meter(glasses, of: 8) {ring}",
+      "    Title(glasses) {giant}",
+      "    Text(\"of 8 glasses\") {gray}",
+      "  Button(\"Drink a glass\") → glasses is glasses + 1 if glasses is less than 8"
+    ],
+    "prev": "Input",
+    "next": "Sheet",
+    "words": [
+      {
+        "word": "of:",
+        "means": "How much is full"
+      },
+      {
+        "word": "{ring}",
+        "means": "A round dial. What you indent under it sits in the middle"
+      }
+    ],
+    "path": "/docs-meter",
+    "prevPath": "/docs-input",
+    "nextPath": "/docs-sheet"
+  },
+  {
+    "name": "Sheet",
+    "group": "Parts",
+    "sum": "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.",
+    "lines": [
+      "Button(\"Rate it\") → Sheet {popup}",
+      "  Title(\"How was it?\")",
+      "  Button(\"Next\") {stay} → step is 2"
+    ],
+    "prev": "Meter",
+    "next": "Style words",
+    "words": [
+      {
+        "word": "{popup}",
+        "means": "Opens in the middle instead of from the bottom"
+      },
+      {
+        "word": "{stay}",
+        "means": "On a Button inside: the Sheet stays open"
+      }
+    ],
+    "path": "/docs-sheet",
+    "prevPath": "/docs-meter",
+    "nextPath": "/docs-style-words"
+  },
+  {
+    "name": "Style words",
+    "group": "Looks",
+    "sum": "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.",
+    "lines": [
+      "Title(\"Hi\") {huge, teal}",
+      "Card {row, clear}",
+      "Button(\"Get\") {small, ghost, drop}"
+    ],
+    "prev": "Sheet",
+    "next": "Board",
+    "words": [
+      {
+        "word": "{drop}",
+        "means": "One sharp corner on a Card, Button, Input, Badge or Sheet"
+      },
+      {
+        "word": "{sticky}",
+        "means": "Stays in view at the bottom while you scroll"
+      },
+      {
+        "word": "{wide}",
+        "means": "Shows only on a wide window"
+      },
+      {
+        "word": "{money}",
+        "means": "Writes a number as money: 1250 shows as 1,250.00"
+      },
+      {
+        "word": "{clock}",
+        "means": "Writes seconds like a clock: 90 shows as 1:30"
+      },
+      {
+        "word": "{animate: pop}",
+        "means": "Appears with motion: fade, slide-up or pop"
+      }
+    ],
+    "path": "/docs-style-words",
+    "prevPath": "/docs-sheet",
+    "nextPath": "/docs-board"
+  },
+  {
+    "name": "Board",
+    "group": "Looks",
+    "sum": "board turns a Card into equal squares, for a game or a keypad. The number says how many go across, from 2 to 20, and it stays that way on a phone and on a computer.",
+    "lines": [
+      "picked is \"nothing yet\"",
+      "",
+      "Screen(Home)",
+      "  Title(\"You picked \" picked) {huge}",
+      "  Card {board: 2}",
+      "    Card {coral} → picked is \"red\"",
+      "      Title(\"Red\")",
+      "    Card {blue} → picked is \"blue\"",
+      "      Title(\"Blue\")",
+      "    Card {green} → picked is \"green\"",
+      "      Title(\"Green\")",
+      "    Card {amber} → picked is \"yellow\"",
+      "      Title(\"Yellow\")"
+    ],
+    "prev": "Style words",
+    "next": "Things that move",
+    "words": [],
+    "path": "/docs-board",
+    "prevPath": "/docs-style-words",
+    "nextPath": "/docs-things-that-move"
+  },
+  {
+    "name": "Things that move",
+    "group": "Looks",
+    "sum": "Give an Image x and y inside a board and it stands on that square. Change the numbers and it slides there. Swipe hears a finger or an arrow key, so you can make a game.",
+    "lines": [
+      "lane is 3",
+      "",
+      "Screen(Home)",
+      "  Card {board: 5, down: 6}",
+      "    Image(\"images/Glide.svg\", about: \"Your piece\", x: lane, y: 5)",
+      "  Card {row, clear}",
+      "    Button(\"Left\") → lane is lane - 1 if lane is more than 1",
+      "    Button(\"Right\") → lane is lane + 1 if lane is less than 5",
+      "  Swipe(left) → lane is lane - 1 if lane is more than 1",
+      "  Swipe(right) → lane is lane + 1 if lane is less than 5"
+    ],
+    "prev": "Board",
+    "next": "Story and orb",
+    "words": [
+      {
+        "word": "x: and y:",
+        "means": "Which square, counted from the top left. Halves are fine"
+      },
+      {
+        "word": "size: 2",
+        "means": "Two squares wide"
+      },
+      {
+        "word": "{down: 6}",
+        "means": "How many squares the board has from top to bottom"
+      },
+      {
+        "word": "Swipe(left)",
+        "means": "A swipe, or the arrow key: left, right, up or down"
+      }
+    ],
+    "path": "/docs-things-that-move",
+    "prevPath": "/docs-board",
+    "nextPath": "/docs-story-and-orb"
+  },
+  {
+    "name": "Story and orb",
+    "group": "Looks",
+    "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.",
+    "lines": [
+      "Card {teal, story}",
+      "  Title(\"Built with Glide\")",
+      "Card {purple, orb}",
+      "  Title(app.name)"
+    ],
+    "prev": "Things that move",
+    "next": "Fonts, glow and motion",
+    "words": [],
+    "path": "/docs-story-and-orb",
+    "prevPath": "/docs-things-that-move",
+    "nextPath": "/docs-fonts-and-motion"
+  },
+  {
+    "name": "Fonts, glow and motion",
+    "group": "Looks",
+    "sum": "Lines at the top of app.glide set the look of the whole app: its color, its fonts, how wide it is, how much it glows and how lively it moves.",
+    "lines": [
+      "color: blue",
+      "layout: narrow",
+      "headings: \"fonts/Display.woff2\"",
+      "glow: soft",
+      "motion: lively"
+    ],
+    "prev": "Story and orb",
+    "next": "Data()",
+    "words": [
+      {
+        "word": "color:",
+        "means": "Your app's own color, for buttons and highlights: a name or a hex like #7C5CFF"
+      },
+      {
+        "word": "layout: narrow",
+        "means": "On a big window, a small app stays about as wide as a phone"
+      },
+      {
+        "word": "layout: site",
+        "means": "A website: a bar across the top and wider pages"
+      }
+    ],
+    "path": "/docs-fonts-and-motion",
+    "prevPath": "/docs-story-and-orb",
+    "nextPath": "/docs-data"
+  },
+  {
+    "name": "Data()",
+    "group": "Data",
+    "sum": "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.",
+    "lines": [
+      "apps is Data(\"apps\", sort: rating)",
+      "latest is Data(\"comments\", sort: at, newest, first: 3)",
+      "words is Data(\"site_words\", by: id)"
+    ],
+    "prev": "Fonts, glow and motion",
+    "next": "Saving",
+    "words": [
+      {
+        "word": "No internet?",
+        "means": "Lists everyone can read still show. What someone reads while signed in waits for the internet"
+      }
+    ],
+    "path": "/docs-data",
+    "prevPath": "/docs-fonts-and-motion",
+    "nextPath": "/docs-saving"
+  },
+  {
+    "name": "Saving",
+    "group": "Data",
+    "sum": "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.",
+    "lines": [
+      "Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
+      "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
+    ],
+    "prev": "Data()",
+    "next": "Choose a backend",
+    "words": [],
+    "path": "/docs-saving",
+    "prevPath": "/docs-data",
+    "nextPath": "/docs-choose-backend"
+  },
+  {
+    "name": "Choose a backend",
+    "group": "Data",
+    "sum": "A backend is a computer on the internet that keeps what people save, so it is there on every phone. You only need one if people sign in or share things.",
+    "lines": [
+      "-- 1. Nothing to set up: kept on this phone",
+      "remember notes is empty",
+      "",
+      "-- 2. Supabase: free to start, no server to write",
+      "supabase: \"https://your-project.supabase.co\"",
+      "supabaseKey: \"sb_publishable_...\"",
+      "",
+      "-- 3. A server of your own",
+      "server: \"https://api.example.com\""
+    ],
+    "prev": "Saving",
+    "next": "Connect Supabase",
+    "words": [
+      {
+        "word": "remember",
+        "means": "For one person on one phone, like a to-do list. Start here if you can"
+      },
+      {
+        "word": "supabase:",
+        "means": "For signing in and sharing, when you have no server. Pick this one if you are not sure"
+      },
+      {
+        "word": "server:",
+        "means": "For when you have a server already, or someone who writes them"
+      },
+      {
+        "word": "Not both",
+        "means": "An app uses supabase: or server:, never the two together"
+      }
+    ],
+    "path": "/docs-choose-backend",
+    "prevPath": "/docs-saving",
+    "nextPath": "/docs-supabase"
+  },
+  {
+    "name": "Connect Supabase",
+    "group": "Data",
+    "sum": "Supabase keeps your lists online. Two lines in app.glide connect your app to it.",
+    "steps": [
+      "Make a free account at supabase.com, then make a new project. Any name works. The free plan allows two at a time.",
+      "In the project, open Project Settings, then Data API. Copy the address under API URL. Paste it just as it is.",
+      "Open API Keys, next to it. Copy the publishable key. It starts with sb_publishable_.",
+      "Put both in app.glide, as below."
+    ],
+    "lines": [
+      "supabase: \"https://your-project.supabase.co\"",
+      "supabaseKey: \"sb_publishable_...\""
+    ],
+    "after": [
+      "The publishable key is safe in your app. Never use the secret key: Glide stops you if you try.",
+      "Next, make a table for your app to read. The next page has one to copy."
+    ],
+    "prev": "Choose a backend",
+    "next": "Make a private table",
+    "words": [
+      {
+        "word": "supabase:",
+        "means": "Your project's address"
+      },
+      {
+        "word": "supabaseKey:",
+        "means": "The key that says which project it is. It opens nothing by itself"
+      }
+    ],
+    "path": "/docs-supabase",
+    "prevPath": "/docs-choose-backend",
+    "nextPath": "/docs-private-table"
+  },
+  {
+    "name": "Make a private table",
+    "group": "Data",
+    "sum": "A table is a list kept online. This one is a diary where people only ever see their own notes.",
+    "steps": [
+      "In your Supabase project, open the SQL Editor.",
+      "Copy the lines below into it, and press Run. This part is not Glide. It is SQL, the language tables are made with, and you only need it once."
+    ],
+    "lines": [
+      "create table diary (",
+      "  id uuid primary key default gen_random_uuid(),",
+      "  text text not null,",
+      "  done boolean not null default false,",
+      "  owner uuid not null default auth.uid() references auth.users on delete cascade",
+      ");",
+      "grant select, insert, update, delete on diary to authenticated;",
+      "alter table diary enable row level security;",
+      "create policy \"Only my own notes\" on diary for all to authenticated",
+      "  using (owner = auth.uid()) with check (owner = auth.uid());"
+    ],
+    "after": [
+      "Your app can use it now: diary is Data(\"diary\").",
+      "For another table, change diary to its name and text to what you keep in it. Leave the rest."
+    ],
+    "prev": "Connect Supabase",
+    "next": "Sign people in",
+    "words": [
+      {
+        "word": "owner",
+        "means": "Who wrote the row. Supabase fills it in by itself"
+      },
+      {
+        "word": "grant",
+        "means": "Lets people who are signed in use the table"
+      },
+      {
+        "word": "policy",
+        "means": "The rule that keeps notes private. Supabase checks it, so nobody can get around it"
+      }
+    ],
+    "path": "/docs-private-table",
+    "prevPath": "/docs-supabase",
+    "nextPath": "/docs-sign-in"
+  },
+  {
+    "name": "Sign people in",
+    "group": "Data",
+    "sum": "People type their email, get a code, and they are in. There are no passwords, and the first time makes their account.",
+    "steps": [
+      "With your own server, this works as it is. Your server sends the code.",
+      "With Supabase, open Authentication, then URL Configuration. Add http://localhost:5180/** under Redirect URLs, and your app's own address when it has one."
+    ],
+    "lines": [
+      "email is \"\"",
+      "code is \"\"",
+      "codeSent is false",
+      "",
+      "Screen(Home)",
+      "  Input(email, hint: \"Your email\") if not signedIn",
+      "  Button(\"Email me a code\") → sendCode[email] then: codeSent is true if not signedIn",
+      "  Input(code, hint: \"The code from the email\") if codeSent and not signedIn",
+      "  Button(\"Sign in\") → signIn[code] if codeSent and not signedIn",
+      "  Text(\"Signed in as \" me.email) if signedIn",
+      "  Button(\"Sign out\") → signOut if signedIn"
+    ],
+    "after": [
+      "At first, Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in.",
+      "Before other people use your app, set up your own email service in Supabase, in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails, and they show the code."
+    ],
+    "prev": "Make a private table",
+    "next": "Use your own server",
+    "words": [
+      {
+        "word": "signedIn",
+        "means": "Yes when someone is signed in"
+      },
+      {
+        "word": "me.email",
+        "means": "Their email"
+      },
+      {
+        "word": "me.id",
+        "means": "Their own id"
+      }
+    ],
+    "path": "/docs-sign-in",
+    "prevPath": "/docs-private-table",
+    "nextPath": "/docs-own-server"
+  },
+  {
+    "name": "Use your own server",
+    "group": "Data",
+    "sum": "Have a server, or a friend who writes them? Give Glide its address, and every word works the same. This starts a practice server on your computer.",
+    "steps": [
+      "Open a second terminal in your app's folder. The first one keeps running your app.",
+      "Type the lines below. The first gets the practice server, and the second starts it."
+    ],
+    "lines": [
+      "curl -o server.mjs https://glidelang.dev/server.mjs",
+      "node server.mjs"
+    ],
+    "after": [
+      "It says Ready. Put server: \"http://localhost:3000\" in app.glide, and take out supabase: and supabaseKey: if you have them.",
+      "When someone asks for a code, it shows in this terminal. No email is sent.",
+      "The practice server forgets everything when it stops, so it is only for trying things out."
+    ],
+    "prev": "Sign people in",
+    "next": "What your server answers",
+    "words": [
+      {
+        "word": "server:",
+        "means": "Your server's address. It starts with https://, or http://localhost while you build"
+      },
+      {
+        "word": "Upload",
+        "means": "Sending pictures needs Supabase for now"
+      }
+    ],
+    "path": "/docs-own-server",
+    "prevPath": "/docs-sign-in",
+    "nextPath": "/docs-server-answers"
+  },
+  {
+    "name": "What your server answers",
+    "group": "Data",
+    "sum": "For whoever writes the server: this is all Glide asks for. Everything sent and answered is JSON.",
+    "lines": [
+      "GET /diary              a list of rows, each with an id",
+      "POST /diary             adds the row it is sent",
+      "PUT /diary              this person's one row, added or changed",
+      "PATCH /diary/7          changes row 7",
+      "DELETE /diary/7         deletes row 7",
+      "POST /sendCode          { email }  sends a code",
+      "POST /signIn            { email, code }  gives { token, user: { id, email } }",
+      "POST /signOut           ends the sign-in"
+    ],
+    "prev": "Use your own server",
+    "next": "Before others use your server",
+    "words": [
+      {
+        "word": "Data",
+        "means": "GET"
+      },
+      {
+        "word": "Add",
+        "means": "POST"
+      },
+      {
+        "word": "Save",
+        "means": "PUT"
+      },
+      {
+        "word": "Change",
+        "means": "PATCH"
+      },
+      {
+        "word": "Delete",
+        "means": "DELETE"
+      },
+      {
+        "word": "Ask(\"name\")",
+        "means": "POST to /name, and the answer comes back"
+      },
+      {
+        "word": "Signed in",
+        "means": "Every request brings Authorization: Bearer and the token"
+      },
+      {
+        "word": "Saying no",
+        "means": "Answer with an error status and { \"error\": \"That name is taken.\" }. People see those words"
+      },
+      {
+        "word": "401",
+        "means": "Signs the person out"
+      },
+      {
+        "word": "CORS",
+        "means": "Your server has to let in your app's address, or the browser blocks it"
+      }
+    ],
+    "path": "/docs-server-answers",
+    "prevPath": "/docs-own-server",
+    "nextPath": "/docs-server-safety"
+  },
+  {
+    "name": "Before others use your server",
+    "group": "Data",
+    "sum": "The practice server is for learning. A server real people use needs four more things, and none of them change your app.",
+    "steps": [
+      "Keep the rows in a database, so they are still there after a restart.",
+      "Email the sign-in codes, and stop showing them in the terminal. Limit how often one person can ask.",
+      "Let in only your app's own address, where the practice server lets in everyone.",
+      "Put it on a web host that runs Node and gives you an https:// address."
+    ],
+    "lines": [
+      "server: \"https://api.example.com\""
+    ],
+    "after": [
+      "Put the new address in app.glide, as above, and build again.",
+      "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it.",
+      "If this sounds like a lot, use Supabase. It does all four for you."
+    ],
+    "prev": "What your server answers",
+    "next": "Add a plugin",
+    "words": [],
+    "path": "/docs-server-safety",
+    "prevPath": "/docs-server-answers",
+    "nextPath": "/docs-add-plugin"
+  },
+  {
+    "name": "Add a plugin",
+    "group": "Plugins",
+    "sum": "A plugin gives your app something new, like listening or printing. One line adds it.",
+    "steps": [
+      "Pick one on the Plugins page, where you can try each of them.",
+      "Open the terminal in your app's folder, the one with app.glide in it.",
+      "Type its line, like the one below."
+    ],
+    "lines": [
+      "npx glide add listen"
+    ],
+    "after": [
+      "Glide copies it into plugins/listen, and says how to use it.",
+      "Use its name after an arrow: Button(\"Speak a note\") → note is Listen.",
+      "To take it out, delete its folder and the lines that use it.",
+      "To get a newer one, delete its folder and add it again."
+    ],
+    "prev": "Before others use your server",
+    "next": "Make a plugin",
+    "words": [
+      {
+        "word": "npx glide add",
+        "means": "On its own, shows every plugin"
+      },
+      {
+        "word": "Made by other people:",
+        "means": "Shared plugins are listed under these words. A person read each one, but its JavaScript can see everything in your app, so look through its files first"
+      },
+      {
+        "word": "→ place is Location",
+        "means": "Some plugins find something out. This keeps the answer in place"
+      },
+      {
+        "word": "Closed without an answer?",
+        "means": "The value stays as it was, and the rest of the line does not run"
+      }
+    ],
+    "path": "/docs-add-plugin",
+    "prevPath": "/docs-server-safety",
+    "nextPath": "/docs-make-plugin"
+  },
+  {
+    "name": "Make a plugin",
+    "group": "Plugins",
+    "sum": "A plugin of your own is a folder with two small files. One line makes it, and it works straight away.",
+    "steps": [
+      "Open the terminal in your app's folder.",
+      "Type the first line below. Change wave to your plugin's name.",
+      "Type the second line when you have finished it, to see if anything needs fixing."
+    ],
+    "lines": [
+      "npx glide plugin new wave",
+      "npx glide plugin check wave"
+    ],
+    "after": [
+      "plugins/wave/wave.glide says what it is called and how to use it.",
+      "plugins/wave/wave.js says what it does. This part is JavaScript.",
+      "Try it: Button(\"Say hello\") → Wave(\"Ada\").",
+      "To share it with everyone, send it to github.com/Malcolm-xXx/glide-plugins. A person reads it first, then anyone can add it with npx glide add.",
+      "Just for a friend? Give them the folder. They put it in their own plugins folder."
+    ],
+    "prev": "Add a plugin",
+    "next": "Plugin settings",
+    "words": [
+      {
+        "word": "good-morning",
+        "means": "Two words? Put - between them. In your app it is GoodMorning"
+      },
+      {
+        "word": "Only Glide?",
+        "means": "If you just want to reuse a few lines, make a Part instead. It needs no JavaScript"
+      }
+    ],
+    "path": "/docs-make-plugin",
+    "prevPath": "/docs-add-plugin",
+    "nextPath": "/docs-plugin-settings"
+  },
+  {
+    "name": "Plugin settings",
+    "group": "Plugins",
+    "sum": "Some plugins need something from each app, like a shop's name or a map key. needs: asks for it.",
+    "lines": [
+      "-- plugins/wave/wave.glide",
+      "Action(Wave, from: \"plugins/wave/wave.js\", needs: shopName)",
+      "",
+      "-- app.glide",
+      "shopName: \"Ada's Bakery\"",
+      "",
+      "// plugins/wave/wave.js",
+      "export default function wave(who, { shopName }) {",
+      "  return `Hello, ${who}! Welcome to ${shopName}.`;",
+      "}"
+    ],
+    "prev": "Make a plugin",
+    "next": "Nav",
+    "words": [
+      {
+        "word": "needs:",
+        "means": "The settings it asks for. For more than one, put a comma between them"
+      },
+      {
+        "word": "Left out?",
+        "means": "Glide says which setting is missing"
+      },
+      {
+        "word": "Secret keys",
+        "means": "Never put one here. Anyone who opens the app could read it"
+      }
+    ],
+    "path": "/docs-plugin-settings",
+    "prevPath": "/docs-make-plugin",
+    "nextPath": "/docs-nav"
+  },
+  {
+    "name": "Nav",
+    "group": "Going places",
+    "sum": "Nav is the app's menu: a bar at the bottom of a phone, or at the top of a website.",
+    "lines": [
+      "Nav(top, Start → /, Learn → /learn)",
+      "  Button(\"Get started\") → /learn"
+    ],
+    "prev": "Plugin settings",
+    "next": "Screens and [ ]",
+    "words": [],
+    "path": "/docs-nav",
+    "prevPath": "/docs-plugin-settings",
+    "nextPath": "/docs-open-screen"
+  },
+  {
+    "name": "Screens and [ ]",
+    "group": "Going places",
+    "sum": "→ /name goes to a screen. [ ] takes something along, and → back comes back.",
+    "lines": [
+      "Card → /detail[app]",
+      "Screen(Detail[app])",
+      "  Button(\"‹\") → back"
+    ],
+    "prev": "Nav",
+    "next": "Toast and Notify",
+    "words": [],
+    "path": "/docs-open-screen",
+    "prevPath": "/docs-nav",
+    "nextPath": "/docs-notify"
+  },
+  {
+    "name": "Toast and Notify",
+    "group": "Actions and publishing",
+    "sum": "Toast shows a short message on the screen. Notify sends one to the phone, now or later.",
+    "lines": [
+      "Button(\"Save\") → Toast(\"Saved\")",
+      "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
+    ],
+    "prev": "Screens and [ ]",
+    "next": "Put it in Drop",
+    "words": [],
+    "path": "/docs-notify",
+    "prevPath": "/docs-open-screen",
+    "nextPath": "/docs-put-it-in-drop"
+  },
+  {
+    "name": "Put it in Drop",
+    "group": "Actions and publishing",
+    "sum": "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.",
+    "lines": [
+      "npm run build"
+    ],
+    "prev": "Toast and Notify",
+    "next": "",
+    "words": [],
+    "path": "/docs-put-it-in-drop",
+    "prevPath": "/docs-notify"
+  }
 ]

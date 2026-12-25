@@ -1,64 +1,23 @@
--- Docs: a reference to read and look things up in, like a framework's docs site. The lessons teach in order; this is for checking how something works.
--- A menu on the left (searchable, in groups) stays in view; the page you picked reads on the right, with Previous and Next at its foot.
--- The pages live in public/lists/docs.json: each has a name, a group, a summary, its example lines, and the pages before and after it.
+-- Docs: a reference to look things up in. The lessons teach in order; this is for checking how something works.
+-- This is its front page. Every other page is in DocsPages.glide, and they share parts/DocPage.glide.
 Screen(Docs, title: "Glide docs: the language, parts and publishing", about: "Look up how anything in Glide works: install it, the symbols, every part, saving data, sign-in and publishing.")
   Card {side}
     Card {clear}
-      Input(docSearch, hint: "Search the docs") {drop}
-      -- One group is open at a time. Searching shows every page that matches, whatever its group.
-      DocGroup("Get started") if docSearch is ""
-      DocGroup("The language") if docSearch is ""
-      DocGroup("Parts") if docSearch is ""
-      DocGroup("Looks") if docSearch is ""
-      DocGroup("Data") if docSearch is ""
-      DocGroup("Plugins") if docSearch is ""
-      DocGroup("Going places") if docSearch is ""
-      DocGroup("Actions and publishing") if docSearch is ""
-      DocFound("Get started") if docSearch is not ""
-      DocFound("The language") if docSearch is not ""
-      DocFound("Parts") if docSearch is not ""
-      DocFound("Looks") if docSearch is not ""
-      DocFound("Data") if docSearch is not ""
-      DocFound("Plugins") if docSearch is not ""
-      DocFound("Going places") if docSearch is not ""
-      DocFound("Actions and publishing") if docSearch is not ""
-      Text("No page is called that. Try a shorter word.") {small, gray} if docSearch is not "" and not any d in docs where d.name has docSearch
-
-    List(each d in docs if d.name is docPage)
-      Card {clear}
-        Text("Docs › " d.group " › " d.name) {small, gray}
-        Title(d.name) {huge}
-        Card {teal, drop}
-          Text("What's the point?") {bold}
-          Text(d.sum)
-        -- Install Glide has steps before its lines, and what happens after them.
-        Title("Do this first") {large} if d.steps.count
-        List(each s in d.steps)
-          Card {drop}
-            Text(s)
-        Title("Example") {large} if not d.steps.count
-        Title("Type these") {large} if d.steps.count
-        Card {code, copy}
-          List(each line in d.lines)
-            Text(line)
-        Title("Then") {large} if d.after.count
-        List(each s in d.after)
-          Card {drop}
-            Text(s)
-        Title("Words to know") {large} if d.words.count
-        Card {drop} if d.words.count
-          Card {row, clear}
-            Text("Word") {small, bold, gray}
-            Text("What it does") {small, bold, gray}
-          List(each w in d.words)
-            Card {row, clear}
-              Text(w.word) {small, bold, teal}
-              Text(w.means)
-        -- Previous on the left, Next on the right, each a card naming the page it opens.
-        Card {row, clear}
-          Card {drop} → docPage is d.prev then: docGroup is d.prevGroup  if d.prev
-            Text("Previous") {small, gray}
-            Text(d.prev) {bold}
-          Card {drop} → docPage is d.next then: docGroup is d.nextGroup  if d.next
-            Text("Next") {small, gray}
-            Text(d.next) {bold}
+      DocMenu("", "Get started")
+    Card {clear}
+      Title("Look anything up.") {huge}
+      Text("One short page for each thing Glide can do, with an example to copy. Search for a word, or pick a page from the menu.") {gray}
+      Card {drop} → /docs-install
+        Title("Install Glide") {normal}
+        Text("Get it on your computer and make an app.") {gray}
+      Card {drop} → /docs-symbols
+        Title("The 12 symbols") {normal}
+        Text("Every mark in Glide, and how to say it out loud.") {gray}
+      Card {drop} → /docs-saving
+        Title("Save things online") {normal}
+        Text("Keep what people write, and show it on any phone.") {gray}
+      Card {drop} → /docs-put-it-in-drop
+        Title("Put it in Drop") {normal}
+        Text("Share your finished app with everyone.") {gray}
+      Text("New here? Start with the lessons. They go in order, one small step at a time.") {gray}
+      Link("Start lesson 1", to: "/first")

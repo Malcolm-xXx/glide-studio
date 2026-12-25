@@ -70,7 +70,7 @@ Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", 
       Badge("app.glide") {gray}
       Text("server: \"http://localhost:3000\"")
     Text("The practice server already has a private diary in it. It forgets everything when it stops, so it's only for trying things out.") {gray}
-    Button("What your server answers") {ghost} → /docs then: docPage is "What your server answers" then: docGroup is "Data"
+    Button("What your server answers") {ghost} → /docs-server-answers
 
   Title("2. Let people sign in") {huge}
   Text("They type their email, get a code, and they're in. There are no passwords to forget. Put this in screens/Home.glide, in place of what's there.") {gray}
@@ -135,8 +135,8 @@ Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", 
   Title("Before you share it") {huge}
   Text("Until you set up your own email service, Supabase only emails people on your own Supabase team, about two an hour. Set one up in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails so they show the code.") {gray} if diaryHome is "Supabase"
   Text("The practice server isn't for real people. Yours needs a database, real emails and an https:// address. The Docs have the list to give whoever builds it.") {gray} if diaryHome is "My own server"
-  Button("Read it in the Docs") {ghost} → /docs then: docPage is "Sign people in" then: docGroup is "Data" if diaryHome is "Supabase"
-  Button("Read it in the Docs") {ghost} → /docs then: docPage is "Before others use your server" then: docGroup is "Data" if diaryHome is "My own server"
+  Button("Read it in the Docs") {ghost} → /docs-sign-in if diaryHome is "Supabase"
+  Button("Read it in the Docs") {ghost} → /docs-server-safety if diaryHome is "My own server"
 
   Divider
   Card {row, clear}

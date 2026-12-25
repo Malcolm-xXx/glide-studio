@@ -1,6 +1,5 @@
--- One page in the Docs menu: lit up while it's the page you're reading, plain otherwise. Tapping it opens that page.
-Part(DocLink, d)
-  Card {row, teal, drop}  if docPage is d.name
+-- One page in the Docs menu: lit up while it's the page you're reading, a link to it otherwise.
+Part(DocLink, d, page)
+  Card {row, teal, drop} if d.name is page
     Text(d.name) {bold}
-  Card {row, clear} → docPage is d.name then: docGroup is d.group  if not docPage is d.name
-    Text(d.name) {gray}
+  Link(d.name, to: d.path) if d.name is not page

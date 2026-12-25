@@ -1,0 +1,44 @@
+-- One page of the Docs: the menu on the left, and the page itself on the right. Its example and words come from public/lists/docs.json.
+Part(DocPage, page, group, sum)
+  Card {side}
+    Card {clear}
+      DocMenu(page, group)
+    Card {clear}
+      Text("Docs › " group) {small, gray}
+      Title(page) {huge}
+      Card {teal, drop}
+        Text("What's the point?") {bold}
+        Text(sum)
+      List(each d in docs if d.name is page)
+        Card {clear}
+          -- Install Glide has steps before its lines, and what happens after them.
+          Title("Do this first") {large} if d.steps.count
+          List(each s in d.steps)
+            Card {drop}
+              Text(s)
+          Title("Example") {large} if not d.steps.count
+          Title("Type these") {large} if d.steps.count
+          Card {code, copy}
+            List(each line in d.lines)
+              Text(line)
+          Title("Then") {large} if d.after.count
+          List(each s in d.after)
+            Card {drop}
+              Text(s)
+          Title("Words to know") {large} if d.words.count
+          Card {drop} if d.words.count
+            Card {row, clear}
+              Text("Word") {small, bold, gray}
+              Text("What it does") {small, bold, gray}
+            List(each w in d.words)
+              Card {row, clear}
+                Text(w.word) {small, bold, teal}
+                Text(w.means)
+          -- Previous on the left, Next on the right, each a card naming the page it opens.
+          Card {row, clear}
+            Card {drop} if d.prev
+              Text("Previous") {small, gray}
+              Link(d.prev, to: d.prevPath)
+            Card {drop} if d.next
+              Text("Next") {small, gray}
+              Link(d.next, to: d.nextPath)

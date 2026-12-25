@@ -1,10 +1,12 @@
--- One group in the Docs menu. Tap its name to open it; tap again to close it.
-Part(DocGroup, g)
-  Card {row, clear} → docGroup is ""  if docGroup is g
+-- One group in the Docs menu. The one you're reading stays open. Tap another to open it; tap again to close it.
+Part(DocGroup, g, page, group)
+  Card {row, clear} if g is group
+    Text(g) {bold}
+  Card {row, clear} → docGroup is ""  if docGroup is g and g is not group
     Text(g) {bold}
     Badge("⌄")
-  Card {row, clear} → docGroup is g  if docGroup is not g
+  Card {row, clear} → docGroup is g  if docGroup is not g and g is not group
     Text(g) {bold, gray}
     Badge("›")
-  List(each d in docs if d.group is g) if docGroup is g
-    DocLink(d)
+  List(each d in docs if d.group is g) if docGroup is g or g is group
+    DocLink(d, page)

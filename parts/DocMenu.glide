@@ -1,0 +1,20 @@
+-- The Docs menu: a search box, then the groups. The group you're reading stays open; searching shows every page that matches.
+Part(DocMenu, page, group)
+  Input(docSearch, hint: "Search the docs") {drop}
+  DocGroup("Get started", page, group) if docSearch is ""
+  DocGroup("The language", page, group) if docSearch is ""
+  DocGroup("Parts", page, group) if docSearch is ""
+  DocGroup("Looks", page, group) if docSearch is ""
+  DocGroup("Data", page, group) if docSearch is ""
+  DocGroup("Plugins", page, group) if docSearch is ""
+  DocGroup("Going places", page, group) if docSearch is ""
+  DocGroup("Actions and publishing", page, group) if docSearch is ""
+  DocFound("Get started", page) if docSearch is not ""
+  DocFound("The language", page) if docSearch is not ""
+  DocFound("Parts", page) if docSearch is not ""
+  DocFound("Looks", page) if docSearch is not ""
+  DocFound("Data", page) if docSearch is not ""
+  DocFound("Plugins", page) if docSearch is not ""
+  DocFound("Going places", page) if docSearch is not ""
+  DocFound("Actions and publishing", page) if docSearch is not ""
+  Text("No page is called that. Try a shorter word.") {small, gray} if docSearch is not "" and not any d in docs where d.name has docSearch

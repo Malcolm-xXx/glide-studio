@@ -1,6 +1,6 @@
 -- The pages in one group that match the search. A group with none stays out of the way.
-Part(DocFound, g)
+Part(DocFound, g, page)
   Card {clear} if any d in docs where d.group is g and d.name has docSearch
     Text(g) {small, bold, gray}
     List(each d in docs if d.group is g and d.name has docSearch)
-      DocLink(d)
+      DocLink(d, page)
