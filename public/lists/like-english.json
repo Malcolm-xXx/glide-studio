@@ -2,16 +2,19 @@
   {
     "id": 1,
     "name": "Water counter",
-    "code": "waters is 0\nScreen(Home)\n  Title(\"Water today\") {huge}\n  Text(\"You drank \" waters \" glasses.\")\n  Button(\"I drank one\") → waters is waters + 1\n  Text(\"Goal reached. Well done!\") {teal} if waters is more than 7"
+    "code": "glasses is 0\nScreen(Home)\n  Title(\"Water today\") {huge}\n  Text(\"You drank \" glasses \" glasses.\")\n  Button(\"I drank one\") → glasses is glasses + 1\n  Text(\"Goal reached. Well done!\") {teal} if glasses is more than 7",
+    "aloud": "Out loud: glasses is 0. Show how many you drank. A button that says I drank one adds one to glasses. Say well done if glasses is more than 7."
   },
   {
     "id": 2,
     "name": "Shopping list",
-    "code": "items is empty\nwords is \"\"\nScreen(Home)\n  Title(\"Shopping list\") {huge}\n  Input(words, hint: \"What do you need?\")\n  Button(\"Add\") → Add(items, text: words) then: words is \"\" if words is not \"\"\n  List(each item in items)\n    Card\n      Text(item.text)\n      Button(\"Got it\") {ghost} → Delete(items, item.id)"
+    "code": "items is empty\nwords is \"\"\nScreen(Home)\n  Title(\"Shopping list\") {huge}\n  Input(words, hint: \"What do you need?\")\n  Button(\"Add\") → Add(items, text: words) then: words is \"\" if words is not \"\"\n  List(each item in items)\n    Card\n      Text(item.text)\n      Button(\"Got it\") {ghost} → Delete(items, item.id)",
+    "aloud": "Out loud: items is empty. Type what you need, and the Add button adds it to items. For each item in items, show a card with its words and a Got it button that deletes it. Two quotes with nothing between them, \"\", mean no words yet."
   },
   {
     "id": 3,
     "name": "Quiz question",
-    "code": "answer is \"\"\nScreen(Home)\n  Title(\"Which animal is a fish?\") {huge}\n  Choice(answer, \"Dolphin\", \"Shark\", \"Whale\")\n  Text(\"Yes! A shark is a fish.\") {teal} if answer is \"Shark\"\n  Text(\"Not that one. Try again.\") if answer is not \"\" and answer is not \"Shark\""
+    "code": "answer is \"\"\nScreen(Home)\n  Title(\"Which animal is a fish?\") {huge}\n  Choice(answer, \"Dolphin\", \"Shark\", \"Whale\")\n  Text(\"Yes! A shark is a fish.\") {teal} if answer is \"Shark\"\n  Text(\"Dolphins are mammals. Try again.\") if answer is \"Dolphin\"\n  Text(\"Whales are mammals. Try again.\") if answer is \"Whale\"",
+    "aloud": "Out loud: ask which animal is a fish, with three answers to choose from. Say yes if the answer is Shark. Say try again if it's Dolphin or Whale."
   }
 ]

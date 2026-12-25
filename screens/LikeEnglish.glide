@@ -3,10 +3,10 @@
 Screen(LikeEnglish, in: Learn, title: "A programming language that looks like English · Glide", about: "Glide is a free programming language that looks like English. See three real phone apps, change their code, and compare it with COBOL, AppleScript and Python.")
   Text("Glide in plain words") {gray}
   Title("A programming language that looks like English.") {giant}
-  Text("Glide is a free programming language for making phone apps, and its code reads like short English sentences. Here is a whole button that counts:") {gray}
+  Text("Glide is a free programming language for making phone apps that install straight from the web. Its code reads like short English sentences. Here is a whole button that counts:") {gray}
   Card {code}
-    Text("Button(\"I drank one\") → waters is waters + 1")
-  Text("Out loud: a button that says I drank one. Tap it, and waters goes up by one.") {gray}
+    Text("Button(\"I drank one\") → glasses is glasses + 1")
+  Text("Out loud: a button that says I drank one. Tap it, and glasses goes up by one.") {gray}
 
   Title("Three real apps to try") {huge}
   Text("Pick one and tap around in it. The code you see is the whole app, with nothing left out.") {gray}
@@ -17,6 +17,7 @@ Screen(LikeEnglish, in: Learn, title: "A programming language that looks like En
         Card {clear}
           Card {code, copy}
             Text(app.code)
+          Text(app.aloud) {gray}
           Button("Change this code below") → englishCode is app.code
         Card {phone}
           Run(app.code)
@@ -35,12 +36,12 @@ Screen(LikeEnglish, in: Learn, title: "A programming language that looks like En
     Card
       Title("is") {normal}
       Card {code}
-        Text("waters is 0")
+        Text("glasses is 0")
       Text("Gives something a value, or checks it.") {small, gray}
     Card
       Title("if") {normal}
       Card {code}
-        Text("Text(\"Well done!\") if waters is more than 7")
+        Text("Text(\"Well done!\") if glasses is more than 7")
       Text("Shows a part only when something is true.") {small, gray}
     Card
       Title("each, in") {normal}
