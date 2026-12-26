@@ -1,4 +1,4 @@
--- The Docs menu: a search box, then the groups. The group you're reading stays open; searching shows every page that matches.
+-- The Docs menu: a search box, then the groups. The group you're reading starts open; searching shows every page that matches.
 Part(DocMenu, page, group)
   Input(docSearch, hint: "Search the docs") {drop}
   DocGroup("Get started", page, group) if docSearch is ""
