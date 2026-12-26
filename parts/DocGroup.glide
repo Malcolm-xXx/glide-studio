@@ -1,12 +1,18 @@
--- One group in the Docs menu. The one you're reading stays open. Tap another to open it; tap again to close it.
+-- One group in the Docs menu. The one you're reading starts open. Tap any group to open it; tap again to close it.
 Part(DocGroup, g, page, group)
-  Card {row, clear} if g is group
+  Card {row, clear} → docShut is g  if g is group and docShut is not g
     Text(g) {bold}
+    Badge("⌄")
+  Card {row, clear} → docShut is ""  if g is group and docShut is g
+    Text(g) {bold}
+    Badge("›")
   Card {row, clear} → docGroup is ""  if docGroup is g and g is not group
     Text(g) {bold}
     Badge("⌄")
   Card {row, clear} → docGroup is g  if docGroup is not g and g is not group
     Text(g) {bold, gray}
     Badge("›")
-  List(each d in docs if d.group is g) if docGroup is g or g is group
+  List(each d in docs if d.group is g) if g is group and docShut is not g
+    DocLink(d, page)
+  List(each d in docs if d.group is g) if g is not group and docGroup is g
     DocLink(d, page)
