@@ -1,52 +1,71 @@
--- Page 1, Your First App: you type, it runs. Each step shows once the one before is in your code.
-Screen(First, in: Learn, title: "Your first app in four lines · Glide", about: "Type four lines of plain English and watch your first app run beside them. Nothing to install.")
+-- Page 1, Your First App: you type, press Run, and the phone shows it. Next appears once the step's code really runs; Back goes to the step before.
+Screen(First, in: Learn, title: "Your first app in four lines · Glide", about: "Type four lines of plain English and press Run to see your first app beside them. Nothing to install.")
   Text("Lesson 1 of 10: Your first app") {gray}
   Meter(1, of: 10) {teal}
   Title(site.firstTitle.text | "Your first app") {giant}
-  Text(site.firstText.text | "Four lines, typed by you. The phone runs them as you go.") {gray}
+  Text(site.firstText.text | "Four lines, typed by you. Press Run and the phone shows what they do.") {gray}
 
-  Steps(1, "A screen", "A title", "A button", "A count") if not myApp has "Screen("
-  Steps(2, "A screen", "A title", "A button", "A count") if myApp has "Screen(" and not myApp has "Title("
-  Steps(3, "A screen", "A title", "A button", "A count") if myApp has "Title(" and not myApp has "Button("
-  Steps(4, "A screen", "A title", "A button", "A count") if myApp has "Button(" and not myApp has "waves + 1"
-  Steps(5, "A screen", "A title", "A button", "A count") if myApp has "waves + 1"
+  Steps(firstStep, "A screen", "A title", "A button", "A count")
 
   Card {row, clear}
     Card {clear}
-      Card if not myApp has "Screen("
+      Card if firstStep is 1
         Title("Start with a screen") {normal}
-        Text("Every app is made of screens. Type this in the box below:") {gray}
+        Text("Every app is made of screens. Type this in the box below, then press Run:") {gray}
         Card {code}
           Text("Screen(Home)")
-      Card if myApp has "Screen(" and not myApp has "Title("
+        Card {clear} if goodApp has "Screen("
+          Text("It works. An empty screen looks blank, so next you'll put something on it.") {teal}
+          Button("Next: a title") → firstStep is 2
+      Card if firstStep is 2
         Title("Give it a title") {normal}
-        Text("Press Enter. The box moves you two spaces in, which puts the next line inside the screen. Type your name in:") {gray}
+        Text("Press Enter after the first line. The box moves you two spaces in, which puts the next line inside the screen. Use your own name:") {gray}
         Card {code}
+          Text("Screen(Home)")
           Text("  Title(\"Hi, I'm Ada\") {huge}")
-      Card if myApp has "Title(" and not myApp has "Button("
+        Card {clear} if goodApp has "Title("
+          Text("It works. Your title is on the phone.") {teal}
+          Button("Next: a button") → firstStep is 3
+        Button("‹ Back a step") {ghost} → firstStep is 1
+      Card if firstStep is 3
         Title("Add a button") {normal}
-        Text("On the next line, a button that says hello back. Type -> and it becomes the arrow.") {gray}
+        Text("One more line: a button that says hello back. Type -> and it becomes the arrow.") {gray}
         Card {code}
+          Text("Screen(Home)")
+          Text("  Title(\"Hi, I'm Ada\") {huge}")
           Text("  Button(\"Wave\") → Toast(\"Hello back!\")")
-      Card if myApp has "Button(" and not myApp has "waves + 1"
+        Card {clear} if goodApp has "Button("
+          Text("It works. Tap Wave on the phone.") {teal}
+          Button("Next: a count") → firstStep is 4
+        Button("‹ Back a step") {ghost} → firstStep is 2
+      Card if firstStep is 4
         Title("Count the waves") {normal}
-        Text("Put a value on the very first line, show it, then make the button add one:") {gray}
+        Text("Three changes: a value on the very first line, a line that shows it, and a button that adds one instead of saying hello. When you're done, your code looks like this:") {gray}
         Card {code}
           Text("waves is 0")
+          Text("Screen(Home)")
+          Text("  Title(\"Hi, I'm Ada\") {huge}")
           Text("  Text(\"You waved \" waves \" times\")")
           Text("  Button(\"Wave\") → waves is waves + 1")
-      Card {depth} if myApp has "waves + 1"
+        Card {clear} if goodApp has "waves + 1"
+          Text("It works. Tap Wave and watch it count.") {teal}
+          Button("Finish") → firstStep is 5
+        Button("‹ Back a step") {ghost} → firstStep is 3
+      Card {depth} if firstStep is 5
         Title("You built an app.") {large}
         Text("A screen, a title, a button and a value that changes. That's most of what every app does. Tap Wave and watch it count.") {gray}
         Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole, small}
-        Button("Start again") {ghost} → myApp is ""
+        Card {row, clear}
+          Button("‹ Back a step") {ghost} → firstStep is 4
+          Button("Start again") {ghost} → firstStep is 1 then: myApp is "" then: ranApp is ""
 
+      Button("Run ›") → ranApp is myApp
       Input(myApp, hint: "Type here…") {code}
 
     Card {phone}
-      Run(myApp)
+      Run(ranApp, worked: goodApp)
 
-  Text("Stuck? A mistake shows under the phone in plain English, and the last working app stays put until you fix it.") {gray}
+  Text("Made a mistake? The line turns red, and the words under the box say what to fix. The phone keeps your last working app until you press Run again.") {gray}
 
   Title("Three small things") {huge}
   Card {row, clear}
@@ -74,7 +93,7 @@ Screen(First, in: Learn, title: "Your first app in four lines · Glide", about: 
     Button("Next: On your phone") → /phone
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
-    Text("Read the words under the phone. They say what's wrong and on which line.") {gray}
+    Text("Look for the red line in your code. The words under the box say what's wrong with it.") {gray}
     Text("Check your line against the card, letter by letter. Quotes and brackets always come in pairs.") {gray}
     Text("Lines inside a Screen start with two spaces. The box adds them when you press Enter.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

@@ -7,6 +7,9 @@ Screen(DocsInstall, in: Docs, title: "Install Glide and make your first app · G
 Screen(DocsRunAnApp, in: Docs, title: "Run your app and see changes as you save · Glide docs", about: "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.")
   DocPage("Run an app", "Get started", "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.")
 
+Screen(DocsVsCode, in: Docs, title: "Glide in VS Code: add colors to your code · Glide docs", about: "A free extension colors your Glide code, so names, words and numbers are easy to tell apart. It takes about a minute to add.")
+  DocPage("Glide in VS Code", "Get started", "A free extension colors your Glide code, so names, words and numbers are easy to tell apart. It takes about a minute to add.")
+
 Screen(DocsFirstApp, in: Docs, title: "Your first Glide app, line by line · Glide docs", about: "An app is a file of plain English. A Screen with a Title inside it is already an app.")
   DocPage("Your first app", "Get started", "An app is a file of plain English. A Screen with a Title inside it is already an app.")
 

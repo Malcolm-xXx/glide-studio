@@ -10,6 +10,9 @@ Screen(Docs, title: "Glide docs: the language, parts and publishing", about: "Lo
       Card {drop} → /docs-install
         Title("Install Glide") {normal}
         Text("Get it on your computer and make an app.") {gray}
+      Card {drop} → /docs-vs-code
+        Title("Glide in VS Code") {normal}
+        Text("Add colors to your code, free.") {gray}
       Card {drop} → /docs-symbols
         Title("The 12 symbols") {normal}
         Text("Every mark in Glide, and how to say it out loud.") {gray}

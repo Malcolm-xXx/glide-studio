@@ -79,6 +79,10 @@ ownSteps is Data("lists/without-ai.json")
 ownStep is "1. A name"
 ownCode is ""
 
+-- Lesson 1: the step you're on and what Run was pressed on. goodApp keeps the last code that worked.
+firstStep is 1
+ranApp is ""
+
 -- Make a shopping list app: its four steps (in a file), the one picked, and the code being changed.
 listSteps is Data("lists/shopping-app.json")
 listStep is "1. Add"

@@ -38,11 +38,57 @@
       "Don't want the notice? Set GLIDE_UPDATES=off on your computer."
     ],
     "prev": "Install Glide",
-    "next": "Your first app",
+    "next": "Glide in VS Code",
     "words": [],
     "path": "/docs-run-an-app",
     "prevPath": "/docs-install",
-    "nextPath": "/docs-first-app"
+    "nextPath": "/docs-vs-code"
+  },
+  {
+    "name": "Glide in VS Code",
+    "group": "Get started",
+    "sum": "A free extension colors your Glide code, so names, words and numbers are easy to tell apart. It takes about a minute to add.",
+    "steps": [
+      "Open VS Code. If you don't have it, get it free from code.visualstudio.com.",
+      "Press Extensions, the four small squares on the left side.",
+      "Type Glidelang in the search box. Pick the one with the green diamond, made by Glidelang, and press Install.",
+      "Make a new file, save it as app.glide, and type the lines below."
+    ],
+    "lines": [
+      "waves is 0",
+      "Screen(Home)",
+      "  Title(\"Hi, I'm Ada\") {huge}",
+      "  Text(\"You waved \" waves \" times\")",
+      "  Button(\"Wave\") → waves is waves + 1"
+    ],
+    "after": [
+      "The lines turn into colors as you type. If they stay plain, check that the file's name ends in .glide, then close VS Code and open it again.",
+      "Using Cursor, Windsurf or VSCodium? They have their own store. Search for Glide Language there, made by glidelang.",
+      "To see your app next to your code, open the terminal in VS Code and type npm run dev in your app's folder."
+    ],
+    "prev": "Run an app",
+    "next": "Your first app",
+    "words": [
+      {
+        "word": "Colors",
+        "means": "Parts, the words you show, looks, numbers and notes each get their own color. It works with light and dark themes."
+      },
+      {
+        "word": "Brackets",
+        "means": "Type ( or \" and the closing one appears by itself."
+      },
+      {
+        "word": "Moving in",
+        "means": "Press Enter after a Screen, Card or List and the next line moves two spaces in."
+      },
+      {
+        "word": "Notes",
+        "means": "Press Command and / on a Mac, or Ctrl and / on Windows, to turn a line into a note."
+      }
+    ],
+    "path": "/docs-vs-code",
+    "nextPath": "/docs-first-app",
+    "prevPath": "/docs-run-an-app"
   },
   {
     "name": "Your first app",
@@ -53,11 +99,11 @@
       "  Title(\"Hello\") {huge}",
       "  Button(\"Tap me\") → Toast(\"Hi!\")"
     ],
-    "prev": "Run an app",
+    "prev": "Glide in VS Code",
     "next": "Files and folders",
     "words": [],
     "path": "/docs-first-app",
-    "prevPath": "/docs-run-an-app",
+    "prevPath": "/docs-vs-code",
     "nextPath": "/docs-files"
   },
   {
