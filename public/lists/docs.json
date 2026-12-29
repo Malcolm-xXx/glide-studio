@@ -806,6 +806,10 @@
       {
         "word": "{copy}",
         "means": "A copy icon in the corner: Card {code, copy}"
+      },
+      {
+        "word": "{center}",
+        "means": "Everything inside it stands in the middle. {left} and {right} work too"
       }
     ],
     "path": "/docs-card",
@@ -843,6 +847,14 @@
       {
         "word": "{teal, blue, purple, coral}",
         "means": "Its color"
+      },
+      {
+        "word": "{teal 70%}",
+        "means": "A softer color. Works after every color"
+      },
+      {
+        "word": "{center}",
+        "means": "Puts it in the middle. {left} and {right} work too"
       }
     ],
     "path": "/docs-button",
@@ -888,18 +900,39 @@
     "sum": "Title is for headings and Text for everything else. Size and color words change how they look.",
     "lines": [
       "Title(\"Today\") {giant}",
-      "Text(\"Six of eight glasses.\") {gray}"
+      "Text(\"Six of eight glasses.\") {gray}",
+      "Text(\"Two to go\") {size: 30, teal 70%, center}"
     ],
     "prev": "Link",
     "next": "Image and Video",
     "words": [
       {
         "word": "{small, normal, large, huge, giant}",
-        "means": "Text size 12 · 16 · 24 · 32 · 48"
+        "means": "Sizes, from the smallest up: 12, 16, 24, 32 and 48"
+      },
+      {
+        "word": "{size: 30}",
+        "means": "Your own size. Normal words are 16"
+      },
+      {
+        "word": "{size: 150%}",
+        "means": "A size next to normal words: 100% is normal, 200% is double"
+      },
+      {
+        "word": "{teal 70%}",
+        "means": "A color, softer. Works after every color"
       },
       {
         "word": "{bold}",
-        "means": "Thick text"
+        "means": "Thicker words"
+      },
+      {
+        "word": "{bold 40%}",
+        "means": "Less thick: 100% is the same as bold. Some phones only have a few thicknesses, so close numbers can look the same"
+      },
+      {
+        "word": "{left}  {center}  {right}",
+        "means": "Which side the words stand on"
       },
       {
         "word": "{gray}",
@@ -942,6 +975,14 @@
     "prev": "Text and Title",
     "next": "Badge, Divider and Loader",
     "words": [
+      {
+        "word": "{size: 120}",
+        "means": "How wide the picture is. {size: 50%} fills half the width"
+      },
+      {
+        "word": "{center}",
+        "means": "Puts it in the middle. {left} and {right} work too"
+      },
       {
         "word": "about:",
         "means": "Says what the picture shows, for people who cannot see it"
@@ -1338,8 +1379,9 @@
   {
     "name": "Style words",
     "group": "Looks",
-    "sum": "Words in { } say how a part looks. This is all of them, and you can put several together with commas.",
+    "sum": "Words in { } say how a part looks. Put several together with commas. A word that needs an answer takes a colon, like size: 30. A word that works alone doesn't: teal, or teal 70% to say how much.",
     "lines": [
+      "Text(\"Hello\") {size: 30, teal 70%, center}",
       "Title(\"Hi\") {huge, teal}",
       "Card {row, clear}",
       "Button(\"Get\") {small, ghost, drop}"
@@ -1347,6 +1389,50 @@
     "prev": "Run code in a page",
     "next": "Movement",
     "words": [
+      {
+        "word": "{small, normal, large, huge, giant}",
+        "means": "Sizes, from the smallest up: 12, 16, 24, 32 and 48"
+      },
+      {
+        "word": "{size: 30}",
+        "means": "Your own size. Normal words are 16. On an Image, how wide it is"
+      },
+      {
+        "word": "{size: 150%}",
+        "means": "A size next to normal words: 100% is normal, 50% is half, 200% is double. On an Image, how much of the width it fills"
+      },
+      {
+        "word": "{teal, amber, red, blue, purple, coral, green, pink, gray, white, black}",
+        "means": "Colors"
+      },
+      {
+        "word": "{teal 70%}",
+        "means": "A softer color: 100% is the full color. Works after every color"
+      },
+      {
+        "word": "{#7C5CFF}",
+        "means": "Your own exact color, from any color picker. {#7C5CFF 50%} makes it softer"
+      },
+      {
+        "word": "{bold}",
+        "means": "Thicker words"
+      },
+      {
+        "word": "{bold 40%}",
+        "means": "Less thick: 100% is the same as bold. Some phones only have a few thicknesses, so close numbers can look the same"
+      },
+      {
+        "word": "{left}  {center}  {right}",
+        "means": "Puts words, a Button or a picture on that side. On a Card, everything inside it"
+      },
+      {
+        "word": "{space: 20}",
+        "means": "Empty room around a part, on every side"
+      },
+      {
+        "word": "{move: left 20}",
+        "means": "Nudges a part left, right, up or down. The parts around it stay put, so a big number can cover them or leave a small screen"
+      },
       {
         "word": "{drop}",
         "means": "One sharp corner on a Card, Button, Input, Badge or Sheet"
@@ -1370,22 +1456,6 @@
       {
         "word": "{animate: pop}",
         "means": "Appears with motion: fade, slide-up or pop"
-      },
-      {
-        "word": "{small, normal, large, huge, giant}",
-        "means": "Sizes, from the smallest up: 12, 16, 24, 32 and 48. A number works too: {24}. Only the number, no % or px"
-      },
-      {
-        "word": "{teal, amber, red, blue, purple, coral, green, pink, gray, white, black}",
-        "means": "Colors. A code works too: {#00C9A7}"
-      },
-      {
-        "word": "{#00C9A7B3}",
-        "means": "A softer color. The last two letters or numbers say how strong it is: B3 is 70%, 80 is 50%, 66 is 40%"
-      },
-      {
-        "word": "{bold}",
-        "means": "Thicker words"
       },
       {
         "word": "{ghost}",

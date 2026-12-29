@@ -101,7 +101,7 @@ Screen(DocsRunCode, in: Docs, title: "Run code in a page in Glide · Glide docs"
   DocPage("Run code in a page", "Parts", "This is how the lessons here work: a box to type Glide in, and a phone that runs it. Use it to teach, or to show what you made.")
 
 Screen(DocsStyleWords, in: Docs, title: "Every style word in Glide · Glide docs", about: "Words in { } say how a part looks. This is all of them, and you can put several together with commas.")
-  DocPage("Style words", "Looks", "Words in { } say how a part looks. This is all of them, and you can put several together with commas.")
+  DocPage("Style words", "Looks", "Words in { } say how a part looks. Put several together with commas. A word that needs an answer takes a colon, like size: 30. A word that works alone doesn't: teal, or teal 70% to say how much.")
 
 Screen(DocsMovement, in: Docs, title: "Movement in Glide · Glide docs", about: "Parts can move when they appear, when a mouse is on them and when they are tapped. A little goes a long way. Phones set to less motion stay still.")
   DocPage("Movement", "Looks", "Parts can move when they appear, when a mouse is on them and when they are tapped. A little goes a long way. Phones set to less motion stay still.")

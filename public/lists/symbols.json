@@ -46,6 +46,13 @@
   "kind": "Symbols"
  },
  {
+  "sign": "%",
+  "say": "this much of it",
+  "line": "Title(\"Hi\") {teal 70%}",
+  "read": "A title Hi in teal, at 70 percent of its strength.",
+  "kind": "Symbols"
+ },
+ {
   "sign": "|",
   "say": "or, if that is missing",
   "line": "Text(user.name | \"Friend\")",
