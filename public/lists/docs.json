@@ -2672,7 +2672,7 @@
       {
         "title": "Picked Do it myself?",
         "points": [
-          "Glide puts your finished app in the folder dist. To skip the list, type npx glide publish --to=me.",
+          "Glide puts your finished app in the folder dist. To skip the list, type npx glide publish me.",
           "Sign in to your web host, and find where it keeps your files. It may say File Manager, public_html or Upload.",
           "Put everything inside dist there, not the folder itself. index.html goes at the top.",
           "Open your address. It must start with https://, or phones can't install your app."
@@ -2703,14 +2703,14 @@
       {
         "title": "Have your own domain?",
         "points": [
-          "Type npx glide publish --domain=www.mywater.com with your own name in it.",
+          "Type npx glide publish www.mywater.com with your own domain in place of that one.",
           "Glide tells you what to press and what to type.",
           "Type the line again to check it."
         ]
       },
       {
         "title": "Want to move to another one?",
-        "says": "Type npx glide publish --to=netlify, or cloudflare, or vercel. Your app gets a new address. The old one stays online until you delete it there."
+        "says": "Type npx glide publish netlify, or cloudflare, or vercel. Your app gets a new address. The old one stays online until you delete it there."
       }
     ],
     "words": [
