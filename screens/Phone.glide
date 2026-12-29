@@ -37,12 +37,9 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Text("A bar appears at the top of your app. Tap Install, then tap Install once more to say yes. Your app's icon is now on your home screen.") {gray}
     Card
       Title("On iPhone") {normal}
-      Video("shots/install-iphone.mp4", about: "A replaying recording of an iPhone. Tap Share, tap Add to Home Screen, tap Add, and the app is on the home screen.")
-      Text("Tap Share, then Add to Home Screen. Can't see Share? Tap the button with dots or lines beside the address first.") {gray}
-  Text("On Android you see Water, an app made with Glide, on a drawn phone. On iPhone you see a real screen, installing a web app called Squoosh. Yours installs the same way. iPhone recording by Google, shortened and with words added.") {small, gray}
-  Card {row, clear}
-    Link("See the original", to: "https://web.dev/learn/pwa/installation")
-    Link("Their licence, CC BY 4.0", to: "https://creativecommons.org/licenses/by/4.0/")
+      Video("shots/install-iphone.mp4", about: "A replaying demo on an iPhone. Tap Share, tap Add to Home Screen, tap Add, and the app's icon lands on the home screen. Tap it and the app opens.")
+      Text("Tap Share, then Add to Home Screen, then Add. Can't see Share? Tap the button with dots or lines beside the address first.") {gray}
+  Text("This is Water, an app made with Glide. Your phone may look a little different, but the steps are the same.") {small, gray}
 
   Card {row, clear}
     Card {code}
