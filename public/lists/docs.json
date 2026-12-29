@@ -2648,7 +2648,7 @@
     "sum": "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.",
     "lines": [
       "Line 4: I don't know \"Buton\". Did you mean Button?",
-      "Line 9: Sizes don't use px. Write {24} or {large}."
+      "Line 9: Sizes don't use px. Write {size: 24} or {large}."
     ],
     "prev": "Toast and Notify",
     "next": "Put it online",
