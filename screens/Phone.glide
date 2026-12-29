@@ -33,12 +33,11 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Card {row, clear}
     Card
       Title("On Android") {normal}
-      Text("A bar appears at the top of your app. Tap Install.") {gray}
-      Card {row}
-        Text("Install Water? It opens like an app and works offline.") {small}
-        Button("Install") {small}
+      Image("shots/install-android.svg", about: "A replaying demo on an Android phone. Tap Install on the bar at the top, tap Install again, and Water is on the home screen.") {whole}
+      Text("A bar appears at the top of your app. Tap Install, then tap Install once more to say yes.") {gray}
     Card
       Title("On iPhone") {normal}
+      Image("shots/install-iphone.svg", about: "A replaying demo on an iPhone. Tap Share, tap Add to Home Screen, tap Add, and Water is on the home screen.") {whole}
       Text("Tap Share, then Add to Home Screen. Your app shows these two steps by itself.") {gray}
 
   Card {row, clear}
