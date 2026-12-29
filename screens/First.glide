@@ -1,9 +1,9 @@
 -- Page 1, Your First App: you type, press Run, and the phone shows it. Next appears once the step's code really runs; Back goes to the step before.
-Screen(First, in: Learn, title: "Your first app in four lines · Glide", about: "Type four lines of plain English and press Run to see your first app beside them. Nothing to install.")
+Screen(First, in: Learn, title: "Your first app in five lines · Glide", about: "Type five lines of plain English and press Run to see your first app beside them. Nothing to install.")
   Text("Lesson 1 of 10: Your first app") {gray}
   Meter(1, of: 10) {teal}
   Title(site.firstTitle.text | "Your first app") {giant}
-  Text(site.firstText.text | "Four lines, typed by you. Press Run and the phone shows what they do.") {gray}
+  Text("Five lines, typed by you, one small step at a time. Press Run and the phone shows what they do.") {gray}
 
   Steps(firstStep, "A screen", "A title", "A button", "A count")
 
@@ -77,8 +77,8 @@ Screen(First, in: Learn, title: "Your first app in four lines · Glide", about: 
     Card
       Title("An easy arrow") {normal}
       Card {code}
-        Text("Button(\"Wave\") -> waves is waves + 1")
-      Text("-> reads the same as →, for keyboards without it.") {small, gray}
+        Text("Button(\"Wave\") → waves is waves + 1")
+      Text("No arrow on your keyboard? Type - and then > with no space between them. The box turns them into the arrow.") {small, gray}
     Card
       Title("Words and values together") {normal}
       Card {code}

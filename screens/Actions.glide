@@ -32,7 +32,7 @@ Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Cou
   Text("claps is claps + 1 changes a value, and everything that shows it changes too. then: adds a second thing to do. if at the end of a line means that line is only there when it's true.") {gray}
 
   Title("What a tap can do") {huge}
-  Text("Everything after → is one of these, or a few chained with then:.") {gray}
+  Text("Everything after → is one of these, or a few chained with then:. When a line changes a value, like count, set it up first: count is 0, above your Screen.") {gray}
   Card {row, clear}
     Card
       Title("Change a value") {normal}

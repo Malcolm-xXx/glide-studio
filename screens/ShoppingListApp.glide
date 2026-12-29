@@ -61,7 +61,7 @@ Screen(ShoppingListApp, in: Learn, title: "How to make a shopping list app, step
       Link("Open lesson 4", to: "/looks")
 
   Title("New to this?") {huge}
-  Text("Lesson 1 starts with four short lines, and you don't need to know anything first.") {gray}
+  Text("Lesson 1 is five short lines, and you don't need to know anything first.") {gray}
   Card {row, clear}
     Button("Start lesson 1") {drop} → /first
     Button("Make an app without AI") {ghost} → /without-ai

@@ -4,28 +4,32 @@
   "say": "contains",
   "line": "Title(\"Hi\")",
   "read": "A title that contains the words Hi.",
-  "kind": "Symbols"
+  "kind": "Symbols",
+  "start": true
  },
  {
   "sign": "{ }",
   "say": "looks like",
   "line": "Title(\"Hi\") {huge, teal}",
   "read": "A title Hi that looks huge and teal.",
-  "kind": "Symbols"
+  "kind": "Symbols",
+  "start": true
  },
  {
   "sign": "→",
   "say": "goes to, or does",
   "line": "Button(\"Apps\") → /apps",
   "read": "A button Apps that goes to the Apps screen. Type -> and it becomes the arrow.",
-  "kind": "Symbols"
+  "kind": "Symbols",
+  "start": true
  },
  {
   "sign": "\" \"",
   "say": "these exact words",
   "line": "Text(\"Good morning\")",
   "read": "Text that says exactly Good morning.",
-  "kind": "Symbols"
+  "kind": "Symbols",
+  "start": true
  },
  {
   "sign": ",",
@@ -95,7 +99,8 @@
   "say": "is, or becomes",
   "line": "count is 0",
   "read": "Count is zero. After an arrow, it means becomes.",
-  "kind": "Words"
+  "kind": "Words",
+  "start": true
  },
  {
   "sign": "if",

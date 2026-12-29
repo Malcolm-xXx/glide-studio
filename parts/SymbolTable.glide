@@ -1,8 +1,8 @@
 -- Every symbol, how to say it, and a line that uses it read out loud. The list is public/lists/symbols.json.
--- This is the one in Learn. The Docs have it as tables: SymbolWords and SymbolLines.
-Part(SymbolTable, group)
+-- This one, in Learn, shows only the few marked start. The Docs have them all as tables: SymbolWords and SymbolLines.
+Part(SymbolTable)
   Card {drop}
-    List(each s in symbols if s.kind is group)
+    List(each s in symbols if s.start)
       Card {row, clear}
         Title(s.sign) {large, teal}
         Card {clear}

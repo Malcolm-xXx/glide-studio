@@ -4,8 +4,8 @@
 Screen(DocsSymbols, in: Docs, title: "Every Glide symbol and how to say it out loud · Glide docs", about: "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.")
   DocPage("The symbols", "Get started", "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.")
 
-Screen(DocsInstall, in: Docs, title: "Install Glide and make your first app · Glide docs", about: "Four short lines make your first app and open it. You need a computer and Node, which is free.")
-  DocPage("Install Glide", "Get started", "Four short lines make your first app and open it. You need a computer and Node, which is free.")
+Screen(DocsInstall, in: Docs, title: "Install Glide and make your first app · Glide docs", about: "Four short commands make your first app and open it. You need a computer and Node, which is free.")
+  DocPage("Install Glide", "Get started", "Four short commands make your first app and open it. You need a computer and Node, which is free.")
 
 Screen(DocsRunAnApp, in: Docs, title: "Run your app and see changes as you save · Glide docs", about: "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.")
   DocPage("Run an app", "Get started", "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.")
