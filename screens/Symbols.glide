@@ -62,7 +62,7 @@ Screen(Symbols, in: Learn, title: "Every Glide symbol on one page", about: "The 
       Text("which is") {bold}
       Card {code}
         Text("Input(name, hint: \"Your name\")")
-      Text("A box for a name, whose hint is Your name. The word before the colon says what the value is for.") {gray}
+      Text("A box for a name, whose hint is Your name. The word before the colon says what the value is for. {size: 30} reads the same way: the size, which is 30.") {gray}
     Card
       Title(".") {giant}
       Text("'s") {bold}
@@ -156,6 +156,12 @@ Screen(Symbols, in: Learn, title: "Every Glide symbol on one page", about: "The 
       Card {code}
         Text("Title(\"Hi\") {#00C9A7}")
       Text("A title in a color of your own. The code comes from any color picker.") {gray}
+    Card
+      Title("%") {giant}
+      Text("this much of it") {bold}
+      Card {code}
+        Text("Title(\"Hi\") {teal 70%}")
+      Text("A title in teal, at 70 percent of its strength. 100% is all of it.") {gray}
 
   Title("That's all of it.") {huge}
   Text("A few symbols and the words you already speak. Now go and use them.") {gray}

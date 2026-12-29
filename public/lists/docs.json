@@ -8,70 +8,339 @@
       "  Title(app.name | \"No name\") {large}"
     ],
     "prev": "",
-    "next": "Install Glide",
+    "next": "Plain words",
     "words": [],
     "path": "/docs-symbols",
     "after": [
       "A card that looks teal and goes to Detail, taking this app along, only when the app is free.",
       "Moving a line in, with two spaces, means inside. So inside that card: a title with the app's name or, if that is missing, No name, that looks large."
     ],
+    "nextPath": "/docs-plain-words"
+  },
+  {
+    "name": "Plain words",
+    "group": "Get started",
+    "sum": "What does a folder, a terminal or a value mean? Every word the lessons use, in one or two short lines. Come back whenever you meet one you don't know.",
+    "lines": [],
+    "words": [
+      {
+        "word": "App",
+        "means": "Something you open on a phone or computer to do a job, like counting glasses of water."
+      },
+      {
+        "word": "Code",
+        "means": "The lines you write to tell an app what to do. In Glide they are plain English."
+      },
+      {
+        "word": "File",
+        "means": "One saved page of words, or one picture. Home.glide is a file."
+      },
+      {
+        "word": "Folder",
+        "means": "A place on your computer that holds files, like a drawer. Your app is a folder."
+      },
+      {
+        "word": "VS Code",
+        "means": "A free app for writing code. It shows your files on the left, and the one you opened on the right."
+      },
+      {
+        "word": "Terminal",
+        "means": "A window where you type a line and press Enter ↵, and your computer does it. It comes with your computer."
+      },
+      {
+        "word": "Command",
+        "means": "A line you type in the terminal, like npm run dev."
+      },
+      {
+        "word": "Browser",
+        "means": "The app you read websites with, like Chrome or Safari."
+      },
+      {
+        "word": "Screen",
+        "means": "One page of your app."
+      },
+      {
+        "word": "Part",
+        "means": "A piece of a screen: a Title, a Button, a picture. You can also make your own."
+      },
+      {
+        "word": "Value",
+        "means": "A name that holds something, like count is 0. When it changes, everything that shows it changes too."
+      },
+      {
+        "word": "Quotes",
+        "means": "The marks \" \" around words people will read. Without them, Glide looks for a value with that name."
+      },
+      {
+        "word": "Brackets",
+        "means": "( ) hold what a part shows. { } hold how it looks. [ ] take something along to another screen."
+      },
+      {
+        "word": "Indented",
+        "means": "Moved to the right with spaces. A line that is indented belongs to the line above it."
+      },
+      {
+        "word": "List",
+        "means": "Many things of the same kind, one after the other, like notes or songs."
+      },
+      {
+        "word": "Table",
+        "means": "A list kept online, in rows and columns."
+      },
+      {
+        "word": "Row",
+        "means": "One thing in a table, like one note."
+      },
+      {
+        "word": "Column",
+        "means": "One fact about each thing in a table, like its name or its price."
+      },
+      {
+        "word": "id",
+        "means": "A number or word that belongs to one thing only, so the app knows which one you mean."
+      },
+      {
+        "word": "Online",
+        "means": "On the internet, where other people can open it."
+      },
+      {
+        "word": "Address",
+        "means": "What you type or tap to open something online. It starts with https://."
+      },
+      {
+        "word": "Web host",
+        "means": "A company whose computers keep your app online, day and night."
+      },
+      {
+        "word": "Backend",
+        "means": "A computer online that keeps what people save, so it is there on every phone. Many apps never need one."
+      },
+      {
+        "word": "Supabase",
+        "means": "A company that gives you a backend, free to start."
+      },
+      {
+        "word": "Build",
+        "means": "Turning your code into the finished app that phones can open."
+      },
+      {
+        "word": "Install",
+        "means": "Putting an app on a home screen or a computer, so it opens with one tap."
+      },
+      {
+        "word": "Plugin",
+        "means": "Something new for Glide that another person made. One line adds it to your app."
+      }
+    ],
+    "path": "/docs-plain-words",
+    "prev": "The symbols",
+    "prevPath": "/docs-symbols",
+    "next": "Install Glide",
     "nextPath": "/docs-install"
   },
   {
     "name": "Install Glide",
     "group": "Get started",
-    "sum": "Four short commands make your first app and open it. You need a computer and Node, which is free.",
+    "sum": "A few short lines make your first app and open it. You need a computer and Node, which is free.",
     "steps": [
-      "Get Node from nodejs.org, version 20 or newer. Pick the one marked LTS and install it like any other program.",
-      "Open the terminal, the window where you type commands. On a Mac it is called Terminal. On Windows it is called Command Prompt.",
-      "Type the lines below one at a time, and press Enter after each. my-app is your app's name, so change it if you like."
+      {
+        "title": "Get Node",
+        "says": "Glide runs on Node, which is free.",
+        "points": [
+          "Open the Node page below.",
+          "Scroll past the box of code. You don't need it.",
+          "Press the green button. On a Mac it says macOS Installer (.pkg), and on Windows it says Windows Installer (.msi)."
+        ],
+        "link": "Open the Node page",
+        "to": "https://nodejs.org/en/download"
+      },
+      {
+        "title": "Install it",
+        "points": [
+          "Open the file you got.",
+          "Press Continue, or Next on Windows, until it's done.",
+          "If it asks for your computer's password, that's normal."
+        ]
+      },
+      {
+        "title": "On a Mac, open the terminal",
+        "says": "It's a window where you type a line and your computer does it.",
+        "points": [
+          "Hold ⌘ Cmd and press Space, the long key at the bottom.",
+          "Type Terminal.",
+          "Press Enter ↵. On many Macs this key says return."
+        ]
+      },
+      {
+        "title": "On Windows, open the terminal",
+        "says": "It's called Command Prompt.",
+        "points": [
+          "Press ⊞, the Windows key.",
+          "Type cmd.",
+          "Press Enter ↵."
+        ]
+      }
     ],
-    "lines": [
-      "npm create glide my-app",
-      "cd my-app",
-      "npm install",
-      "npm run dev"
+    "typed": [
+      {
+        "title": "Check that Node is ready",
+        "line": "node -v",
+        "sees": "Did you just install Node? Close the terminal and open a new one first. A number like v26.15.1 means Node is ready. Yours should be 22.19 or higher."
+      },
+      {
+        "title": "Make your app",
+        "line": "npm create glide my-app",
+        "sees": "The first time, it asks Ok to proceed? Type y and press Enter ↵. When it says Made my-app, there's a new folder with your app inside. my-app is the name, so change it if you like."
+      },
+      {
+        "title": "Go into its folder",
+        "line": "cd my-app",
+        "sees": "This goes into the folder. Nothing is printed, but the start of the line now says my-app."
+      },
+      {
+        "title": "Get Glide's pieces",
+        "line": "npm install",
+        "sees": "It can take a minute. The word added means it worked. Skip any lines that start with npm warn."
+      },
+      {
+        "title": "See your app",
+        "line": "npm run dev",
+        "sees": "You see an address, like http://localhost:5180. Copy it into your browser and your app is there."
+      }
     ],
-    "after": [
-      "The last line shows an address, like http://localhost:5180. Open it in your browser and your app is there.",
-      "Open the my-app folder in any text editor, change a line in screens/Home.glide and save. The page changes by itself.",
-      "When you want the finished app to share, type npm run build."
+    "firstDemo": "shots/computer-node.mp4",
+    "firstDemoAbout": "A replaying demo of installing Node. Open nodejs.org/en/download, scroll past the code, press the green Installer button, open the file, press Continue until it is done, then type node -v in a new terminal and see a number.",
+    "firstDemoNote": "This is a drawing of the steps. The real page and installer look a little different.",
+    "thenDemo": "shots/computer-dev.mp4",
+    "thenDemoAbout": "A replaying demo. Type npm run dev, open the address it shows, then open Home.glide in the screens folder, paste new code and save. The app in the browser changes by itself.",
+    "thenDemoNote": "Save the file, and the app beside it changes.",
+    "demo": "shots/computer-create.mp4",
+    "demoAbout": "A replaying demo of a terminal. Type npm create glide water, type y when it asks, type cd water, then type npm install.",
+    "demoNote": "Here the app is called water. Yours has the name you typed.",
+    "then": [
+      {
+        "title": "Leave the terminal open",
+        "says": "Your app runs as long as it's open. To stop your app, hold ⌃ Ctrl and press C there. It's Ctrl on a Mac too."
+      },
+      {
+        "title": "Open your code",
+        "points": [
+          "Get VS Code, a free app for writing code.",
+          "In it, press File, then Open Folder, and pick my-app.",
+          "Open screens, then Home.glide."
+        ],
+        "link": "Set up VS Code for Glide",
+        "to": "/docs-vs-code"
+      },
+      {
+        "title": "Change something",
+        "points": [
+          "Change a word between two quote marks.",
+          "Save: hold ⌘ and press S on a Mac, or hold Ctrl and press S on Windows.",
+          "Look at your browser. The page has changed by itself."
+        ]
+      },
+      {
+        "title": "Ready to share it?",
+        "says": "One more line puts your app online, for free.",
+        "link": "Put it online",
+        "to": "/docs-put-it-online"
+      }
     ],
-    "prev": "The symbols",
+    "prev": "Plain words",
     "next": "Run an app",
     "words": [],
     "path": "/docs-install",
-    "prevPath": "/docs-symbols",
-    "nextPath": "/docs-run-an-app"
+    "prevPath": "/docs-plain-words",
+    "nextPath": "/docs-run-an-app",
+    "lines": []
   },
   {
     "name": "Run an app",
     "group": "Get started",
     "sum": "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.",
-    "lines": [
-      "npm run dev",
-      "npm run build"
+    "steps": [
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      },
+      {
+        "title": "Is your app already running there?",
+        "says": "Stop it before you type another line. Hold ⌃ Ctrl and press C. It's Ctrl on a Mac too, not ⌘."
+      }
     ],
-    "after": [
-      "npm run dev tells you when a newer Glide is out, at most once a day. It only asks npm for the latest version number, and it never updates by itself.",
-      "Don't want the notice? Set GLIDE_UPDATES=off on your computer."
+    "typed": [
+      {
+        "title": "See your app while you work",
+        "line": "npm run dev",
+        "sees": "Shows your app while you work. Copy the address it gives you into your browser. Every time you save, the page changes by itself."
+      },
+      {
+        "title": "Finish it",
+        "line": "npm run build",
+        "sees": "Gets your app ready to share. The word Built means it worked, and the finished app is in a new folder called dist."
+      }
+    ],
+    "demo": "shots/computer-build.mp4",
+    "demoAbout": "A replaying demo of a terminal. Type npm run build, wait for the word Built, and the finished app is in a folder called dist.",
+    "demoNote": "This is npm run build.",
+    "then": [
+      {
+        "title": "When a newer Glide is out",
+        "says": "npm run dev tells you, at most once a day. It only asks npm for the latest version number, and it never updates by itself."
+      },
+      {
+        "title": "Don't want the notice?",
+        "says": "Set GLIDE_UPDATES=off on your computer."
+      }
     ],
     "prev": "Install Glide",
     "next": "Glide in VS Code",
     "words": [],
     "path": "/docs-run-an-app",
     "prevPath": "/docs-install",
-    "nextPath": "/docs-vs-code"
+    "nextPath": "/docs-vs-code",
+    "lines": []
   },
   {
     "name": "Glide in VS Code",
     "group": "Get started",
     "sum": "A free extension colors your Glide code, so names, words and numbers are easy to tell apart. It takes about a minute to add.",
     "steps": [
-      "Open VS Code. If you don't have it, get it free from code.visualstudio.com.",
-      "Press Extensions, the four small squares on the left side.",
-      "Type Glidelang in the search box. Pick the one with the green diamond, made by Glidelang, and press Install.",
-      "Make a new file, save it as app.glide, and type the lines below."
+      {
+        "title": "Open VS Code",
+        "says": "Don't have it yet? It's free.",
+        "link": "Get VS Code",
+        "to": "https://code.visualstudio.com"
+      },
+      {
+        "title": "Find the extension",
+        "points": [
+          "Press Extensions, the four small squares on the left side.",
+          "Type Glidelang in the search box.",
+          "Pick the one with the green diamond, made by Glidelang."
+        ]
+      },
+      {
+        "title": "Add it",
+        "says": "Press Install. It takes a few seconds."
+      },
+      {
+        "title": "Try it",
+        "points": [
+          "Press File, then New Text File.",
+          "Save it as app.glide: hold ⌘ and press S on a Mac, or hold Ctrl and press S on Windows.",
+          "Type the lines below."
+        ]
+      }
     ],
     "lines": [
       "waves is 0",
@@ -80,10 +349,23 @@
       "  Text(\"You waved \" waves \" times\")",
       "  Button(\"Wave\") → waves is waves + 1"
     ],
-    "after": [
-      "The lines turn into colors as you type. If they stay plain, check that the file's name ends in .glide, then close VS Code and open it again.",
-      "Using Cursor, Windsurf or VSCodium? They have their own store. Search for Glide Language there, made by glidelang.",
-      "To see your app next to your code, open the terminal in VS Code and type npm run dev in your app's folder."
+    "then": [
+      {
+        "title": "See the colors?",
+        "says": "The lines turn into colors as you type. If they stay plain, check that the file's name ends in .glide, then close VS Code and open it again."
+      },
+      {
+        "title": "See your app next to your code",
+        "points": [
+          "Press Terminal at the top, then New Terminal.",
+          "Type npm run dev.",
+          "Press Enter ↵."
+        ]
+      },
+      {
+        "title": "Using Cursor, Windsurf or VSCodium?",
+        "says": "They have their own store. Search for Glide Language there, made by glidelang."
+      }
     ],
     "prev": "Run an app",
     "next": "Your first app",
@@ -98,16 +380,20 @@
       },
       {
         "word": "Moving in",
-        "means": "Press Enter after a Screen, Card or List and the next line moves two spaces in."
+        "means": "Press Enter ↵ after a Screen, Card or List and the next line moves two spaces in."
       },
       {
         "word": "Notes",
-        "means": "Press Command and / on a Mac, or Ctrl and / on Windows, to turn a line into a note."
+        "means": "Press ⌘ Cmd and / on a Mac, or Ctrl and / on Windows, to turn a line into a note."
       }
     ],
     "path": "/docs-vs-code",
     "prevPath": "/docs-run-an-app",
-    "nextPath": "/docs-first-app"
+    "nextPath": "/docs-first-app",
+    "firstDemo": "/shots/computer-vscode.mp4",
+    "firstDemoAbout": "Finding Glidelang in VS Code, pressing Install, and typing Glide code that shows in colors",
+    "firstDemoNote": "This is a drawing of the steps. On a Mac, File is at the very top of the screen.",
+    "runs": true
   },
   {
     "name": "Your first app",
@@ -123,24 +409,58 @@
     "words": [],
     "path": "/docs-first-app",
     "prevPath": "/docs-vs-code",
-    "nextPath": "/docs-files"
+    "nextPath": "/docs-files",
+    "runs": true
   },
   {
     "name": "Files and folders",
     "group": "Get started",
-    "sum": "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.",
+    "sum": "Glide makes your app's folder and the files in it, so you never start from nothing. app.glide is about the whole app, and each page has its own file in the screens folder.",
     "lines": [
       "name: \"My app\"",
       "theme: dark",
       "",
-      "count is 0"
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add one\") → count is count + 1"
     ],
     "prev": "Your first app",
     "next": "App settings",
     "words": [],
     "path": "/docs-files",
     "prevPath": "/docs-first-app",
-    "nextPath": "/docs-app-settings"
+    "nextPath": "/docs-app-settings",
+    "then": [
+      {
+        "title": "Open your files",
+        "points": [
+          "Open VS Code.",
+          "Press File, then Open Folder, and pick your app's folder.",
+          "Press a file's name on the left to open it."
+        ],
+        "link": "Set up VS Code for Glide",
+        "to": "/docs-vs-code"
+      },
+      {
+        "title": "Add a page",
+        "points": [
+          "Press the screens folder, then the New File button above the list.",
+          "Name it with a capital letter and .glide at the end, like Things.glide.",
+          "Start it with Screen(Things).",
+          "Go to it from another page with Button(\"See my things\") → /things"
+        ]
+      },
+      {
+        "title": "Add a picture",
+        "points": [
+          "Drag the picture into the public folder.",
+          "Show it, and say what it is: Image(\"cat.png\", about: \"My cat\")"
+        ]
+      }
+    ],
+    "runs": true
   },
   {
     "name": "App settings",
@@ -226,26 +546,64 @@
     ],
     "path": "/docs-app-settings",
     "prevPath": "/docs-files",
-    "nextPath": "/docs-write-with-ai"
+    "nextPath": "/docs-write-with-ai",
+    "runs": true
   },
   {
     "name": "Write Glide with AI",
     "group": "Get started",
     "sum": "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
     "steps": [
-      "New app? The guide is already in its folder, so there is nothing to do.",
-      "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
-      "After that, npm run dev and npm run build update the guide each time you get a newer Glide."
+      {
+        "title": "Made your app lately?",
+        "says": "The guide is already in its folder. Skip to Then, below."
+      },
+      {
+        "title": "Older app? Go into its folder",
+        "says": "The two lines below add the guide. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npm install @glide-dev/cli@latest",
-      "npx glide ai"
+    "typed": [
+      {
+        "title": "Get the newest Glide",
+        "line": "npm install @glide-dev/cli@latest",
+        "sees": "Gets the newest Glide. The word added or changed means it worked."
+      },
+      {
+        "title": "Add the guide",
+        "line": "npx glide ai",
+        "sees": "Puts the guide in your app's folder."
+      }
     ],
-    "after": [
-      "Tell your AI what you want in your own words, like: make a screen that counts how many pages I read today.",
-      "Read the .glide files it wrote, out loud if it helps. If a line doesn't say what you meant, ask for a change.",
-      "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them.",
-      "Using an AI chat instead? Give it glidelang.dev/llms.txt first. It's the same guide."
+    "then": [
+      {
+        "title": "Tell your AI what you want",
+        "says": "Use your own words, like: make a screen that counts how many pages I read today."
+      },
+      {
+        "title": "Read what it wrote",
+        "says": "Open the .glide files, and read them out loud if it helps. If a line doesn't say what you meant, ask for a change."
+      },
+      {
+        "title": "Look for mistakes",
+        "says": "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them."
+      },
+      {
+        "title": "Using an AI chat instead?",
+        "says": "Give it glidelang.dev/llms.txt first. It's the same guide."
+      },
+      {
+        "title": "Keeping the guide new",
+        "says": "npm run dev and npm run build update it each time you get a newer Glide."
+      }
     ],
     "prev": "App settings",
     "next": "Values that change",
@@ -261,7 +619,11 @@
     ],
     "path": "/docs-write-with-ai",
     "prevPath": "/docs-app-settings",
-    "nextPath": "/docs-values"
+    "nextPath": "/docs-values",
+    "thenDemo": "shots/computer-ai.mp4",
+    "thenDemoAbout": "A replaying demo. Open your app's folder in your AI coding tool, say what you want, read the Glide it writes, type npm run build to look for mistakes, and try the app.",
+    "thenDemoNote": "This is a drawing. Your AI tool looks different, and may write the lines another way.",
+    "lines": []
   },
   {
     "name": "Values that change",
@@ -279,24 +641,34 @@
     "words": [],
     "path": "/docs-values",
     "prevPath": "/docs-write-with-ai",
-    "nextPath": "/docs-if-and-or"
+    "nextPath": "/docs-if-and-or",
+    "runs": true
   },
   {
     "name": "if, and, or",
     "group": "The language",
     "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question, and is more than or is less than checks a number.",
     "lines": [
-      "Button(\"Start over\") → count is 0  if not count is 0",
-      "Card if app.name has search",
-      "Card if category is \"All\" or app.category is category",
-      "Text(\"Almost there\") if left is less than 10"
+      "count is 0",
+      "search is \"\"",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add one\") → count is count + 1 if count is less than 10",
+      "  Text(\"Almost there\") if count is more than 7 and count is less than 10",
+      "  Text(\"You did it\") if count is 10",
+      "  Button(\"Start over\") → count is 0 if not count is 0",
+      "  Input(search, hint: \"Type apple or pear\")",
+      "  Text(\"That's a fruit\") if search is \"apple\" or search is \"pear\"",
+      "  Text(\"There's an a in it\") if search has \"a\""
     ],
     "prev": "Values that change",
     "next": "Values that work themselves out",
     "words": [],
     "path": "/docs-if-and-or",
     "prevPath": "/docs-values",
-    "nextPath": "/docs-worked-out-values"
+    "nextPath": "/docs-worked-out-values",
+    "runs": true
   },
   {
     "name": "Values that work themselves out",
@@ -316,7 +688,8 @@
     "words": [],
     "path": "/docs-worked-out-values",
     "prevPath": "/docs-if-and-or",
-    "nextPath": "/docs-remember"
+    "nextPath": "/docs-remember",
+    "runs": true
   },
   {
     "name": "Remember",
@@ -349,7 +722,8 @@
     ],
     "path": "/docs-remember",
     "prevPath": "/docs-worked-out-values",
-    "nextPath": "/docs-keep-list"
+    "nextPath": "/docs-keep-list",
+    "runs": true
   },
   {
     "name": "A list you keep",
@@ -360,7 +734,7 @@
       "note is \"\"",
       "",
       "Screen(Home)",
-      "  Input(\"Write something\", note)",
+      "  Input(note, hint: \"Write something\")",
       "  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"",
       "  List(each n in notes)",
       "    Card {row}",
@@ -387,7 +761,8 @@
     ],
     "path": "/docs-keep-list",
     "prevPath": "/docs-remember",
-    "nextPath": "/docs-find-and-any"
+    "nextPath": "/docs-find-and-any",
+    "runs": true
   },
   {
     "name": "Find and any",
@@ -402,7 +777,7 @@
       "",
       "Screen(Home)",
       "  Title(\"All done!\") if allDone",
-      "  Input(\"What needs doing?\", task)",
+      "  Input(task, hint: \"What needs doing?\")",
       "  Button(\"Add it\") → Add(tasks, text: task, done: false) then: task is \"\" if task is not \"\"",
       "  Button(\"What's next?\") → chosen is Find(each t in tasks if t.done is false)",
       "  Text(\"Next: \" chosen.text) if chosen is not \"\"",
@@ -426,7 +801,9 @@
     ],
     "path": "/docs-find-and-any",
     "prevPath": "/docs-keep-list",
-    "nextPath": "/docs-random"
+    "nextPath": "/docs-random",
+    "later": "You don't need this for your first apps. Come back when you want more.",
+    "runs": true
   },
   {
     "name": "Random",
@@ -457,7 +834,8 @@
     ],
     "path": "/docs-random",
     "prevPath": "/docs-find-and-any",
-    "nextPath": "/docs-every"
+    "nextPath": "/docs-every",
+    "runs": true
   },
   {
     "name": "Every",
@@ -487,7 +865,8 @@
     ],
     "path": "/docs-every",
     "prevPath": "/docs-random",
-    "nextPath": "/docs-screen"
+    "nextPath": "/docs-screen",
+    "runs": true
   },
   {
     "name": "Screen",
@@ -519,16 +898,22 @@
     ],
     "path": "/docs-screen",
     "prevPath": "/docs-every",
-    "nextPath": "/docs-card"
+    "nextPath": "/docs-card",
+    "runs": true
   },
   {
     "name": "Card",
     "group": "Parts",
     "sum": "A Card is a box that holds other parts. Style words change its shape and how its parts sit.",
     "lines": [
-      "Card {row, drop} → /saved",
-      "  Title(\"Saved\")",
-      "  Text(\"3 apps\") {gray}"
+      "Screen(Home)",
+      "  Card {row, drop} → /saved",
+      "    Title(\"Saved\")",
+      "    Text(\"3 apps\") {gray}",
+      "",
+      "Screen(Saved)",
+      "  Button(\"Back\") {ghost} → back",
+      "  Title(\"Saved\") {huge}"
     ],
     "prev": "Screen",
     "next": "Button",
@@ -576,20 +961,29 @@
       {
         "word": "{copy}",
         "means": "A copy icon in the corner: Card {code, copy}"
+      },
+      {
+        "word": "{center}",
+        "means": "Everything inside it stands in the middle. {left} and {right} work too"
       }
     ],
     "path": "/docs-card",
     "prevPath": "/docs-screen",
-    "nextPath": "/docs-button"
+    "nextPath": "/docs-button",
+    "runs": true
   },
   {
     "name": "Button",
     "group": "Parts",
     "sum": "A Button shows words and does something when tapped. → after it says what it does.",
     "lines": [
-      "Button(\"Add\") → count is count + 1",
-      "Button(\"More\") {ghost, drop} → Sheet",
-      "  Title(\"More\")"
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add\") → count is count + 1",
+      "  Button(\"More\") {ghost, drop} → Sheet",
+      "    Title(\"More\")"
     ],
     "prev": "Card",
     "next": "Link",
@@ -613,11 +1007,24 @@
       {
         "word": "{teal, blue, purple, coral}",
         "means": "Its color"
+      },
+      {
+        "word": "{teal 70%}",
+        "means": "A softer color. Works after every color"
+      },
+      {
+        "word": "{center}",
+        "means": "Puts it in the middle. {left} and {right} work too"
+      },
+      {
+        "word": "{bottom right}",
+        "means": "Pins it to a corner of its Card or the screen, like a + button. The other corners work too"
       }
     ],
     "path": "/docs-button",
     "prevPath": "/docs-card",
-    "nextPath": "/docs-link"
+    "nextPath": "/docs-link",
+    "runs": true
   },
   {
     "name": "Link",
@@ -650,26 +1057,49 @@
     ],
     "path": "/docs-link",
     "prevPath": "/docs-button",
-    "nextPath": "/docs-text-and-title"
+    "nextPath": "/docs-text-and-title",
+    "runs": true
   },
   {
     "name": "Text and Title",
     "group": "Parts",
     "sum": "Title is for headings and Text for everything else. Size and color words change how they look.",
     "lines": [
-      "Title(\"Today\") {giant}",
-      "Text(\"Six of eight glasses.\") {gray}"
+      "Screen(Home)",
+      "  Title(\"Today\") {giant}",
+      "  Text(\"Six of eight glasses.\") {gray}",
+      "  Text(\"Two to go\") {size: 30, teal 70%, center}"
     ],
     "prev": "Link",
     "next": "Image and Video",
     "words": [
       {
         "word": "{small, normal, large, huge, giant}",
-        "means": "Text size 12 · 16 · 24 · 32 · 48"
+        "means": "Sizes, from the smallest up: 12, 16, 24, 32 and 48"
+      },
+      {
+        "word": "{size: 30}",
+        "means": "Your own size. Normal words are 16"
+      },
+      {
+        "word": "{size: 150%}",
+        "means": "A size next to normal words: 100% is normal, 200% is double"
+      },
+      {
+        "word": "{teal 70%}",
+        "means": "A color, softer. Works after every color"
       },
       {
         "word": "{bold}",
-        "means": "Thick text"
+        "means": "Thicker words"
+      },
+      {
+        "word": "{bold 40%}",
+        "means": "Less thick: 100% is the same as bold. Some phones only have a few thicknesses, so close numbers can look the same"
+      },
+      {
+        "word": "{left}  {center}  {right}",
+        "means": "Which side the words stand on"
       },
       {
         "word": "{gray}",
@@ -698,12 +1128,13 @@
     ],
     "path": "/docs-text-and-title",
     "prevPath": "/docs-link",
-    "nextPath": "/docs-image-and-video"
+    "nextPath": "/docs-image-and-video",
+    "runs": true
   },
   {
     "name": "Image and Video",
     "group": "Parts",
-    "sum": "An Image shows a picture and a Video plays a short clip without sound. Keep the files in the public folder, and say what they show with about: for people who cannot see them.",
+    "sum": "An Image shows a picture and a Video plays a short clip without sound. On a computer, the button in a Video's corner makes it bigger, and puts it back. Keep the files in the public folder, and say what they show with about: for people who cannot see them.",
     "lines": [
       "Screen(Home)",
       "  Image(\"images/beach.jpg\", about: \"A quiet beach\") {whole}",
@@ -712,6 +1143,14 @@
     "prev": "Text and Title",
     "next": "Badge, Divider and Loader",
     "words": [
+      {
+        "word": "{size: 120}",
+        "means": "How wide the picture is. {size: 50%} fills half the width"
+      },
+      {
+        "word": "{center}",
+        "means": "Puts it in the middle. {left} and {right} work too"
+      },
       {
         "word": "about:",
         "means": "Says what the picture shows, for people who cannot see it"
@@ -769,22 +1208,39 @@
       {
         "word": "{sign}",
         "means": "On a Badge: a cardboard sign, tilted a little"
+      },
+      {
+        "word": "{top right}",
+        "means": "Pins a Badge to a corner of its Card, like New over a picture. The other corners work too"
       }
     ],
     "path": "/docs-small-parts",
     "prevPath": "/docs-image-and-video",
-    "nextPath": "/docs-list"
+    "nextPath": "/docs-list",
+    "runs": true
   },
   {
     "name": "List",
     "group": "Parts",
     "sum": "A List shows each thing in a list the same way, and can keep only some with if.",
     "lines": [
-      "List(each app in apps if app.name has search)",
-      "  Card → /detail[app]",
-      "    Title(app.name)",
-      "  Otherwise",
-      "    Text(\"Nothing matches \" search)"
+      "fruits is empty",
+      "fruit is \"\"",
+      "search is \"\"",
+      "",
+      "Screen(Home)",
+      "  Input(fruit, hint: \"Name a fruit\")",
+      "  Button(\"Add it\") → Add(fruits, name: fruit) then: fruit is \"\" if fruit is not \"\"",
+      "  Input(search, hint: \"Search\")",
+      "  List(each f in fruits if f.name has search)",
+      "    Card → /detail[f]",
+      "      Title(f.name)",
+      "    Otherwise",
+      "      Text(\"Nothing here\")",
+      "",
+      "Screen(Detail[f])",
+      "  Button(\"Back\") {ghost} → back",
+      "  Title(f.name) {huge}"
     ],
     "prev": "Badge, Divider and Loader",
     "next": "Input",
@@ -800,7 +1256,8 @@
     ],
     "path": "/docs-list",
     "prevPath": "/docs-small-parts",
-    "nextPath": "/docs-input"
+    "nextPath": "/docs-input",
+    "runs": true
   },
   {
     "name": "Input",
@@ -809,7 +1266,9 @@
     "lines": [
       "search is \"\"",
       "",
-      "Input(search, hint: \"Search apps\") {drop}"
+      "Screen(Home)",
+      "  Input(search, hint: \"Search apps\") {drop}",
+      "  Text(\"You typed \" search) if search is not \"\""
     ],
     "prev": "List",
     "next": "Toggle, Choice and Stars",
@@ -833,7 +1292,8 @@
     ],
     "path": "/docs-input",
     "prevPath": "/docs-list",
-    "nextPath": "/docs-choices"
+    "nextPath": "/docs-choices",
+    "runs": true
   },
   {
     "name": "Toggle, Choice and Stars",
@@ -877,7 +1337,8 @@
     ],
     "path": "/docs-choices",
     "prevPath": "/docs-input",
-    "nextPath": "/docs-upload"
+    "nextPath": "/docs-upload",
+    "runs": true
   },
   {
     "name": "Upload",
@@ -912,7 +1373,8 @@
     ],
     "path": "/docs-upload",
     "prevPath": "/docs-choices",
-    "nextPath": "/docs-meter"
+    "nextPath": "/docs-meter",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Meter",
@@ -941,7 +1403,8 @@
     ],
     "path": "/docs-meter",
     "prevPath": "/docs-upload",
-    "nextPath": "/docs-steps-and-slides"
+    "nextPath": "/docs-steps-and-slides",
+    "runs": true
   },
   {
     "name": "Steps and Slides",
@@ -977,16 +1440,22 @@
     ],
     "path": "/docs-steps-and-slides",
     "prevPath": "/docs-meter",
-    "nextPath": "/docs-sheet"
+    "nextPath": "/docs-sheet",
+    "runs": true
   },
   {
     "name": "Sheet",
     "group": "Parts",
     "sum": "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.",
     "lines": [
-      "Button(\"Rate it\") → Sheet {popup}",
-      "  Title(\"How was it?\")",
-      "  Button(\"Next\") {stay} → step is 2"
+      "step is 1",
+      "",
+      "Screen(Home)",
+      "  Button(\"Rate it\") → Sheet {popup}",
+      "    Title(\"How was it?\") if step is 1",
+      "    Button(\"Next\") {stay} → step is 2 if step is 1",
+      "    Title(\"Thank you\") if step is 2",
+      "    Button(\"Done\") → step is 1 if step is 2"
     ],
     "prev": "Steps and Slides",
     "next": "Your own parts",
@@ -1002,7 +1471,8 @@
     ],
     "path": "/docs-sheet",
     "prevPath": "/docs-steps-and-slides",
-    "nextPath": "/docs-your-own-parts"
+    "nextPath": "/docs-your-own-parts",
+    "runs": true
   },
   {
     "name": "Your own parts",
@@ -1032,7 +1502,8 @@
     ],
     "path": "/docs-your-own-parts",
     "prevPath": "/docs-sheet",
-    "nextPath": "/docs-3d"
+    "nextPath": "/docs-3d",
+    "runs": true
   },
   {
     "name": "3D: Model and Scene",
@@ -1069,7 +1540,8 @@
     ],
     "path": "/docs-3d",
     "prevPath": "/docs-your-own-parts",
-    "nextPath": "/docs-run-code"
+    "nextPath": "/docs-run-code",
+    "later": "You don't need this for your first apps. Come back when you want more."
   },
   {
     "name": "Run code in a page",
@@ -1103,20 +1575,73 @@
     ],
     "path": "/docs-run-code",
     "prevPath": "/docs-3d",
-    "nextPath": "/docs-style-words"
+    "nextPath": "/docs-style-words",
+    "later": "You don't need this for your first apps. Come back when you want more.",
+    "runs": true
   },
   {
     "name": "Style words",
     "group": "Looks",
-    "sum": "Words in { } say how a part looks. This is all of them, and you can put several together with commas.",
+    "sum": "Words in { } say how a part looks. Put several together with commas. A word that needs an answer takes a colon, like size: 30. A word that works alone doesn't: teal, or teal 70% to say how much.",
     "lines": [
-      "Title(\"Hi\") {huge, teal}",
-      "Card {row, clear}",
-      "Button(\"Get\") {small, ghost, drop}"
+      "Screen(Home)",
+      "  Text(\"Hello\") {size: 30, teal 70%, center}",
+      "  Title(\"Hi\") {huge, teal}",
+      "  Card {row, clear}",
+      "    Text(\"Glide\")",
+      "    Button(\"Get\") {small, ghost, drop} → Toast(\"Got it\")"
     ],
     "prev": "Run code in a page",
     "next": "Movement",
     "words": [
+      {
+        "word": "{small, normal, large, huge, giant}",
+        "means": "Sizes, from the smallest up: 12, 16, 24, 32 and 48"
+      },
+      {
+        "word": "{size: 30}",
+        "means": "Your own size. Normal words are 16. On an Image, how wide it is"
+      },
+      {
+        "word": "{size: 150%}",
+        "means": "A size next to normal words: 100% is normal, 50% is half, 200% is double. On an Image, how much of the width it fills"
+      },
+      {
+        "word": "{teal, amber, red, blue, purple, coral, green, pink, gray, white, black}",
+        "means": "Colors"
+      },
+      {
+        "word": "{teal 70%}",
+        "means": "A softer color: 100% is the full color. Works after every color"
+      },
+      {
+        "word": "{#7C5CFF}",
+        "means": "Your own exact color, from any color picker. {#7C5CFF 50%} makes it softer"
+      },
+      {
+        "word": "{bold}",
+        "means": "Thicker words"
+      },
+      {
+        "word": "{bold 40%}",
+        "means": "Less thick: 100% is the same as bold. Some phones only have a few thicknesses, so close numbers can look the same"
+      },
+      {
+        "word": "{left}  {center}  {right}",
+        "means": "Puts words, a Button or a picture on that side. On a Card, everything inside it"
+      },
+      {
+        "word": "{top right}",
+        "means": "Pins a part to a corner of its Card, or of the screen when it sits straight on a Screen. Also {top left}, {bottom left} and {bottom right}. Nothing makes room for it, so keep it small"
+      },
+      {
+        "word": "{space: 20}",
+        "means": "Empty room around a part, on every side"
+      },
+      {
+        "word": "{move: left 20}",
+        "means": "Nudges a part left, right, up or down. The parts around it stay put, so a big number can cover them or leave a small screen"
+      },
       {
         "word": "{drop}",
         "means": "One sharp corner on a Card, Button, Input, Badge or Sheet"
@@ -1140,18 +1665,6 @@
       {
         "word": "{animate: pop}",
         "means": "Appears with motion: fade, slide-up or pop"
-      },
-      {
-        "word": "{small, normal, large, huge, giant}",
-        "means": "Sizes, from the smallest up. A number works too: {24}"
-      },
-      {
-        "word": "{teal, amber, red, blue, purple, coral, green, pink, gray, white, black}",
-        "means": "Colors. A code works too: {#00C9A7}"
-      },
-      {
-        "word": "{bold}",
-        "means": "Thicker words"
       },
       {
         "word": "{ghost}",
@@ -1260,7 +1773,8 @@
     ],
     "path": "/docs-style-words",
     "prevPath": "/docs-run-code",
-    "nextPath": "/docs-movement"
+    "nextPath": "/docs-movement",
+    "runs": true
   },
   {
     "name": "Movement",
@@ -1311,7 +1825,8 @@
     ],
     "path": "/docs-movement",
     "prevPath": "/docs-style-words",
-    "nextPath": "/docs-board"
+    "nextPath": "/docs-board",
+    "runs": true
   },
   {
     "name": "Board",
@@ -1337,7 +1852,8 @@
     "words": [],
     "path": "/docs-board",
     "prevPath": "/docs-movement",
-    "nextPath": "/docs-things-that-move"
+    "nextPath": "/docs-things-that-move",
+    "runs": true
   },
   {
     "name": "Things that move",
@@ -1384,17 +1900,19 @@
     "group": "Looks",
     "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.",
     "lines": [
-      "Card {teal, story}",
-      "  Title(\"Built with Glide\")",
-      "Card {purple, orb}",
-      "  Title(app.name)"
+      "Screen(Home)",
+      "  Card {teal, story}",
+      "    Title(\"Built with Glide\")",
+      "  Card {purple, orb}",
+      "    Title(\"Orbit Run\")"
     ],
     "prev": "Things that move",
     "next": "Fonts, glow and motion",
     "words": [],
     "path": "/docs-story-and-orb",
     "prevPath": "/docs-things-that-move",
-    "nextPath": "/docs-fonts-and-motion"
+    "nextPath": "/docs-fonts-and-motion",
+    "runs": true
   },
   {
     "name": "Fonts, glow and motion",
@@ -1403,9 +1921,12 @@
     "lines": [
       "color: blue",
       "layout: narrow",
-      "headings: \"fonts/Display.woff2\"",
       "glow: soft",
-      "motion: lively"
+      "motion: lively",
+      "",
+      "Screen(Home)",
+      "  Title(\"My app\") {huge}",
+      "  Button(\"Tap me\") → Toast(\"Hello\")"
     ],
     "prev": "Story and orb",
     "next": "Light and dark",
@@ -1425,7 +1946,8 @@
     ],
     "path": "/docs-fonts-and-motion",
     "prevPath": "/docs-story-and-orb",
-    "nextPath": "/docs-light-and-dark"
+    "nextPath": "/docs-light-and-dark",
+    "runs": true
   },
   {
     "name": "Light and dark",
@@ -1461,16 +1983,23 @@
     ],
     "path": "/docs-light-and-dark",
     "prevPath": "/docs-fonts-and-motion",
-    "nextPath": "/docs-data"
+    "nextPath": "/docs-data",
+    "runs": true
   },
   {
     "name": "Data()",
     "group": "Data",
-    "sum": "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.",
+    "sum": "Data reads a list from a file, a table or the web. On a table online, sort:, newest and first: choose the order and how many.",
     "lines": [
-      "apps is Data(\"apps\", sort: rating)",
-      "latest is Data(\"comments\", sort: at, newest, first: 3)",
-      "words is Data(\"site_words\", by: id)"
+      "snacks is Data(\"snacks.json\")",
+      "",
+      "Screen(Home)",
+      "  Title(\"Snacks\") {huge}",
+      "  Text(snacks.count \" snacks\")",
+      "  List(each snack in snacks)",
+      "    Card",
+      "      Text(snack.name)",
+      "      Text(\"$\" snack.price)"
     ],
     "prev": "Light and dark",
     "next": "Saving",
@@ -1506,15 +2035,25 @@
     ],
     "path": "/docs-data",
     "prevPath": "/docs-light-and-dark",
-    "nextPath": "/docs-saving"
+    "nextPath": "/docs-saving",
+    "after": [
+      "This one reads a file called snacks.json in your public folder. Lesson 7 shows how to make it.",
+      "sort:, first:, where:, one and by: are for tables online, like Data(\"apps\", sort: rating, first: 3). For a file, pick with if: List(each snack in snacks if snack.healthy)."
+    ]
   },
   {
     "name": "Saving",
     "group": "Data",
     "sum": "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.",
     "lines": [
-      "Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
-      "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
+      "appName is \"\"",
+      "myName is \"\"",
+      "",
+      "Screen(Home)",
+      "  Input(appName, hint: \"Name of the app\")",
+      "  Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
+      "  Input(myName, hint: \"Your name\")",
+      "  Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
     ],
     "prev": "Data()",
     "next": "Ask",
@@ -1546,7 +2085,8 @@
     ],
     "path": "/docs-saving",
     "prevPath": "/docs-data",
-    "nextPath": "/docs-ask"
+    "nextPath": "/docs-ask",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Ask",
@@ -1579,7 +2119,8 @@
     ],
     "path": "/docs-ask",
     "prevPath": "/docs-saving",
-    "nextPath": "/docs-choose-backend"
+    "nextPath": "/docs-choose-backend",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Choose a backend",
@@ -1625,18 +2166,54 @@
     "group": "Data",
     "sum": "Supabase keeps your lists online. Two lines in app.glide connect your app to it.",
     "steps": [
-      "Make a free account at supabase.com, then make a new project. Any name works. The free plan allows two at a time.",
-      "In the project, open Project Settings, then Data API. Copy the address under API URL. Paste it just as it is.",
-      "Open API Keys, next to it. Copy the publishable key. It starts with sb_publishable_.",
-      "Put both in app.glide, as below."
+      {
+        "title": "Make a project",
+        "points": [
+          "Make a free account at Supabase.",
+          "Press New project. Any name works. The free plan allows two at a time.",
+          "It asks for a database password. Press Generate a password, and keep it somewhere safe. Your app doesn't need it."
+        ],
+        "link": "Open Supabase",
+        "to": "https://supabase.com"
+      },
+      {
+        "title": "Copy its address",
+        "points": [
+          "Open your project, and press Connect at the top.",
+          "Copy the project URL. It starts with https:// and ends with supabase.co"
+        ],
+        "link": "Open Connect",
+        "to": "https://supabase.com/dashboard/project/_?showConnect=true"
+      },
+      {
+        "title": "Copy its key",
+        "points": [
+          "Open Project Settings, then API Keys.",
+          "Copy the publishable key. It starts with sb_publishable_"
+        ],
+        "link": "Open API Keys",
+        "to": "https://supabase.com/dashboard/project/_/settings/api-keys"
+      },
+      {
+        "title": "Put both in app.glide",
+        "says": "Use the lines below, with your own address and key between the quote marks."
+      }
     ],
     "lines": [
       "supabase: \"https://your-project.supabase.co\"",
       "supabaseKey: \"sb_publishable_...\""
     ],
-    "after": [
-      "The publishable key is safe in your app. Never use the secret key: Glide stops you if you try.",
-      "Next, make a table for your app to read. The next page has one to copy."
+    "then": [
+      {
+        "title": "Use only the publishable key",
+        "says": "It's safe in your app. Never use the secret key: Glide stops you if you try."
+      },
+      {
+        "title": "Make a table",
+        "says": "Your app needs one to read. The next page has one to copy.",
+        "link": "Make a private table",
+        "to": "/docs-private-table"
+      }
     ],
     "prev": "Choose a backend",
     "next": "Make a private table",
@@ -1652,15 +2229,33 @@
     ],
     "path": "/docs-supabase",
     "prevPath": "/docs-choose-backend",
-    "nextPath": "/docs-private-table"
+    "nextPath": "/docs-private-table",
+    "firstDemo": "shots/computer-supabase.mp4",
+    "firstDemoAbout": "A replaying demo. Make a project at Supabase, press Connect and copy the project's address, open API Keys and copy the publishable key, then put both in app.glide.",
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them, and the address and key here are made up.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Make a private table",
     "group": "Data",
     "sum": "A table is a list kept online. This one is a diary where people only ever see their own notes.",
     "steps": [
-      "In your Supabase project, open the SQL Editor.",
-      "Copy the lines below into it, and press Run. This part is not Glide. It is SQL, the language tables are made with, and you only need it once."
+      {
+        "title": "Open the SQL Editor",
+        "says": "It's in your Supabase project, in the menu on the left."
+      },
+      {
+        "title": "Make the table",
+        "points": [
+          "Copy all the lines below.",
+          "Paste them in the SQL Editor.",
+          "Press Run."
+        ]
+      },
+      {
+        "title": "What are these lines?",
+        "says": "This part is not Glide. It's SQL, the language tables are made with, and you only need it once."
+      }
     ],
     "lines": [
       "create table diary (",
@@ -1674,9 +2269,15 @@
       "create policy \"Only my own notes\" on diary for all to authenticated",
       "  using (owner = auth.uid()) with check (owner = auth.uid());"
     ],
-    "after": [
-      "Your app can use it now: diary is Data(\"diary\").",
-      "For another table, change diary to its name and text to what you keep in it. Leave the rest."
+    "then": [
+      {
+        "title": "Use it in your app",
+        "says": "Write diary is Data(\"diary\") in your app."
+      },
+      {
+        "title": "Want another table?",
+        "says": "Change diary to its name, and text to what you keep in it. Leave the rest."
+      }
     ],
     "prev": "Connect Supabase",
     "next": "Sign people in",
@@ -1696,15 +2297,29 @@
     ],
     "path": "/docs-private-table",
     "prevPath": "/docs-supabase",
-    "nextPath": "/docs-sign-in"
+    "nextPath": "/docs-sign-in",
+    "firstDemo": "shots/computer-table.mp4",
+    "firstDemoAbout": "A replaying demo. In Supabase, open the SQL Editor. Copy the lines from this page, paste them in and press Run. Then use the table in your app. Two people each see only their own notes.",
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Sign people in",
     "group": "Data",
     "sum": "People type their email, get a code, and they are in. There are no passwords, and the first time makes their account.",
     "steps": [
-      "With your own server, this works as it is. Your server sends the code.",
-      "With Supabase, open Authentication, then URL Configuration. Add http://localhost:5180/** under Redirect URLs, and your app's own address when it has one."
+      {
+        "title": "Have your own server?",
+        "says": "This works as it is. Your server sends the code."
+      },
+      {
+        "title": "Using Supabase?",
+        "points": [
+          "Open Authentication, then URL Configuration.",
+          "Under Redirect URLs, add http://localhost:5180/**",
+          "Add your app's own address too, when it has one."
+        ]
+      }
     ],
     "lines": [
       "email is \"\"",
@@ -1719,9 +2334,18 @@
       "  Text(\"Signed in as \" me.email) if signedIn",
       "  Button(\"Sign out\") → signOut if signedIn"
     ],
-    "after": [
-      "At first, Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in.",
-      "Before other people use your app, set up your own email service in Supabase, in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails, and they show the code."
+    "then": [
+      {
+        "title": "While you try it",
+        "says": "Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in."
+      },
+      {
+        "title": "Before other people use it",
+        "points": [
+          "In Supabase, open Authentication, Emails, then SMTP Settings, and set up your own email service.",
+          "Put {{ .Token }} in the Magic link or OTP email and in the Confirm sign up email. Now they show the code."
+        ]
+      }
     ],
     "prev": "Make a private table",
     "next": "Use your own server",
@@ -1741,24 +2365,62 @@
     ],
     "path": "/docs-sign-in",
     "prevPath": "/docs-private-table",
-    "nextPath": "/docs-own-server"
+    "nextPath": "/docs-own-server",
+    "firstDemo": "shots/computer-signin.mp4",
+    "firstDemoAbout": "A replaying demo. In Supabase, open Authentication, then URL Configuration, and add your app's address. Put the lines in your app, type your email, open the link in the email, and you are signed in.",
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them. The email is made up.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Use your own server",
     "group": "Data",
     "sum": "Have a server, or a friend who writes them? Give Glide its address, and every word works the same. This starts a practice server on your computer.",
     "steps": [
-      "Open a second terminal in your app's folder. The first one keeps running your app.",
-      "Type the lines below. The first gets the practice server, and the second starts it."
+      {
+        "title": "Open a second terminal",
+        "says": "The first one keeps running your app."
+      },
+      {
+        "title": "Go into your app's folder there",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Type cd, then a space.",
+          "Drag your app's folder onto the new terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "curl -o server.mjs https://glidelang.dev/server.mjs",
-      "node server.mjs"
+    "typed": [
+      {
+        "title": "Get the practice server",
+        "line": "curl -o server.mjs https://glidelang.dev/server.mjs",
+        "sees": "Gets the practice server and puts it in your app's folder."
+      },
+      {
+        "title": "Start it",
+        "line": "node server.mjs",
+        "sees": "Starts it. When it says Ready, it's working. Leave this terminal open."
+      }
     ],
-    "after": [
-      "It says Ready. Put server: \"http://localhost:3000\" in app.glide, and take out supabase: and supabaseKey: if you have them.",
-      "When someone asks for a code, it shows in this terminal. No email is sent.",
-      "The practice server forgets everything when it stops, so it is only for trying things out."
+    "then": [
+      {
+        "title": "Tell your app about it",
+        "points": [
+          "Open app.glide.",
+          "Add server: \"http://localhost:3000\"",
+          "Take out supabase: and supabaseKey: if you have them."
+        ]
+      },
+      {
+        "title": "Signing in",
+        "says": "When someone asks for a code, it shows in this terminal. No email is sent."
+      },
+      {
+        "title": "Only for trying things out",
+        "says": "The practice server forgets everything when it stops."
+      }
     ],
     "prev": "Sign people in",
     "next": "What your server answers",
@@ -1774,7 +2436,12 @@
     ],
     "path": "/docs-own-server",
     "prevPath": "/docs-sign-in",
-    "nextPath": "/docs-server-answers"
+    "nextPath": "/docs-server-answers",
+    "demo": "shots/computer-server.mp4",
+    "demoAbout": "A replaying demo. In a second terminal, go into your app's folder, get the practice server and start it. Add its address to app.glide. Ask for a sign-in code in your app, and it shows in the terminal.",
+    "demoNote": "This is a drawing. Your code is a different one each time.",
+    "lines": [],
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "What your server answers",
@@ -1836,50 +2503,111 @@
     ],
     "path": "/docs-server-answers",
     "prevPath": "/docs-own-server",
-    "nextPath": "/docs-server-safety"
+    "nextPath": "/docs-server-safety",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Before others use your server",
     "group": "Data",
     "sum": "The practice server is for learning. A server real people use needs four more things, and none of them change your app.",
     "steps": [
-      "Keep the rows in a database, so they are still there after a restart.",
-      "Email the sign-in codes, and stop showing them in the terminal. Limit how often one person can ask.",
-      "Let in only your app's own address, where the practice server lets in everyone.",
-      "Put it on a web host that runs Node and gives you an https:// address."
+      {
+        "title": "Keep the rows",
+        "says": "Use a database, so they are still there after a restart."
+      },
+      {
+        "title": "Email the codes",
+        "says": "Stop showing sign-in codes in the terminal, and limit how often one person can ask."
+      },
+      {
+        "title": "Let in only your app",
+        "says": "The practice server lets in everyone. Yours should only answer your app's own address."
+      },
+      {
+        "title": "Put it online",
+        "says": "Use a web host that runs Node and gives you an https:// address."
+      }
     ],
     "lines": [
       "server: \"https://api.example.com\""
     ],
-    "after": [
-      "Put the new address in app.glide, as above, and build again.",
-      "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it.",
-      "If this sounds like a lot, use Supabase. It does all four for you."
+    "then": [
+      {
+        "title": "Use the new address",
+        "says": "Put it in app.glide, as above, and build again."
+      },
+      {
+        "title": "Keep the rules on the server",
+        "says": "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it."
+      },
+      {
+        "title": "Sounds like a lot?",
+        "says": "Use Supabase. It does all four for you.",
+        "link": "Connect Supabase",
+        "to": "/docs-supabase"
+      }
     ],
     "prev": "What your server answers",
     "next": "Add a plugin",
     "words": [],
     "path": "/docs-server-safety",
     "prevPath": "/docs-server-answers",
-    "nextPath": "/docs-add-plugin"
+    "nextPath": "/docs-add-plugin",
+    "firstDemo": "shots/computer-safety.mp4",
+    "firstDemoAbout": "A replaying demo. The practice server beside a server for real people: it keeps the rows, emails the codes, lets in only your app, and is online. Then the new address goes in app.glide.",
+    "firstDemoNote": "This is a drawing. The address is made up.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Add a plugin",
     "group": "Plugins",
     "sum": "A plugin gives your app something new, like listening or printing. One line adds it.",
     "steps": [
-      "Pick one on the Plugins page, where you can try each of them.",
-      "Open the terminal in your app's folder, the one with app.glide in it.",
-      "Type its line, like the one below."
+      {
+        "title": "Pick one",
+        "says": "You can try each of them on the Plugins page.",
+        "link": "See the plugins",
+        "to": "/plugins"
+      },
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npx glide add listen"
+    "typed": [
+      {
+        "title": "Add it",
+        "line": "npx glide add listen",
+        "sees": "Glide copies it into plugins/listen, and says how to use it."
+      }
     ],
-    "after": [
-      "Glide copies it into plugins/listen, and says how to use it.",
-      "Use its name after an arrow: Button(\"Speak a note\") → note is Listen.",
-      "To take it out, delete its folder and the lines that use it.",
-      "To get a newer one, delete its folder and add it again."
+    "then": [
+      {
+        "title": "Use it",
+        "says": "The terminal shows you the lines to write. For Listen, there are three.",
+        "points": [
+          "At the very top of Home.glide, write note is \"\"",
+          "Under Screen, two spaces in, write Button(\"Speak a note\") → note is Listen",
+          "Under that, write Text(note)",
+          "Save, then press the button in your app and speak."
+        ]
+      },
+      {
+        "title": "Take it out",
+        "says": "Delete its folder and the lines that use it."
+      },
+      {
+        "title": "Get a newer one",
+        "says": "Delete its folder and add it again."
+      }
     ],
     "prev": "Before others use your server",
     "next": "Make a plugin",
@@ -1903,27 +2631,65 @@
     ],
     "path": "/docs-add-plugin",
     "prevPath": "/docs-server-safety",
-    "nextPath": "/docs-make-plugin"
+    "nextPath": "/docs-make-plugin",
+    "demo": "shots/computer-plugin.mp4",
+    "demoAbout": "A replaying demo. Type npx glide add listen, copy the three lines it shows into Home.glide, save, press the new button, allow the microphone and speak. The words show up in the app.",
+    "demoNote": "This is a drawing. Your browser's own microphone question looks a little different.",
+    "lines": []
   },
   {
     "name": "Make a plugin",
     "group": "Plugins",
     "sum": "A plugin of your own is a folder with two small files. One line makes it, and it works straight away.",
     "steps": [
-      "Open the terminal in your app's folder.",
-      "Type the first line below. Change wave to your plugin's name.",
-      "Type the second line when you have finished it, to see if anything needs fixing."
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npx glide plugin new wave",
-      "npx glide plugin check wave"
+    "typed": [
+      {
+        "title": "Make it",
+        "line": "npx glide plugin new wave",
+        "sees": "Makes a folder called plugins/wave with two files in it. Change wave to your plugin's name."
+      },
+      {
+        "title": "Check it",
+        "line": "npx glide plugin check wave",
+        "sees": "Type this one when you have finished your plugin. It says if anything needs fixing."
+      }
     ],
-    "after": [
-      "plugins/wave/wave.glide says what it is called and how to use it.",
-      "plugins/wave/wave.js says what it does. This part is JavaScript.",
-      "Try it: Button(\"Say hello\") → Wave(\"Ada\").",
-      "To share it with everyone, send it to github.com/Malcolm-xXx/glide-plugins. A person reads it first, then anyone can add it with npx glide add.",
-      "Just for a friend? Give them the folder. They put it in their own plugins folder."
+    "then": [
+      {
+        "title": "Say what it's called",
+        "says": "Open plugins/wave/wave.glide. It has the plugin's name and how to use it."
+      },
+      {
+        "title": "Say what it does",
+        "says": "Open plugins/wave/wave.js. This part is JavaScript."
+      },
+      {
+        "title": "Try it",
+        "says": "Write Button(\"Say hello\") → Wave(\"Ada\") on a screen, and press the button."
+      },
+      {
+        "title": "Share it with everyone",
+        "says": "Send it to the Glide plugins page. A person reads it first, then anyone can add it with npx glide add.",
+        "link": "Open Glide plugins",
+        "to": "https://github.com/Malcolm-xXx/glide-plugins"
+      },
+      {
+        "title": "Just for a friend?",
+        "says": "Give them the folder. They put it in their own plugins folder."
+      }
     ],
     "prev": "Add a plugin",
     "next": "Plugin settings",
@@ -1939,7 +2705,12 @@
     ],
     "path": "/docs-make-plugin",
     "prevPath": "/docs-add-plugin",
-    "nextPath": "/docs-plugin-settings"
+    "nextPath": "/docs-plugin-settings",
+    "demo": "shots/computer-makeplugin.mp4",
+    "demoAbout": "A replaying demo. Type npx glide plugin new wave, put the line it shows on a screen, and press the button. Then change the words in wave.js, say what it's for in wave.glide, and check it.",
+    "demoNote": "This is a drawing. The words in the terminal are the real ones.",
+    "lines": [],
+    "later": "You don't need this for your first apps. Come back when you want more."
   },
   {
     "name": "Plugin settings",
@@ -1975,38 +2746,54 @@
     ],
     "path": "/docs-plugin-settings",
     "prevPath": "/docs-make-plugin",
-    "nextPath": "/docs-nav"
+    "nextPath": "/docs-nav",
+    "later": "You don't need this for your first apps. Come back when you want more."
   },
   {
     "name": "Nav",
     "group": "Going places",
     "sum": "Nav is the app's menu: a bar at the bottom of a phone, or at the top of a website.",
     "lines": [
-      "Nav(top, Start → /, Learn → /learn)",
-      "  Button(\"Get started\") → /learn"
+      "Nav(bottom, Home → /, Learn → /learn)",
+      "",
+      "Screen(Home)",
+      "  Title(\"Home\") {huge}",
+      "",
+      "Screen(Learn)",
+      "  Title(\"Learn\") {huge}"
     ],
     "prev": "Plugin settings",
     "next": "Screens and [ ]",
     "words": [],
     "path": "/docs-nav",
     "prevPath": "/docs-plugin-settings",
-    "nextPath": "/docs-open-screen"
+    "nextPath": "/docs-open-screen",
+    "runs": true
   },
   {
     "name": "Screens and [ ]",
     "group": "Going places",
     "sum": "→ /name goes to a screen. [ ] takes something along, and → back comes back.",
     "lines": [
-      "Card → /detail[app]",
-      "Screen(Detail[app])",
-      "  Button(\"‹\") → back"
+      "people is empty",
+      "",
+      "Screen(Home)",
+      "  Button(\"Add Ada\") → Add(people, name: \"Ada\")",
+      "  List(each p in people)",
+      "    Card → /detail[p]",
+      "      Title(p.name)",
+      "",
+      "Screen(Detail[p])",
+      "  Button(\"‹ Back\") {ghost} → back",
+      "  Title(p.name) {huge}"
     ],
     "prev": "Nav",
     "next": "What → can do",
     "words": [],
     "path": "/docs-open-screen",
     "prevPath": "/docs-nav",
-    "nextPath": "/docs-actions"
+    "nextPath": "/docs-actions",
+    "runs": true
   },
   {
     "name": "What → can do",
@@ -2089,22 +2876,25 @@
     ],
     "path": "/docs-actions",
     "prevPath": "/docs-open-screen",
-    "nextPath": "/docs-notify"
+    "nextPath": "/docs-notify",
+    "runs": true
   },
   {
     "name": "Toast and Notify",
     "group": "Actions and publishing",
     "sum": "Toast shows a short message on the screen. Notify sends one to the phone, now or later.",
     "lines": [
-      "Button(\"Save\") → Toast(\"Saved\")",
-      "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
+      "Screen(Home)",
+      "  Button(\"Save\") → Toast(\"Saved\")",
+      "  Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
     ],
     "prev": "What → can do",
     "next": "When something is wrong",
     "words": [],
     "path": "/docs-notify",
     "prevPath": "/docs-actions",
-    "nextPath": "/docs-mistakes"
+    "nextPath": "/docs-mistakes",
+    "runs": true
   },
   {
     "name": "When something is wrong",
@@ -2112,10 +2902,10 @@
     "sum": "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.",
     "lines": [
       "Line 4: I don't know \"Buton\". Did you mean Button?",
-      "Line 9: Sizes don't use px. Write {24} or {large}."
+      "Line 9: Sizes don't use px. Write {size: 24} or {large}."
     ],
     "prev": "Toast and Notify",
-    "next": "Put it in Drop",
+    "next": "Put it online",
     "words": [
       {
         "word": "Line 4",
@@ -2140,19 +2930,239 @@
     ],
     "path": "/docs-mistakes",
     "prevPath": "/docs-notify",
-    "nextPath": "/docs-put-it-in-drop"
+    "nextPath": "/docs-put-it-online"
+  },
+  {
+    "name": "Put it online",
+    "group": "Actions and publishing",
+    "sum": "One line puts your app online for free and gives you its address. Type the same line again whenever you change your app.",
+    "steps": [
+      {
+        "title": "Check your Node",
+        "points": [
+          "Open the terminal and type node -v.",
+          "The number should be 22.19 or higher.",
+          "Lower, or no number? Get Node again."
+        ],
+        "link": "Open the Node page",
+        "to": "https://nodejs.org/en/download"
+      },
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
+    ],
+    "typed": [
+      {
+        "title": "Put it online",
+        "line": "npx glide publish",
+        "sees": "Glide shows a list of web hosts. Press Enter ↵ to pick Cloudflare, or type another number first. The first time, sign in on the page that opens. Then you see Your app is online, with its address."
+      }
+    ],
+    "demo": "shots/computer-publish.mp4",
+    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
+    "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app.",
+    "then": [
+      {
+        "title": "Pick where it lives",
+        "points": [
+          "1. Cloudflare: free for any app. Pick this one if you're not sure.",
+          "2. Netlify: free for up to 20 updates a month. After that, your apps there stop opening until the next month.",
+          "3. Vercel: free for personal apps that don't make money.",
+          "4. GitHub: free for personal apps. Everyone can read your app's code there.",
+          "5. Do it myself: Glide makes the files, and you put them on any web host."
+        ]
+      },
+      {
+        "title": "Sign in, the first time only",
+        "points": [
+          "Your browser opens the web host you picked. No page? Copy the long https:// link in your terminal, and open it in your browser.",
+          "Make a free account or sign in.",
+          "Press Allow on Cloudflare, or Authorize on Netlify.",
+          "Go back to your terminal."
+        ]
+      },
+      {
+        "title": "Picked Netlify?",
+        "points": [
+          "Type 2, then press Enter ↵.",
+          "Sign in, or make a free account, and press Authorize.",
+          "New apps there can start private. If Glide says it doesn't open for other people yet, open the page it shows you, press the share button at the top (a box with an arrow pointing up), then press Public. Scroll to the bottom of that box and press Make public."
+        ],
+        "demo": "shots/computer-netlify.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press the share button on Netlify's page, then Public, then Make public, and anyone can open it."
+      },
+      {
+        "title": "Picked Vercel?",
+        "points": [
+          "Type 3, then press Enter ↵.",
+          "Pick how you want to sign in.",
+          "Sign in, or make a free account, and say yes when it asks."
+        ],
+        "demo": "shots/computer-vercel.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 3 for Vercel, sign in and say yes in the browser. Glide shows your app's address, and the app opens there."
+      },
+      {
+        "title": "Picked GitHub?",
+        "points": [
+          "Type 4, then press Enter ↵.",
+          "Get GitHub Desktop, a free app, from desktop.github.com. Open it and sign in, or make a free account.",
+          "Press File, then Add Local Repository, and choose your app's folder. Press create a repository, then Create Repository.",
+          "Press Publish repository. Take the tick off Keep this code private, then press Publish Repository.",
+          "Go back to your terminal and press Enter ↵. Glide shows two addresses.",
+          "Open the first one. Under Source, pick GitHub Actions.",
+          "Open the second one. Press Run workflow, then the green Run workflow.",
+          "Go back to your terminal and press Enter ↵. Your address shows in a minute or two.",
+          "Changed something? In GitHub Desktop, type a few words in the Summary box, press Commit, then Push origin. Your app updates by itself."
+        ],
+        "demo": "shots/computer-github.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, then 4 for GitHub. In GitHub Desktop, choose your app's folder, press create a repository, then Publish repository with Keep this code private switched off. On GitHub, pick GitHub Actions under Source, then press Run workflow. Glide shows your app's address, and the app opens there.",
+        "says": "Free for personal apps, not for shops or a business. GitHub also keeps your code, and everyone can read it there, so never write a password or a secret key in your app."
+      },
+      {
+        "title": "Picked Do it myself?",
+        "points": [
+          "Glide puts your finished app in the folder dist. To skip the list, type npx glide publish me.",
+          "Sign in to your web host, and find where it keeps your files. It may say File Manager, public_html or Upload.",
+          "Put everything inside dist there, not the folder itself. index.html goes at the top.",
+          "Open your address. It must start with https://, or phones can't install your app."
+        ],
+        "demo": "shots/computer-byhand.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 5 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https."
+      },
+      {
+        "title": "Get your address",
+        "says": "It looks like https://water-14s.pages.dev. A brand new one can take a minute to open."
+      },
+      {
+        "title": "Install it on your phone",
+        "points": [
+          "Open the address on your phone.",
+          "On Android, tap Install.",
+          "On iPhone, tap Share, then Add to Home Screen."
+        ]
+      },
+      {
+        "title": "Changed your app?",
+        "says": "Type npx glide publish again. On GitHub, send the change with GitHub Desktop instead. The address stays the same. Keep the file publish.json: it remembers your address."
+      },
+      {
+        "title": "See a red ✗ instead?",
+        "says": "Glide found a mistake, and nothing went online. It tells you the line. Fix it, save, and type the line again."
+      },
+      {
+        "title": "Have your own domain?",
+        "points": [
+          "Type npx glide publish www.mywater.com with your own domain in place of that one.",
+          "Glide tells you what to press and what to type.",
+          "Type the line again to check it."
+        ]
+      },
+      {
+        "title": "Want to move to another one?",
+        "says": "Type npx glide publish netlify, or cloudflare, vercel or github. Your app gets a new address. The old one stays online until you delete it there."
+      }
+    ],
+    "words": [
+      {
+        "word": "Web host",
+        "means": "A company whose computers keep your app online, day and night. Cloudflare, Netlify, Vercel and GitHub are four"
+      },
+      {
+        "word": "Address",
+        "means": "What people type or tap to open your app. It starts with https://"
+      },
+      {
+        "word": "Domain",
+        "means": "An address of your own, like mywater.com. You buy it from a domain shop, usually for a year at a time"
+      },
+      {
+        "word": "DNS",
+        "means": "The settings, at the shop where you bought your domain, that say where it leads"
+      },
+      {
+        "word": "Repository",
+        "means": "GitHub's word for a project: your app's folder, with a memory of every change you sent."
+      }
+    ],
+    "prev": "When something is wrong",
+    "next": "Put it in Drop",
+    "path": "/docs-put-it-online",
+    "prevPath": "/docs-mistakes",
+    "nextPath": "/docs-put-it-in-drop",
+    "lines": []
   },
   {
     "name": "Put it in Drop",
     "group": "Actions and publishing",
-    "sum": "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.",
-    "lines": [
-      "npm run build"
+    "sum": "Drop is the store for Glide apps. Put your app online, send Drop its address, and anyone can find it and install it on their phone.",
+    "steps": [
+      {
+        "title": "Get your app ready",
+        "points": [
+          "Give it a square icon, 512 by 512.",
+          "Add an about: line in app.glide.",
+          "People see both before they install."
+        ]
+      },
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "prev": "When something is wrong",
+    "typed": [
+      {
+        "title": "Put it online first",
+        "line": "npx glide publish",
+        "sees": "When it says Your app is online, copy the address beside it."
+      }
+    ],
+    "then": [
+      {
+        "title": "Send it to Drop",
+        "points": [
+          "Open Drop, and tap Put your app in Drop.",
+          "Sign in with your email.",
+          "Paste your app's address. Drop reads its name, icon and screenshots by itself."
+        ]
+      },
+      {
+        "title": "Wait for the check",
+        "says": "Every app gets a safety scan, then a person looks at it. You usually hear back within two days."
+      },
+      {
+        "title": "It's in",
+        "says": "People can find it and tap Install."
+      },
+      {
+        "title": "Changed your app?",
+        "says": "Type npx glide publish again. People get the new version by themselves."
+      }
+    ],
+    "prev": "Put it online",
     "next": "",
     "words": [],
     "path": "/docs-put-it-in-drop",
-    "prevPath": "/docs-mistakes"
+    "prevPath": "/docs-put-it-online",
+    "demo": "shots/computer-publish.mp4",
+    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
+    "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app.",
+    "lines": []
   }
 ]

@@ -1,0 +1,99 @@
+[
+  {
+    "name": "water",
+    "kind": "folder",
+    "what": "Your whole app is in here. The folder has the name you typed.",
+    "yours": "Yours",
+    "lines": []
+  },
+  {
+    "name": "node_modules",
+    "kind": "folder",
+    "what": "Glide itself is in here. npm install brings it.",
+    "yours": "Leave it alone",
+    "lines": []
+  },
+  {
+    "name": "public",
+    "kind": "folder",
+    "what": "Your pictures, sounds and icon go in here. It starts empty. A picture here called cat.png shows with this line:",
+    "yours": "Yours to fill",
+    "lines": [
+      "Image(\"cat.png\", about: \"My cat\")"
+    ]
+  },
+  {
+    "name": "screens",
+    "kind": "folder",
+    "what": "One file for each page of your app. Make a new file here when you want another page.",
+    "yours": "Yours to change",
+    "lines": []
+  },
+  {
+    "name": "Home.glide",
+    "kind": "file",
+    "what": "The first page people see. Glide put this in it, and you change it.",
+    "yours": "Yours to change",
+    "lines": [
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(\"Hello!\") {huge}",
+      "  Text(\"Change this file (screens/Home.glide) and save. The page updates by itself.\") {gray}",
+      "",
+      "  Card {animate: slide-up}",
+      "    Title(\"You tapped \" count \" times\")",
+      "    Button(\"Tap me\") → count is count + 1"
+    ]
+  },
+  {
+    "name": "Settings.glide",
+    "kind": "file",
+    "what": "A second page, to show you how one is made. Don't need it? You can delete it, and its line in app.glide.",
+    "yours": "Yours to change",
+    "lines": [
+      "Screen(Settings)",
+      "  Title(\"Settings\") {huge}",
+      "",
+      "  Card",
+      "    Toggle(\"Notifications\", alerts) → Toast(\"Notifications on\")",
+      "    Divider",
+      "    Text(\"This app works offline once it's installed.\") {gray}"
+    ]
+  },
+  {
+    "name": "AGENTS.md",
+    "kind": "file",
+    "what": "It teaches an AI helper to write Glide. Not using AI? It does nothing.",
+    "yours": "Leave it alone",
+    "lines": []
+  },
+  {
+    "name": "app.glide",
+    "kind": "file",
+    "what": "About the whole app: its name, its look, and the menu. Nav is the menu, with one line for each page.",
+    "yours": "Yours to change",
+    "lines": [
+      "name: \"My App\"",
+      "theme: auto",
+      "",
+      "Nav",
+      "  Home → /",
+      "  Settings → /settings"
+    ]
+  },
+  {
+    "name": "CLAUDE.md",
+    "kind": "file",
+    "what": "It tells an AI helper called Claude to read AGENTS.md. Not using it? It does nothing.",
+    "yours": "Leave it alone",
+    "lines": []
+  },
+  {
+    "name": "package.json",
+    "kind": "file",
+    "what": "The list npm install reads, so it knows what to bring.",
+    "yours": "Leave it alone",
+    "lines": []
+  }
+]

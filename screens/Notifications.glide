@@ -14,7 +14,7 @@ Screen(Notifications, in: Learn, title: "Reminders and notifications · Glide", 
       Text("Button(\"Send me one\") → Notify(\"Glide\", \"This came from one line of Glide.\")")
 
   Title("Copy any one") {huge}
-  Text("The first words are the title, the second the message. The reminder works as it is. The other two use things your app sets up first: a notes table from lesson 5, and glasses is 0 above your Screen.") {gray}
+  Text("The first words are the title, the second the message. The reminder works as it is. The other two use things your app sets up first: a table called notes, like in lesson 7, and glasses is 0 on a line above your Screen.") {gray}
   Card {row, clear}
     Card
       Badge("A reminder") {blue}
@@ -62,9 +62,11 @@ Screen(Notifications, in: Learn, title: "Reminders and notifications · Glide", 
     Title("Notifications from your server.") {large}
     Text("Next, Glide will send them from your tables, like when someone replies, so they arrive even while the app is closed. They'll be in What's new when they land.") {gray}
 
+  Practice(practice.notifications)
+
   Divider
   Card {row, clear}
-    Button("‹ Back: Actions") {ghost} → /actions
+    Button("‹ Back: Real data") {ghost} → /lists
     Button("Next: Plugins") → /plugins
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}

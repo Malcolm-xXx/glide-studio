@@ -16,29 +16,63 @@ Part(DocPage, page, group, sum)
       SymbolWords("Words", "Word") if page is "The symbols"
       Title("Each one in a line") {large} if page is "The symbols"
       SymbolLines() if page is "The symbols"
+      -- Files and folders opens with a map of the folder.
+      FolderMap("my-app") if page is "Files and folders"
       List(each d in docs if d.name is page)
         Card {clear}
-          -- Install Glide has steps before its lines, and what happens after them.
+          Card {row, amber} if d.later
+            Badge("For later") {amber}
+            Text(d.later)
+          -- Some pages have steps before their lines. A replaying demo can sit beside them.
           Title("Do this first") {large} if d.steps.count
-          List(each s in d.steps)
-            Card {drop}
-              Text(s)
-          Title("Example") {large} if not d.steps.count and page is not "The symbols"
+          Card {row, clear} if d.steps.count
+            Card if d.firstDemo
+              Video(d.firstDemo, about: d.firstDemoAbout)
+              Text(d.firstDemoNote) {small, gray}
+            Card {clear}
+              List(each s in d.steps)
+                DocStep(s)
+          Title("Example") {large} if d.lines.count and not d.steps.count and not d.typed.count and page is not "The symbols"
           Title("Now put them together") {large} if page is "The symbols"
-          Title("Type these") {large} if d.steps.count
-          Card {code, copy}
+          Title("Type these") {large} if d.steps.count and d.lines.count
+          Card {code, copy} if d.lines.count
             List(each line in d.lines)
               Text(line)
+          Card {row, clear} if d.runs
+            Text("This is a whole app. Copy it, put it in the box in lesson 1, and press Run.") {gray}
+            Link("Open the box", to: "/first")
+          -- Lines for the terminal: each has its own box to copy, and says what you will see.
+          Title("Type this in the terminal") {large} if d.typed.count
+          Text("Copy a line, paste it in the terminal, press Enter ↵, and wait for it to finish.") {gray} if d.typed.count
+          Card {row, clear} if d.typed.count
+            Card if d.demo
+              Video(d.demo, about: d.demoAbout)
+              Text(d.demoNote) {small, gray}
+            Card {clear}
+              List(each t in d.typed)
+                Card
+                  Text(t.title) {bold}
+                  Card {code, copy}
+                    Text(t.line)
+                  Text(t.sees) {gray}
+          Title("Then") {large} if d.then.count
+          Card {row, clear} if d.then.count
+            Card if d.thenDemo
+              Video(d.thenDemo, about: d.thenDemoAbout)
+              Text(d.thenDemoNote) {small, gray}
+            Card {clear}
+              List(each s in d.then)
+                DocStep(s)
           Title("Then") {large} if d.after.count and page is not "The symbols"
           Title("Read out loud") {large} if d.after.count and page is "The symbols"
           List(each s in d.after)
             Card {drop}
               Text(s)
-          Title("Words to know") {large} if d.words.count
+          Title("Words to know") {large} if d.words.count and page is not "Plain words"
           Card {drop} if d.words.count
             Card {row, clear}
               Text("Word") {small, bold, gray}
-              Text("What it does") {small, bold, gray}
+              Text("What it means") {small, bold, gray}
             List(each w in d.words)
               Card {row, clear}
                 Text(w.word) {small, bold, teal}
@@ -51,3 +85,22 @@ Part(DocPage, page, group, sum)
             Card {drop} if d.next
               Text("Next") {small, gray}
               Link(d.next, to: d.nextPath)
+
+-- One step to follow: what to do, in short lines, with a button to press when it leads somewhere.
+-- A step with its own demo shows it at the side.
+Part(DocStep, s)
+  Card if not s.demo
+    Text(s.title) {bold}
+    Text(s.says) {gray} if s.says
+    List(each line in s.points)
+      Text(line)
+    Link(s.link, to: s.to) if s.link
+  Card {row, clear} if s.demo
+    Card
+      Video(s.demo, about: s.demoAbout)
+    Card
+      Text(s.title) {bold}
+      Text(s.says) {gray} if s.says
+      List(each line in s.points)
+        Text(line)
+      Link(s.link, to: s.to) if s.link

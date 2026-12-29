@@ -42,7 +42,7 @@ Screen(WithoutAi, in: Learn, title: "How to make an app without AI, free and by 
       Text("Install Node from nodejs.org, then type a few commands we give you. They make a folder with your app in it.") {gray}
     Card
       Title("Put it online") {normal}
-      Text("Upload the finished folder to a website host. Many have a free plan.") {gray}
+      Text("Type npx glide publish. It puts your app online for free and shows you its address.") {gray}
     Card
       Title("Install it") {normal}
       Text("Open its address on your phone and add it to your home screen. It opens with no signal too.") {gray}

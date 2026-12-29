@@ -2,26 +2,48 @@
 Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an app in plain English. Ten short lessons, starting with your first app, right in your browser.")
   Title(site.learnTitle.text | "Learn Glide.") {giant}
   Text(site.learnText.text | "Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
-  Button("Start lesson 1") {drop} → /first
 
   Title("Before you start") {huge}
-  Card {row, clear}
-    Card {drop}
-      Title("An app is screens") {normal}
-      Text("Each screen has words, pictures and buttons. Tapping a button does something, like going to another screen.") {gray}
-    Card {drop}
-      Title("Code is instructions") {normal}
-      Text("Glide's are plain English. Button(\"Save\") is a button that says Save.") {gray}
+  -- Each card shows its idea as well as saying it: screens to tap between, a line of code and its button, and a real mistake message.
+  Card {columns, clear}
+    Card {teal, drop}
+      Title("An app is screens") {large}
+      Text("Each screen has words, pictures and buttons. Tapping a button does something, like going to another screen.")
+      Card {row} if learnScreen is "Home"
+        Text("Home screen") {bold}
+        Button("Open my list") → learnScreen is "List"
+      Card {row} if learnScreen is "List"
+        Text("My list screen") {bold}
+        Button("Go back") {ghost} → learnScreen is "Home"
+    Card {purple, drop}
+      Title("Code is instructions") {large}
+      Text("Glide's are plain English, so you can read them out loud. This line makes this button. Tap it:")
+      Card {row, clear}
+        Card {code}
+          Text("Button(\"Save\")")
+        Button("Save") → Toast("Saved!")
       Link("How it looks like English", to: "/like-english")
-    Card {drop}
-      Title("You need nothing yet") {normal}
-      Text("The first lessons run right here in your browser. No download and no account.") {gray}
+    Card {blue, drop}
+      Title("You need nothing yet") {large}
+      Text("The first lessons run right here in your browser.")
+      Card
+        Text("No download, no account, no cost.") {bold}
       Link("Make an app without AI", to: "/without-ai")
+    Card {coral, drop}
+      Title("Mistakes are fine") {large}
+      Text("Everyone makes them. Glide tells you which line to fix, and how, in plain English.")
+      Card {code}
+        Text("Text(\"Hello)")
+      Text("Line 1: This text is missing its closing quote \". Add \" at the end of the text.") {small, bold}
 
   Title("First, learn to read it") {huge}
   Text("Every symbol stands for a word, so a line of Glide reads out loud like a sentence. These five are all you need for lesson 1.") {gray}
   SymbolTable()
-  Button("See every symbol") {ghost, drop} → /docs-symbols
+  Link("New to words like file, folder and terminal? See what they mean", to: "/docs-plain-words")
+  -- The way into lesson 1 comes after the symbols it needs.
+  Card {row, clear}
+    Button("Start lesson 1") {drop} → /first
+    Button("See every symbol") {ghost, drop} → /docs-symbols
 
   Title("The lessons") {huge}
   -- Each lesson with its number drawn in outline; two columns on a wide window.
@@ -47,22 +69,22 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
         Card {clear}
           Title("How it looks") {normal}
           Text("Sizes, colors, layout and motion.") {small, gray}
-      Card {row, drop} → /lists
+      Card {row, drop} → /actions
         Title("05") {outline}
         Card {clear}
-          Title("Real data") {normal}
-          Text("Lists from a file, a table or the web, and saving what people do.") {small, gray}
+          Title("Actions") {normal}
+          Text("What happens when someone taps.") {small, gray}
     Card {clear}
       Card {row, drop} → /screens
         Title("06") {outline}
         Card {clear}
           Title("Screens") {normal}
-          Text("Moving between them, and taking things along.") {small, gray}
-      Card {row, drop} → /actions
+          Text("Moving between them, and giving your app a menu.") {small, gray}
+      Card {row, drop} → /lists
         Title("07") {outline}
         Card {clear}
-          Title("Actions") {normal}
-          Text("What happens when someone taps.") {small, gray}
+          Title("Real data") {normal}
+          Text("Lists people make and keep, lists from a file, and lists online.") {small, gray}
       Card {row, drop} → /notifications
         Title("08") {outline}
         Card {clear}

@@ -26,6 +26,12 @@ docs is Data("lists/docs.json")
 symbols is Data("lists/symbols.json")
 docGroup is ""
 docShut is ""
+folderFiles is Data("lists/folder.json")
+folderPick is "Home.glide"
+folderOpen is true
+screensOpen is true
+publicOpen is false
+modulesOpen is false
 docSearch is ""
 
 -- The water app on Page 0 runs on this.
@@ -44,18 +50,22 @@ demoLevel is 60
 lookSize is "Large"
 boardPick is ""
 lookColor is "Teal"
--- Lesson 5: a short list of snacks, kept in a file, and which ones the phone shows.
+-- Lesson 7: the notes written on its phone, and the one being typed.
+demoNotes is empty
+demoNote is ""
+-- Lesson 7: a short list of snacks, kept in a file, and which ones the phone shows.
 snacks is Data("lists/snacks.json")
 snackShow is "All"
--- Lesson 6: the snack the phone has open. Lesson 7: how many times Ray has been clapped.
+-- Lesson 7: the snack the phone has open. Lesson 6: whether its Help page is open. Lesson 5: how many times Ray has been clapped.
 chosen is ""
+helpOpen is false
 claps is 0
--- Lesson 7: taps kept on this device, a dice, and a short countdown.
+-- Lesson 5: taps kept on this device, a dice, and a short countdown.
 remember keptTaps is 0
 rolled is 6
 countdown is 10
 counting is false
--- Lesson 7: the two-step drawer, on its second step.
+-- Lesson 5: the two-step drawer, on its second step.
 stayStep is false
 
 -- Plugins: the list (in a file), what's typed in its search, the kind that's picked, the tab that's open, and what the phone has heard and found.
@@ -72,6 +82,9 @@ diaryHome is "Supabase"
 tryNotes is empty
 tryWords is ""
 
+-- Learn: which screen the little "An app is screens" card is on.
+learnScreen is "Home"
+
 -- Looks like English: its three apps (in a file), the one picked, and the code being changed.
 englishApps is Data("lists/like-english.json")
 englishPick is "Water counter"
@@ -85,6 +98,13 @@ ownCode is ""
 -- Lesson 1: the step you're on and what Run was pressed on. goodApp keeps the last code that worked.
 firstStep is 1
 ranApp is ""
+
+-- Your turn, in lessons 3 to 9: the tasks (in a file), the one that's open, what's typed, what Run was pressed on, and the last code that worked.
+practice is Data("lists/practice.json")
+practiceOn is ""
+practiceCode is ""
+practiceRan is ""
+practiceGood is ""
 
 -- Make a shopping list app: its four steps (in a file), the one picked, and the code being changed.
 listSteps is Data("lists/shopping-app.json")

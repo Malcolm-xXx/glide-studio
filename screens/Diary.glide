@@ -34,7 +34,7 @@ Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", 
         Link("Open Supabase", to: "https://supabase.com")
       Card
         Title("Copy two things") {normal}
-        Text("In Project Settings, open Data API and copy the API URL, then open API Keys for the publishable key. Leave the secret key alone.") {gray}
+        Text("Press Connect at the top of your project and copy the project URL. Then open Project Settings, API Keys, and copy the publishable key. Leave the secret key alone.") {gray}
       Card
         Title("Let your app in") {normal}
         Text("In Authentication, open URL Configuration, and add this under Redirect URLs.") {gray}
@@ -60,10 +60,11 @@ Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", 
       Text("  using (owner = auth.uid()) with check (owner = auth.uid());")
     Text("The last lines are the rule that keeps each diary private. Supabase checks it, so nobody can get around it.") {gray}
   Card {clear} if diaryHome is "My own server"
-    Text("Start with a practice server on your own computer. Open a second terminal in your app's folder, and type these one at a time. The first terminal keeps running your app.") {gray}
+    Text("Start with a practice server on your own computer. Open a second terminal, type cd and a space, drag your app's folder onto it, and press Enter ↵. Then copy these one at a time. The first terminal keeps running your app.") {gray}
     Card {code, copy}
       Badge("In the terminal") {gray}
       Text("curl -o server.mjs https://glidelang.dev/server.mjs")
+    Card {code, copy}
       Text("node server.mjs")
     Text("When it says Ready, put its address in app.glide.") {gray}
     Card {code, copy}

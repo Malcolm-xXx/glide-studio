@@ -3,49 +3,264 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Text("Lesson 2 of 10: On your phone") {gray}
   Meter(2, of: 10) {teal}
   Title(site.phoneTitle.text | "Put it on your phone.") {giant}
-  Text(site.phoneText.text | "The app you typed in lesson 1 can live on your home screen and open with no signal. Here's the whole trip, in four steps.") {gray}
+  Text(site.phoneText.text | "Never opened a terminal? Start here. You'll make a real app, put it online, and see it on your home screen, one small step at a time.") {gray}
+
+  Title("First, get your computer ready") {huge}
+  Text("You do this once. You need two things, both free: the terminal, which is already on your computer, and Node, which Glide runs on.") {gray}
+  Card {row, clear}
+    Card
+      Title("Open the terminal on a Mac") {normal}
+      Text("The terminal is a window where you type a line, press Enter ↵, and your computer does it.") {gray}
+      Text("1. Hold ⌘ Cmd and press Space, the long key at the bottom.")
+      Text("2. Type Terminal.")
+      Text("3. Press Enter ↵. On many Macs this key says return.")
+    Card
+      Title("Open the terminal on Windows") {normal}
+      Text("It's called Command Prompt: a plain window with a blinking line, waiting for you to type.") {gray}
+      Text("1. Press ⊞, the Windows key, next to the Space key.")
+      Text("2. Type cmd.")
+      Text("3. Press Enter ↵.")
+
+  Title("Install Node") {large}
+  Card {row, clear}
+    Card
+      Video("shots/computer-node.mp4", about: "A replaying demo of installing Node. Open nodejs.org/en/download, scroll past the code, press the green Installer button, open the file, press Continue until it is done, then type node -v in a new terminal and see a number.")
+    Card {clear}
+      Card
+        Title("1. Get it") {normal}
+        Text("Open the Node page below. It starts with a box of code: scroll past it, you don't need it. Press the green button that says macOS Installer (.pkg), or Windows Installer (.msi).") {gray}
+        Link("Open the Node page", to: "https://nodejs.org/en/download")
+      Card
+        Title("2. Install it") {normal}
+        Text("Open the file you got. Press Continue, or Next on Windows, until it's done. It may ask for your computer's password, which is normal.") {gray}
+  Card
+    Title("3. Check it") {normal}
+    Text("Close the terminal and open a new one. Type this and press Enter ↵:") {gray}
+    Card {code, copy}
+      Text("node -v")
+    Text("You should see a number, like this. Yours can be different, as long as it's 22.19 or higher:") {gray}
+    Card {code}
+      Text("v26.15.1")
 
   Title("1. Make the app") {huge}
+  Text("Three lines. Copy one, paste it in the terminal, press Enter ↵, and wait for it to finish before the next.") {gray}
   Card {row, clear}
-    Card {code}
-      Text("npm create glide water")
-      Text("cd water")
-      Text("npm install")
+    Card
+      Video("shots/computer-create.mp4", about: "A replaying demo of a terminal. Type npm create glide water, type y when it asks, type cd water, then type npm install.")
     Card {clear}
-      Text("You need Node first, which is free, from nodejs.org. Then type these one at a time. They make a folder called water with your app inside: app.glide for its name and icon, and a screens folder for its screens.") {gray}
+      Card
+        Title("1. Make the folder") {normal}
+        Card {code, copy}
+          Text("npm create glide water")
+        Text("The first time, it asks Ok to proceed? Type y and press Enter ↵. Then you see:") {gray}
+        Card {code}
+          Text("◈ Made water.")
+        Text("That's a new folder called water, with your app inside.") {gray}
+      Card
+        Title("2. Go into it") {normal}
+        Card {code, copy}
+          Text("cd water")
+        Text("cd means change directory, which is another word for folder. Nothing is printed. The start of the line changes to say water, so you know you're inside.") {gray}
+  Card
+    Title("3. Get Glide's pieces") {normal}
+    Card {code, copy}
+      Text("npm install")
+    Text("It can take a minute. The word added means it worked:") {gray}
+    Card {code}
+      Text("added 18 packages")
+    Text("See lines that start with npm warn? You can skip them.") {gray}
+
+  Title("What's in your folder") {large}
+  Text("You didn't have to make any of these. Glide made them when you typed npm create glide water. They look like this in VS Code, a free app for writing code. Later you also see dist, your finished app, and package-lock.json, which you leave alone.") {gray}
+  FolderMap("water")
 
   Title("2. Watch it as you work") {huge}
+  Text("Now you see your app in the browser, and it changes every time you save.") {gray}
   Card {row, clear}
-    Card {code}
-      Text("npm run dev")
+    Card
+      Video("shots/computer-dev.mp4", about: "A replaying demo. Type npm run dev, open the address it shows, then open Home.glide in the screens folder, paste the Water code and save. The app in the browser changes by itself.")
     Card {clear}
-      Text("Opens your app in the browser. Every time you save, it updates by itself, and any mistake shows on the page in plain English.") {gray}
+      Card
+        Title("1. Start it") {normal}
+        Card {code, copy}
+          Text("npm run dev")
+        Text("You see an address. Copy it into your browser, and there's your new app, saying Hello!") {gray}
+        Card {code}
+          Text("◈ My App is running at http://localhost:5180/")
+        Text("Only your computer can open this address. Leave the terminal open while you work.") {gray}
+      Card
+        Title("2. Open your code") {normal}
+        Text("Get VS Code, a free app for writing code. In it, press File, then Open Folder, and pick water. It's in your own folder, the one with your name. On the left you see your files. Press screens, then Home.glide.") {gray}
+        Link("Set up VS Code for Glide", to: "/docs-vs-code")
+  Card {row, clear}
+    Card
+      Title("3. Paste the Water code") {normal}
+      Text("Home.glide is already there, in the screens folder. Glide made it, with the Hello! page inside. Copy this, then put it in place of everything in that file. On a Mac, hold ⌘ and press A to pick it all, V to paste, then S to save. On Windows, hold Ctrl instead of ⌘.") {gray}
+      Card {code, copy}
+        Text("remember glasses is 0 each day")
+        Text("")
+        Text("Screen(Home)")
+        Text("  Title(\"Water\") {giant}")
+        Text("  Text(\"Glasses today\") {gray}")
+        Text("  Title(glasses) {giant, teal}")
+        Text("  Button(\"Add a glass\") → glasses is glasses + 1")
+      Text("Look at your browser: it's Water now. The app you made in lesson 1 works here too.") {gray}
+    Card
+      Title("4. Give it its name") {normal}
+      Text("app.glide is already there too. It isn't inside screens: look lower down in the list on the left. Press it, paste this over everything in it, and save.") {gray}
+      Card {code, copy}
+        Text("name: \"Water\"")
+        Text("theme: dark")
+      Text("This is the name under the icon on your phone. For your own icon, put a square picture called icon.png in the public folder, and add this line:") {gray}
+      Card {code, copy}
+        Text("icon: \"icon.png\"")
 
   Title("3. Finish it") {huge}
+  Text("So far your app only runs while you work on it. This line packs it into its finished form, ready for other people.") {gray}
   Card {row, clear}
-    Card {code}
-      Text("npm run build")
+    Card
+      Video("shots/computer-build.mp4", about: "A replaying demo of a terminal. Type npm run build, wait for the word Built, and the finished app is in a folder called dist.")
     Card {clear}
-      Text("Makes the finished app: tiny, with its icon, and everything a phone needs to install it and run it offline. You don't set any of that up.") {gray}
+      Card
+        Title("1. Stop, then finish") {normal}
+        Text("npm run dev is still running in your terminal. Hold ⌃ Ctrl and press C to stop it. It's Ctrl on a Mac too, not ⌘. Then type:") {gray}
+        Card {code, copy}
+          Text("npm run build")
+      Card
+        Title("2. Wait for the word Built") {normal}
+        Card {code}
+          Text("◈ Built Water in dist/. It can be installed, and it works offline.")
+        Text("Your finished app is in a new folder called dist. It has your screens, your icon, and all a phone needs to open it with no signal. You don't change anything in there.") {gray}
+  Card
+    Title("See a red ✗ instead?") {normal}
+    Text("Glide found a mistake. It names the file, the line, and what to try. Fix that line, save, and type npm run build again.") {gray}
+    Card {code}
+      Text("✗ screens/Home.glide, line 7: I don't know \"Buton\". Did you mean Button?")
 
   Title("4. Put it online, then install it") {huge}
-  Text("Upload the finished folder to any website host. Many are free. Then open its address on your phone.") {gray}
+  Text("Your finished app is still only on your computer. Putting it online gives it an address, like a website, so any phone can open it and install it. One line does it, for free.") {gray}
+  Card {row, clear}
+    Card
+      Video("shots/computer-publish.mp4", about: "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.")
+    Card {clear}
+      Card
+        Title("1. Type this") {normal}
+        Card {code, copy}
+          Text("npx glide publish")
+        Text("Type it inside your water folder. Glide finishes your app again by itself, so the newest version goes online.") {gray}
+      Card
+        Title("2. Pick where it lives") {normal}
+        Text("An app online lives on a company's computers, which never sleep. That company is called a web host. Glide shows you a list:") {gray}
+        Card {code}
+          Text("1. Cloudflare")
+          Text("2. Netlify")
+          Text("3. Vercel")
+          Text("4. GitHub")
+          Text("5. Do it myself")
+        Text("Not sure? Press Enter ↵. That picks Cloudflare, like in the demo.") {gray}
+  Card {row, clear}
+    Card
+      Title("3. Sign in, the first time only") {normal}
+      Text("Your browser opens a page of the web host you picked.") {gray}
+      Text("No page? Copy the long https:// link in your terminal, and open it in your browser.") {gray}
+      Text("Make a free account there, or sign in.") {gray}
+      Text("It asks if your computer may send apps to your account. Say yes: press Allow on Cloudflare, or Authorize on Netlify.") {gray}
+      Text("Go back to your terminal. Glide does the rest.") {gray}
+    Card
+      Title("4. Get your address") {normal}
+      Card {code}
+        Text("◈ Your app is online: https://water-14s.pages.dev")
+      Text("Yours is different. It's brand new, so give it a minute to open.") {gray}
+  Text("Cloudflare's own page looks different from this drawing. It may say Wrangler, which is the name of Cloudflare's tool that sends your app.") {small, gray}
+
+  Title("Which web host should I pick?") {large}
+  Text("Not sure? Pick Cloudflare: it's free for any app, also one that makes money, and the demo above shows it. The others start the same way: type npx glide publish, then the number you want. That one line is all you need to remember. You can move to another one later, but your app then gets a new address.") {gray}
+  Card {row, clear}
+    Card
+      Video("shots/computer-netlify.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press the share button on Netlify's page, then Public, then Make public, and anyone can open it.")
+    Card
+      Title("Netlify: type 2") {normal}
+      Text("Free for up to 20 updates a month. After that, your apps there stop opening until the next month.") {gray}
+      Text("1. Type 2, then press Enter ↵.")
+      Text("2. Sign in, or make a free account.")
+      Text("3. Press Authorize.")
+      Text("4. If Glide says it doesn't open for other people yet, open the page it shows you, press the share button at the top (a box with an arrow pointing up), then press Public. Scroll to the bottom of that box and press Make public.")
+  Card {row, clear}
+    Card
+      Video("shots/computer-vercel.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 3 for Vercel, sign in and say yes in the browser. Glide shows your app's address, and the app opens there.")
+    Card
+      Title("Vercel: type 3") {normal}
+      Text("Free for personal apps. If your app makes money, Vercel wants you on a paid plan.") {gray}
+      Text("1. Type 3, then press Enter ↵.")
+      Text("2. Pick how you want to sign in.")
+      Text("3. Sign in, or make a free account, and say yes when it asks.")
+  Card {row, clear}
+    Card
+      Video("shots/computer-github.mp4", about: "A replaying demo of a computer. Type npx glide publish, then 4 for GitHub. In GitHub Desktop, choose your app's folder, press create a repository, then Publish repository with Keep this code private switched off. On GitHub, pick GitHub Actions under Source, then press Run workflow. Glide shows your app's address, and the app opens there.")
+    Card
+      Title("GitHub: type 4") {normal}
+      Text("Free for personal apps, not for shops or a business. GitHub also keeps your code, and everyone can read it there. So never write a password or a secret key in your app.") {gray}
+      Text("1. Type 4, then press Enter ↵.")
+      Text("2. Get GitHub Desktop, a free app, from desktop.github.com. Open it and sign in, or make a free account.")
+      Text("3. Press File, then Add Local Repository, and choose your app's folder. Press create a repository, then Create Repository. A repository is GitHub's word for a project.")
+      Text("4. Press Publish repository. Take the tick off Keep this code private, then press Publish Repository.")
+      Text("5. Go back to your terminal and press Enter ↵. Glide shows two addresses.")
+      Text("6. Open the first one. Under Source, pick GitHub Actions.")
+      Text("7. Open the second one. Press Run workflow, then the green Run workflow.")
+      Text("8. Go back to your terminal and press Enter ↵. Your address shows in a minute or two.")
+      Text("Changed something? In GitHub Desktop, type a few words in the Summary box, press Commit, then Push origin. Your app updates by itself.") {gray}
+  Card {row, clear}
+    Card
+      Video("shots/computer-byhand.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 5 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https.")
+    Card
+      Title("Do it myself: type 5") {normal}
+      Text("For any other web host. Glide makes the files, and you put them there.") {gray}
+      Text("1. Type 5, then press Enter ↵. Your finished app is in the folder dist.")
+      Text("2. Sign in to your web host and find where it keeps your files. It may say File Manager, public_html or Upload.")
+      Text("3. Put everything inside dist there, not the folder itself.")
+      Text("4. Open your address. It must start with https://, or phones can't install your app.")
+  Text("The browser parts are drawings. Each web host's own pages look different, and their buttons may use other words.") {small, gray}
+
+  Title("Now install it on your phone") {large}
+  Text("Type that address in your phone's browser: Chrome on Android, Safari on iPhone. This is what you'll see.") {gray}
   Card {row, clear}
     Card
       Title("On Android") {normal}
-      Text("A bar appears at the top of your app. Tap Install.") {gray}
-      Card {row}
-        Text("Install Water? It opens like an app and works offline.") {small}
-        Button("Install") {small}
+      Video("shots/install-android.mp4", about: "A replaying demo on an Android phone. Tap Install on the bar at the top of the app, tap Install again, and the app's icon lands on the home screen. Tap it and the app opens.")
+      Text("A bar appears at the top of your app. Tap Install, then tap Install once more to say yes. Your app's icon is now on your home screen.") {gray}
     Card
       Title("On iPhone") {normal}
-      Text("Tap Share, then Add to Home Screen. Your app shows these two steps by itself.") {gray}
+      Video("shots/install-iphone.mp4", about: "A replaying demo on an iPhone. Tap Share, tap Add to Home Screen, tap Add, and the app's icon lands on the home screen. Tap it and the app opens.")
+      Text("Tap Share, then Add to Home Screen, then Add. Can't see Share? Tap the button with dots or lines beside the address first.") {gray}
+  Text("This is Water, an app made with Glide. Your phone may look a little different, but the steps are the same.") {small, gray}
 
   Card {row, clear}
-    Card {code}
-      Text("npx glide publish")
-    Card {clear}
-      Text("Tells you the three steps to put your app in Drop, the store for Glide apps. Lesson 10 walks you through them.") {gray}
+    Card
+      Title("Changed something?") {normal}
+      Text("Type npx glide publish again. On GitHub, send the change with GitHub Desktop instead. The address stays the same, and phones get the new version by themselves.") {gray}
+    Card
+      Title("Have your own domain?") {normal}
+      Text("Glide tells you what to press and what to type, then checks it for you.") {gray}
+      Link("Use your own domain", to: "/docs-put-it-online")
+    Card
+      Title("Keep publish.json") {normal}
+      Text("Glide makes this small file in your folder the first time. It remembers your app's address, so don't delete it.") {gray}
+
+  Title("Coming back another day") {huge}
+  Text("Closed the terminal, or turned your computer off? Your app is safe in its folder. You don't make it again, you just start it again.") {gray}
+  Card {row, clear}
+    Card
+      Title("1. Start it again") {normal}
+      Text("Open the terminal, like the first time. Type these two lines, one at a time, and press Enter ↵ after each:") {gray}
+      Card {code, copy}
+        Text("cd water")
+      Card {code, copy}
+        Text("npm run dev")
+      Text("Then open the address it shows in your browser.") {gray}
+    Card
+      Title("2. Open your code") {normal}
+      Text("Open VS Code. Your folder is usually still there. If not, press File, then Open Folder, and pick water.") {gray}
+      Text("Change something, save, and look at your browser. When you like it, stop the app with ⌃ Ctrl C and type npx glide publish.") {gray}
 
   Title("Now try it with no signal.") {huge}
   Card {row, clear}

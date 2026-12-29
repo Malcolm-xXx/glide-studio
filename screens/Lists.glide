@@ -1,22 +1,93 @@
--- Lesson 5, Real data: most apps are a list of real things. A list comes from a file, a table or the web, and one line shows it.
-Screen(Lists, in: Learn, title: "Show a list from a file, table or web address · Glide", about: "Show a list of real things in your app, and pick which ones people see.")
-  Text("Lesson 5 of 10: Real data") {gray}
-  Meter(5, of: 10) {teal}
+-- Lesson 7, Real data: a list people make and keep on the phone, then a list from a file, a page for each thing in it, and tables online.
+Screen(Lists, in: Learn, title: "Show a list from a file, table or web address · Glide", about: "Show a list of real things in your app, keep what people type on their phone, and give each thing its own page.")
+  Text("Lesson 7 of 10: Real data") {gray}
+  Meter(7, of: 10) {teal}
   Title(site.listsTitle.text | "Show a list of real things.") {giant}
-  Text(site.listsText.text | "Songs, messages, apps in a store: most apps are a list. In Glide the list lives in a file or a table, and one line shows every item in it. Pick which snacks to show, and watch the code and the phone change.") {gray}
+  Text("Songs, messages, notes: most apps are a list. Start with one that people write themselves, kept on their own phone. It needs no account and no internet.") {gray}
 
+  Title("A list people make") {huge}
+  Text("Write a note on the phone and press Keep it. This is the whole app.") {gray}
+  Card {row, clear}
+    Card {code, copy}
+      Badge("screens/Notes.glide") {gray}
+      Text("remember notes is empty")
+      Text("note is \"\"")
+      Text("")
+      Text("Screen(Notes)")
+      Text("  Title(\"Notes\") {huge}")
+      Text("  Input(note, hint: \"Write a note\")")
+      Text("  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"")
+      Text("  List(each n in notes)")
+      Text("    Card {row}")
+      Text("      Text(n.text)")
+      Text("      Button(\"Delete\") {small, ghost} → Delete(notes, n.id)")
+      Text("    Otherwise")
+      Text("      Text(\"Nothing here yet.\") {gray}")
+    Card {phone}
+      Title("Notes") {huge}
+      Input(demoNote, hint: "Write a note")
+      Button("Keep it") → Add(demoNotes, text: demoNote) then: demoNote is "" if demoNote is not ""
+      List(each n in demoNotes)
+        Card {row}
+          Text(n.text)
+          Button("Delete") {small, ghost} → Delete(demoNotes, n.id)
+        Otherwise
+          Text("Nothing here yet.") {gray}
+  Card {row, clear}
+    Card
+      Title("What each line does") {normal}
+      Text("remember notes is empty makes a list with nothing in it, and keeps it when the app is closed.")
+      Text("note is \"\" holds what's being typed. Two quotes with nothing between them means no words yet.")
+      Text("Add(notes, text: note) puts a new note in the list. Its words are called text.")
+      Text("if note is not \"\" at the end shows Keep it only once something is typed.")
+      Text("List(each n in notes) shows them all. n is the note it's on, so n.text is that note's words.")
+      Text("Delete(notes, n.id) takes that one away. Glide gives every note its own id by itself, so it knows which.")
+      Text("Otherwise shows when the list is empty.")
+    Card
+      Title("Put it in your app") {normal}
+      Text("1. In VS Code, right-click the screens folder and press New File. Call it Notes.glide.")
+      Text("2. Paste the code in it and save.")
+      Text("3. In app.glide, add Notes to your menu, so the line looks like this. Then save.")
+      Card {code, copy}
+        Badge("app.glide") {gray}
+        Text("Nav(bottom, Home → /, Notes → /notes, Help → /help)")
+      Text("4. In your browser, tap Notes. Write one, close the page, and open it again: your note is still there.")
+      Text("A new file is new to you? Lesson 6 goes through it slowly.") {small, gray}
+
+  Title("A list that comes with your app") {huge}
+  Text("Some lists are written by you and don't change, like a menu. Those live in a file. Pick which snacks to show, and watch the code and the phone change.") {gray}
   Choice(snackShow, All, Healthy, "Under $2")
   Card {row, clear}
-    Card {code}
-      Badge("snacks.glide") {gray}
+    Card {code, copy} if snackShow is "All"
+      Badge("screens/Snacks.glide") {gray}
       Text("snacks is Data(\"snacks.json\")")
       Text("")
       Text("Screen(Snacks)")
       Text("  Title(\"Snacks\") {huge}")
-      Text("  Text(snacks.count \" snacks\") {gray}") if snackShow is "All"
-      Text("  List(each snack in snacks)") if snackShow is "All"
-      Text("  List(each snack in snacks if snack.healthy)") if snackShow is "Healthy"
-      Text("  List(each snack in snacks if snack.price is 1)") if snackShow is "Under $2"
+      Text("  Text(snacks.count \" snacks\") {gray}")
+      Text("  List(each snack in snacks)")
+      Text("    Card")
+      Text("      Text(snack.name) {bold}")
+      Text("      Badge(\"Healthy\") {green} if snack.healthy")
+      Text("      Text(\"$\" snack.price) {gray}")
+    Card {code, copy} if snackShow is "Healthy"
+      Badge("screens/Snacks.glide") {gray}
+      Text("snacks is Data(\"snacks.json\")")
+      Text("")
+      Text("Screen(Snacks)")
+      Text("  Title(\"Snacks\") {huge}")
+      Text("  List(each snack in snacks if snack.healthy)")
+      Text("    Card")
+      Text("      Text(snack.name) {bold}")
+      Text("      Badge(\"Healthy\") {green} if snack.healthy")
+      Text("      Text(\"$\" snack.price) {gray}")
+    Card {code, copy} if snackShow is "Under $2"
+      Badge("screens/Snacks.glide") {gray}
+      Text("snacks is Data(\"snacks.json\")")
+      Text("")
+      Text("Screen(Snacks)")
+      Text("  Title(\"Snacks\") {huge}")
+      Text("  List(each snack in snacks if snack.price is 1)")
       Text("    Card")
       Text("      Text(snack.name) {bold}")
       Text("      Badge(\"Healthy\") {green} if snack.healthy")
@@ -41,30 +112,77 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address �
           Text("$" s.price) {gray}
   Text("The first line reads the file. List makes one Card for each snack, and the lines under it say what each Card shows, with snack standing for the one it's on. Add if to keep only some.") {gray}
   Card {row, clear}
-    Card {clear}
-      Title("The file it reads") {large}
-      Text("Make a file called snacks.json in your app's public folder, and put this in it. Each line is one snack: its id, its name, its price, and whether it's healthy.") {gray}
+    Card
+      Title("Put it in your app") {normal}
+      Text("1. Right-click the public folder this time, and press New File. Call it snacks.json.")
+      Text("2. Paste the list beside this in it and save. Each line is one snack: its id, its name, its price, and whether it's healthy.")
+      Text("3. Make Snacks.glide in the screens folder, with the code above.")
+      Text("4. Add Snacks → /snacks to the Nav line in app.glide, like you did for Notes.")
     Card {code, copy}
       Badge("public/snacks.json") {gray}
       Text("[")
       Text("  { \"id\": 1, \"name\": \"Apple\", \"price\": 1, \"healthy\": true },")
       Text("  { \"id\": 2, \"name\": \"Crisps\", \"price\": 2, \"healthy\": false },")
-      Text("  { \"id\": 3, \"name\": \"Banana\", \"price\": 1, \"healthy\": true }")
+      Text("  { \"id\": 3, \"name\": \"Banana\", \"price\": 1, \"healthy\": true },")
+      Text("  { \"id\": 4, \"name\": \"Cookie\", \"price\": 3, \"healthy\": false },")
+      Text("  { \"id\": 5, \"name\": \"Nuts\", \"price\": 4, \"healthy\": true }")
       Text("]")
 
-  Title("Where a list lives") {huge}
-  Text("The same Data line reads all three. Glide tells them apart by how the name looks.") {gray}
+  Title("A page for each thing") {huge}
+  Text("Tap a snack on the phone. It opens that snack's own page.") {gray}
   Card {row, clear}
+    Card {code, copy}
+      Badge("screens/Snacks.glide") {gray}
+      Text("snacks is Data(\"snacks.json\")")
+      Text("")
+      Text("Screen(Snacks)")
+      Text("  Title(\"Snacks\") {huge}")
+      Text("  List(each snack in snacks)")
+      Text("    Card → /snack[snack]")
+      Text("      Text(snack.name) {bold}")
+      Text("      Text(\"$\" snack.price) {gray}")
+    Card {phone}
+      Title("Snacks") {huge} if not chosen
+      List(each s in snacks) if not chosen
+        Card → chosen is s.name
+          Text(s.name) {bold}
+          Text("$" s.price) {gray}
+      List(each s in snacks if s.name is chosen) if chosen
+        Card {clear}
+          Button("‹ Snacks") {ghost} → chosen is ""
+          Title(s.name) {huge}
+          Badge("Healthy") {green} if s.healthy
+          Text("$" s.price " each") {gray}
+          Button("Add to basket") → Toast("In your basket")
+  Card {code, copy}
+    Badge("screens/Snack.glide") {gray}
+    Text("Screen(Snack[snack])")
+    Text("  Button(\"‹ Snacks\") {ghost} → back")
+    Text("  Title(snack.name) {huge}")
+    Text("  Text(\"$\" snack.price \" each\") {gray}")
+    Text("  Button(\"Add to basket\") → Toast(\"In your basket\")")
+  Text("→ /snack goes to the Snack screen, and [snack] takes the one you tapped along with it. The Snack screen names it in its own brackets, Screen(Snack[snack]), and uses it like any value. These are two files: Snacks.glide for the list, and Snack.glide for one snack.") {gray}
+
+  Title("Where a list lives") {huge}
+  Text("You've used the first two. The other two are on the internet, for when people need to share a list.") {gray}
+  Card {row, clear}
+    Card
+      Badge("The phone") {green}
+      Title("Only for the person using it.") {normal}
+      Text("Notes, a to-do list, a score. Start here if you can: there's nothing to set up.") {gray}
+      Card {code}
+        Text("remember notes is empty")
     Card
       Badge("A file") {teal}
       Title("Comes with your app.") {normal}
       Text("A list that doesn't change, like a menu or a set of tips. It goes in your public folder.") {gray}
       Card {code}
         Text("tips is Data(\"tips.json\")")
+  Card {row, clear}
     Card
       Badge("A table") {blue}
       Title("Shared by everyone.") {normal}
-      Text("A list people add to, kept online in Supabase. Drop's store is a table, and so is this site's Showcase.") {gray}
+      Text("A table is a list kept online: each row is one thing, and each column is something about it, like its name. Supabase is a company that keeps tables for you, free to start.") {gray}
       Card {code}
         Text("apps is Data(\"apps\")")
     Card
@@ -73,10 +191,10 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address �
       Text("Any address that gives back a list, like the weather or the news.") {gray}
       Card {code}
         Text("news is Data(\"https://…\")")
-  Text("A plain word is a table. A name with a dot or a slash is a file or a web address.") {small, gray}
+  Text("In Data( ), a plain word like \"apps\" is a table. A name with a dot or a slash is a file or a web address.") {small, gray}
 
   Title("Pick out what you want") {huge}
-  Text("Tap a card to see the line that does it.") {gray}
+  Text("Best first, Only some and Just a few are for tables online. For a file, pick with if, like the snacks above. How many and When it's empty work on every list. Tap a card to see its line.") {gray}
   Card {row, clear}
     Card {flip}
       Card
@@ -122,8 +240,8 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address �
           Text("    Text(\"Nothing here yet\")")
         Text("Otherwise shows when there's nothing in the list.") {gray}
 
-  Title("Saving what people do") {huge}
-  Text("Tables can be written to as well. A Button does it with one of four words.") {gray}
+  Title("Saving to a table") {huge}
+  Text("The same words you used for notes also work on a table online. The only difference is the quotes: Add(notes, …) is the list on the phone, and Add(\"notes\", …) is the table everyone shares. You need Supabase for this, and the diary guide sets it up with you.") {gray}
   Card {row, clear}
     Card
       Title("Add") {large}
@@ -152,7 +270,8 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address �
     Title("Build one: a diary that saves online") {large}
     Text("Every step to copy, with Supabase or a server of your own.") {gray}
 
-  Title("A bit further") {huge}
+  Title("For later") {huge}
+  Text("You don't need these for a first app. Come back when your app saves online.") {gray}
   Card {row, clear}
     Card
       Title("Rows by name") {large}
@@ -179,13 +298,16 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address �
       Title("Lists that keep up by themselves.") {large}
       Text("While a list loads, a spinner shows on its own. With no signal, your app shows what it read last, and reads everything again when the phone is back online.") {gray}
 
+  Practice(practice.lists)
+
   Divider
   Card {row, clear}
-    Button("‹ Back: How it looks") {ghost} → /looks
-    Button("Next: Screens") → /screens
+    Button("‹ Back: Screens") {ghost} → /screens
+    Button("Next: Notifications") → /notifications
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("A file name needs its ending, like \"snacks.json\". A table is just its name, like \"apps\".") {gray}
     Text("Inside a List, use the word after each for the item it's on: snack.name, not snacks.name.") {gray}
+    Text("What you take along in [ ] must be named in the other screen's brackets too: → /snack[snack] and Screen(Snack[snack]).") {gray}
     Text("A table needs supabase: and supabaseKey: in app.glide. Glide tells you if they're missing.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

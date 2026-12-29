@@ -26,6 +26,7 @@ Screen(Plugins, in: Learn, title: "Make your own parts · Glide", about: "Write 
       Weather("Lagos", "Sunny")
       Weather("Oslo", "Snow")
       Weather("Tokyo", "Rain")
+  Text("To try it, make a folder called parts: in VS Code, right-click the empty space under your files, press New Folder, and type parts. It stands beside screens, not inside it. Then right-click parts, press New File, and call it Weather.glide.") {gray}
   Text("Change the Card to purple in one place, and all three change. That's the whole point.") {gray}
 
   Card {row, teal}
@@ -34,12 +35,13 @@ Screen(Plugins, in: Learn, title: "Make your own parts · Glide", about: "Write 
       Title("One command, one new action.") {huge}
       Text("Type this in the folder of your app. Glide copies the plugin into plugins/confetti, and → Confetti works on every screen. Go on, press the button: this site has it too.") {gray}
       Button("Throw confetti") → Confetti
-    Card {code}
+    Card {clear}
       Badge("In the terminal") {gray}
-      Text("npx glide add confetti")
-      Text("")
+      Card {code, copy}
+        Text("npx glide add confetti")
       Badge("screens/Home.glide") {gray}
-      Text("Button(\"I did it\") → Confetti")
+      Card {code, copy}
+        Text("Button(\"I did it\") → Confetti")
 
   Card {row, clear}
     Card {clear}
@@ -70,6 +72,8 @@ Screen(Plugins, in: Learn, title: "Make your own parts · Glide", about: "Write 
     Title("Share your own plugins.") {large}
     Text("Made a plugin other people would like? Send it to the shared list on GitHub. A person reads it first, and then anyone can add it with npx glide add.") {gray}
     Link("Share a plugin on GitHub", to: "https://github.com/Malcolm-xXx/glide-plugins")
+
+  Practice(practice.plugins)
 
   Divider
   Card {row, clear}

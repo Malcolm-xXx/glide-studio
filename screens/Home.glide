@@ -176,6 +176,19 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
       Title("Mantas don't flap. They glide.") {large}
       Text(site.rayText.text | "Ray is Glide's manta ray, and writing an app should feel the way Ray swims: calm, smooth, no thrashing about. You'll meet Ray on these pages, cheering when your app runs.") {gray}
 
+  -- Glide is open source: Ray asks for a hand. The words first, then Ray, so phones show them in that order.
+  Card {row, purple, drop}
+    Card {clear}
+      Title("Open source, and open to you.") {huge}
+      Text("Found a mistake, or have an idea? Ray would love your help, and you don't need to write code to give it.") {large}
+      Text("Glide is free, and anyone can read how it's made.") {gray}
+      Card {row, clear}
+        Link(to: "https://github.com/Malcolm-xXx/Glide/blob/master/CONTRIBUTING.md")
+          Text("How to help") {bold}
+        Link("See Glide on GitHub", to: "https://github.com/Malcolm-xXx/Glide")
+    Card {clear}
+      Image("mascot/ray-puzzled.webp", about: "Ray, Glide's manta ray, thinking with a fin on the chin") {whole, small}
+
   Card {orb, drop}
     Title(site.turnTitle.text | "Your turn.") {huge}
     Text("Your first app is five lines, typed by you. Press Run and watch it work.") {gray}

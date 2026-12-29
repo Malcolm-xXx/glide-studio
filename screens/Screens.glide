@@ -1,53 +1,72 @@
--- Lesson 6, Screens: an app is a few screens. → goes to one, [ ] takes something along, and back comes home.
-Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", about: "Give your app more than one screen, and take what someone tapped along to the next one.")
+-- Lesson 6, Screens: make a second page, go to it, come back, and give the app a menu.
+Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", about: "Give your app more than one screen, with a button that goes there, a way back, and a menu.")
   Text("Lesson 6 of 10: Screens") {gray}
   Meter(6, of: 10) {teal}
   Title(site.screensTitle.text | "Move between screens.") {giant}
-  Text(site.screensText.text | "Most apps are a list, and a screen for each thing in it. Tap a snack on the phone: it opens that snack's own screen, and the Back button brings you home.") {gray}
+  Text("Each page of an app is a screen, and each screen is its own file. You'll add a second page to your Water app from lesson 2: a Help page, with a button that opens it. Try it on the phone first.") {gray}
 
   Card {row, clear}
     Card {code}
-      Badge("Snacks.glide") {gray}
-      Text("snacks is Data(\"snacks.json\")")
-      Text("Screen(Snacks)")
-      Text("  Title(\"Snacks\") {huge}")
-      Text("  List(each snack in snacks)")
-      Text("    Card → /snack[snack]")
-      Text("      Text(snack.name) {bold}")
-      Text("      Text(\"$\" snack.price) {gray}")
+      Badge("screens/Home.glide") {gray}
+      Text("Screen(Home)")
+      Text("  Title(\"Water\") {giant}")
+      Text("  Button(\"Help\") → /help")
       Text("")
-      Badge("Snack.glide") {gray}
-      Text("Screen(Snack[snack])")
-      Text("  Button(\"‹ Snacks\") {ghost} → back")
-      Text("  Title(snack.name) {huge}")
-      Text("  Text(\"$\" snack.price \" each\") {gray}")
-      Text("  Button(\"Add to basket\") → Toast(\"In your basket\")")
+      Badge("screens/Help.glide") {gray}
+      Text("Screen(Help)")
+      Text("  Button(\"‹ Back\") {ghost} → back")
+      Text("  Title(\"Help\") {huge}")
+      Text("  Text(\"Keep a glass where you can see it.\")")
     Card {phone}
-      Title("Snacks") {huge} if not chosen
-      List(each s in snacks) if not chosen
-        Card → chosen is s.name
-          Text(s.name) {bold}
-          Text("$" s.price) {gray}
-      List(each s in snacks if s.name is chosen) if chosen
-        Card {clear}
-          Button("‹ Snacks") {ghost} → chosen is ""
-          Title(s.name) {huge}
-          Badge("Healthy") {green} if s.healthy
-          Text("$" s.price " each") {gray}
-          Button("Add to basket") → Toast("In your basket")
-  Text("snacks.json is the file from lesson 5. → /snack goes to the Snack screen, and [snack] takes the one you tapped along with it. The Snack screen names it in its own brackets, Screen(Snack[snack]), and uses it like any value.") {gray}
+      Title("Water") {giant} if not helpOpen
+      Button("Help") → helpOpen is true if not helpOpen
+      Button("‹ Back") {ghost} → helpOpen is false if helpOpen
+      Title("Help") {huge} if helpOpen
+      Text("Keep a glass where you can see it.") if helpOpen
+  Text("→ /help goes to the screen called Help: its name in small letters, with a slash in front. → back comes home.") {gray}
 
-  Title("Getting around") {huge}
+  Title("Add a page to your app") {huge}
+  Text("Your app isn't running? Open the terminal, type cd water, press Enter ↵, type npm run dev, and press Enter ↵ again.") {gray}
+  Card {row, clear}
+    Card
+      Title("1. Make a new file") {normal}
+      Text("In VS Code, look at the list of files on the left. Right-click the screens folder. On a Mac you can also hold ⌃ Ctrl and click it.") {gray}
+      Text("Press New File, type this name, and press Enter ↵:") {gray}
+      Card {code, copy}
+        Text("Help.glide")
+      Text("The name starts with a capital letter, and ends in .glide.") {small, gray}
+    Card
+      Title("2. Write the page") {normal}
+      Text("The new file opens, and it's empty. Paste this in it and save: ⌘ S on a Mac, Ctrl S on Windows.") {gray}
+      Card {code, copy}
+        Badge("screens/Help.glide") {gray}
+        Text("Screen(Help)")
+        Text("  Button(\"‹ Back\") {ghost} → back")
+        Text("  Title(\"Help\") {huge}")
+        Text("  Text(\"Keep a glass where you can see it.\")")
+  Card {row, clear}
+    Card
+      Title("3. Make a way there") {normal}
+      Text("Press Home.glide on the left. Put this line at the very end, under your last Button, and save. Keep the two spaces in front.") {gray}
+      Card {code, copy}
+        Badge("screens/Home.glide") {gray}
+        Text("  Button(\"Help\") {ghost} → /help")
+    Card
+      Title("4. Try it") {normal}
+      Text("Go to your browser and tap Help. Your new page opens. Tap ‹ Back, and you're home.") {gray}
+      Text("Nothing happened? Check that both files are saved. In VS Code, a dot beside a file's name means it isn't saved yet.") {gray}
+  Card {row, clear}
+    Card
+      Title("5. Give your app a menu") {normal}
+      Text("With more than one page, a menu helps. Press app.glide on the left, put this under what's there, and save. Two tabs appear at the bottom of your app.") {gray}
+      Card {code, copy}
+        Badge("app.glide") {gray}
+        Text("Nav(bottom, Home → /, Help → /help)")
+      Text("/ on its own is the first screen. On a wide window the menu stands on the left side.") {small, gray}
+
+  Title("More ways to get around") {huge}
   Text("Tap a card to see the line that does it.") {gray}
   Card {row, clear}
-    Card {flip}
-      Card
-        Title("A bar of screens") {large}
-        Text("The tabs at the bottom of an app.") {gray}
-      Card
-        Card {code}
-          Text("Nav(bottom, Home → /, Saved → /saved, Profile → /profile)")
-        Text("It goes in app.glide. Each word gets its own icon, picked from the word. On a wide screen the bar moves to the left side.") {gray}
     Card {flip}
       Card
         Title("A button in the top bar") {large}
@@ -103,13 +122,15 @@ Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", 
       Title("Every screen has its own address.") {large}
       Text("Look at the address bar as you move around this site: /screens, /learn. Refreshing keeps you where you were, and you can send someone a link straight to a screen.") {gray}
 
+  Practice(practice.screens)
+
   Divider
   Card {row, clear}
-    Button("‹ Back: Real data") {ghost} → /lists
-    Button("Next: Actions") → /actions
+    Button("‹ Back: Actions") {ghost} → /actions
+    Button("Next: Real data") → /lists
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Each Screen goes in its own file in the screens folder, named after it: Screen(Saved) lives in Saved.glide.") {gray}
     Text("→ /saved uses the screen's name in small letters, with a slash in front.") {gray}
-    Text("What you take along in [ ] must be named in the other screen's brackets too: → /snack[snack] and Screen(Snack[snack]).") {gray}
+    Text("A new page stays empty? Look for .glide at the end of its file name, and check that it is inside the screens folder.") {gray}
     Link("Open the cheat sheet", to: "/symbols")
