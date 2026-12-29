@@ -162,6 +162,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
     Card
       Title("3. Sign in, the first time only") {normal}
       Text("Your browser opens a page of the web host you picked.") {gray}
+      Text("No page? Copy the long https:// link in your terminal, and open it in your browser.") {gray}
       Text("Make a free account there, or sign in.") {gray}
       Text("It asks if your computer may send apps to your account. Say yes: press Allow on Cloudflare, or Authorize on Netlify.") {gray}
       Text("Go back to your terminal. Glide does the rest.") {gray}
@@ -176,14 +177,14 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Text("Not sure? Pick Cloudflare: it's free for any app, also one that makes money, and the demo above shows it. The others start the same way: type npx glide publish, then the number you want. That one line is all you need to remember. You can move to another one later, but your app then gets a new address.") {gray}
   Card {row, clear}
     Card
-      Video("shots/computer-netlify.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press Make public on Netlify's page, and anyone can open it.")
+      Video("shots/computer-netlify.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press the share button on Netlify's page, then Public, and anyone can open it.")
     Card
       Title("Netlify: type 2") {normal}
       Text("Free for up to 20 updates a month. After that, your apps there stop opening until the next month.") {gray}
       Text("1. Type 2, then press Enter ↵.")
       Text("2. Sign in, or make a free account.")
       Text("3. Press Authorize.")
-      Text("4. If Glide says it doesn't open for other people yet, open the page it shows you and press Make public.")
+      Text("4. If Glide says it doesn't open for other people yet, open the page it shows you, press the share button at the top (a box with an arrow pointing up), then press Public.")
   Card {row, clear}
     Card
       Video("shots/computer-vercel.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 3 for Vercel, sign in and say yes in the browser. Glide shows your app's address, and the app opens there.")

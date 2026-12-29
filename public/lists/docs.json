@@ -2644,7 +2644,7 @@
       {
         "title": "Sign in, the first time only",
         "points": [
-          "Your browser opens the web host you picked.",
+          "Your browser opens the web host you picked. No page? Copy the long https:// link in your terminal, and open it in your browser.",
           "Make a free account or sign in.",
           "Press Allow on Cloudflare, or Authorize on Netlify.",
           "Go back to your terminal."
@@ -2655,10 +2655,10 @@
         "points": [
           "Type 2, then press Enter ↵.",
           "Sign in, or make a free account, and press Authorize.",
-          "New apps there can start private. If Glide says it doesn't open for other people yet, open the page it shows you and press Make public."
+          "New apps there can start private. If Glide says it doesn't open for other people yet, open the page it shows you, press the share button at the top (a box with an arrow pointing up), then press Public."
         ],
         "demo": "shots/computer-netlify.mp4",
-        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press Make public on Netlify's page, and anyone can open it."
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press the share button on Netlify's page, then Public, and anyone can open it."
       },
       {
         "title": "Picked Vercel?",
