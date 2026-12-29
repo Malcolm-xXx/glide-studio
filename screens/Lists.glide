@@ -194,7 +194,7 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address Â
   Text("In Data( ), a plain word like \"apps\" is a table. A name with a dot or a slash is a file or a web address.") {small, gray}
 
   Title("Pick out what you want") {huge}
-  Text("These work on any list that Data reads. Tap a card to see the line that does it.") {gray}
+  Text("Best first, Only some and Just a few are for tables online. For a file, pick with if, like the snacks above. How many and When it's empty work on every list. Tap a card to see its line.") {gray}
   Card {row, clear}
     Card {flip}
       Card

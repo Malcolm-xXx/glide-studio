@@ -4,6 +4,9 @@
 Screen(DocsSymbols, in: Docs, title: "Every Glide symbol and how to say it out loud · Glide docs", about: "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.")
   DocPage("The symbols", "Get started", "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.")
 
+Screen(DocsPlainWords, in: Docs, title: "Coding words in plain English · Glide docs", about: "File, folder, terminal, value, table: what each word means, in one or two short lines.")
+  DocPage("Plain words", "Get started", "What does a folder, a terminal or a value mean? Every word the lessons use, in one or two short lines. Come back whenever you meet one you don't know.")
+
 Screen(DocsInstall, in: Docs, title: "Install Glide and make your first app · Glide docs", about: "A few short lines make your first app and open it. You need a computer and Node, which is free.")
   DocPage("Install Glide", "Get started", "A few short lines make your first app and open it. You need a computer and Node, which is free.")
 
@@ -121,8 +124,8 @@ Screen(DocsFontsAndMotion, in: Docs, title: "Fonts, glow and motion · Glide doc
 Screen(DocsLightAndDark, in: Docs, title: "Light and dark mode for your app · Glide docs", about: "Your app can be light, dark, or follow the person's phone. One line at the top of app.glide decides, and Glide picks colors that stay easy to read in both.")
   DocPage("Light and dark", "Looks", "Your app can be light, dark, or follow the person's phone. One line at the top of app.glide decides, and Glide picks colors that stay easy to read in both.")
 
-Screen(DocsData, in: Docs, title: "Show data from a file, a table or the web · Glide docs", about: "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.")
-  DocPage("Data()", "Data", "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.")
+Screen(DocsData, in: Docs, title: "Show data from a file, a table or the web · Glide docs", about: "Data reads a list from a file, a table or the web. On a table online, sort:, newest and first: choose the order and how many.")
+  DocPage("Data()", "Data", "Data reads a list from a file, a table or the web. On a table online, sort:, newest and first: choose the order and how many.")
 
 Screen(DocsSaving, in: Docs, title: "Save data online from your app · Glide docs", about: "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.")
   DocPage("Saving", "Data", "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.")

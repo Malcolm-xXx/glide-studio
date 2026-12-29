@@ -20,6 +20,9 @@ Part(DocPage, page, group, sum)
       FolderMap("my-app") if page is "Files and folders"
       List(each d in docs if d.name is page)
         Card {clear}
+          Card {row, amber} if d.later
+            Badge("For later") {amber}
+            Text(d.later)
           -- Some pages have steps before their lines. A replaying demo can sit beside them.
           Title("Do this first") {large} if d.steps.count
           Card {row, clear} if d.steps.count
@@ -29,12 +32,15 @@ Part(DocPage, page, group, sum)
             Card {clear}
               List(each s in d.steps)
                 DocStep(s)
-          Title("Example") {large} if not d.steps.count and not d.typed.count and page is not "The symbols"
+          Title("Example") {large} if d.lines.count and not d.steps.count and not d.typed.count and page is not "The symbols"
           Title("Now put them together") {large} if page is "The symbols"
           Title("Type these") {large} if d.steps.count and d.lines.count
           Card {code, copy} if d.lines.count
             List(each line in d.lines)
               Text(line)
+          Card {row, clear} if d.runs
+            Text("This is a whole app. Copy it, put it in the box in lesson 1, and press Run.") {gray}
+            Link("Open the box", to: "/first")
           -- Lines for the terminal: each has its own box to copy, and says what you will see.
           Title("Type this in the terminal") {large} if d.typed.count
           Text("Copy a line, paste it in the terminal, press Enter ↵, and wait for it to finish.") {gray} if d.typed.count
@@ -62,11 +68,11 @@ Part(DocPage, page, group, sum)
           List(each s in d.after)
             Card {drop}
               Text(s)
-          Title("Words to know") {large} if d.words.count
+          Title("Words to know") {large} if d.words.count and page is not "Plain words"
           Card {drop} if d.words.count
             Card {row, clear}
               Text("Word") {small, bold, gray}
-              Text("What it does") {small, bold, gray}
+              Text("What it means") {small, bold, gray}
             List(each w in d.words)
               Card {row, clear}
                 Text(w.word) {small, bold, teal}

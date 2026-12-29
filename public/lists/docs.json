@@ -8,13 +8,134 @@
       "  Title(app.name | \"No name\") {large}"
     ],
     "prev": "",
-    "next": "Install Glide",
+    "next": "Plain words",
     "words": [],
     "path": "/docs-symbols",
     "after": [
       "A card that looks teal and goes to Detail, taking this app along, only when the app is free.",
       "Moving a line in, with two spaces, means inside. So inside that card: a title with the app's name or, if that is missing, No name, that looks large."
     ],
+    "nextPath": "/docs-plain-words"
+  },
+  {
+    "name": "Plain words",
+    "group": "Get started",
+    "sum": "What does a folder, a terminal or a value mean? Every word the lessons use, in one or two short lines. Come back whenever you meet one you don't know.",
+    "lines": [],
+    "words": [
+      {
+        "word": "App",
+        "means": "Something you open on a phone or computer to do a job, like counting glasses of water."
+      },
+      {
+        "word": "Code",
+        "means": "The lines you write to tell an app what to do. In Glide they are plain English."
+      },
+      {
+        "word": "File",
+        "means": "One saved page of words, or one picture. Home.glide is a file."
+      },
+      {
+        "word": "Folder",
+        "means": "A place on your computer that holds files, like a drawer. Your app is a folder."
+      },
+      {
+        "word": "VS Code",
+        "means": "A free app for writing code. It shows your files on the left, and the one you opened on the right."
+      },
+      {
+        "word": "Terminal",
+        "means": "A window where you type a line and press Enter ↵, and your computer does it. It comes with your computer."
+      },
+      {
+        "word": "Command",
+        "means": "A line you type in the terminal, like npm run dev."
+      },
+      {
+        "word": "Browser",
+        "means": "The app you read websites with, like Chrome or Safari."
+      },
+      {
+        "word": "Screen",
+        "means": "One page of your app."
+      },
+      {
+        "word": "Part",
+        "means": "A piece of a screen: a Title, a Button, a picture. You can also make your own."
+      },
+      {
+        "word": "Value",
+        "means": "A name that holds something, like count is 0. When it changes, everything that shows it changes too."
+      },
+      {
+        "word": "Quotes",
+        "means": "The marks \" \" around words people will read. Without them, Glide looks for a value with that name."
+      },
+      {
+        "word": "Brackets",
+        "means": "( ) hold what a part shows. { } hold how it looks. [ ] take something along to another screen."
+      },
+      {
+        "word": "Indented",
+        "means": "Moved to the right with spaces. A line that is indented belongs to the line above it."
+      },
+      {
+        "word": "List",
+        "means": "Many things of the same kind, one after the other, like notes or songs."
+      },
+      {
+        "word": "Table",
+        "means": "A list kept online, in rows and columns."
+      },
+      {
+        "word": "Row",
+        "means": "One thing in a table, like one note."
+      },
+      {
+        "word": "Column",
+        "means": "One fact about each thing in a table, like its name or its price."
+      },
+      {
+        "word": "id",
+        "means": "A number or word that belongs to one thing only, so the app knows which one you mean."
+      },
+      {
+        "word": "Online",
+        "means": "On the internet, where other people can open it."
+      },
+      {
+        "word": "Address",
+        "means": "What you type or tap to open something online. It starts with https://."
+      },
+      {
+        "word": "Web host",
+        "means": "A company whose computers keep your app online, day and night."
+      },
+      {
+        "word": "Backend",
+        "means": "A computer online that keeps what people save, so it is there on every phone. Many apps never need one."
+      },
+      {
+        "word": "Supabase",
+        "means": "A company that gives you a backend, free to start."
+      },
+      {
+        "word": "Build",
+        "means": "Turning your code into the finished app that phones can open."
+      },
+      {
+        "word": "Install",
+        "means": "Putting an app on a home screen or a computer, so it opens with one tap."
+      },
+      {
+        "word": "Plugin",
+        "means": "Something new for Glide that another person made. One line adds it to your app."
+      }
+    ],
+    "path": "/docs-plain-words",
+    "prev": "The symbols",
+    "prevPath": "/docs-symbols",
+    "next": "Install Glide",
     "nextPath": "/docs-install"
   },
   {
@@ -126,12 +247,13 @@
         "to": "/docs-put-it-online"
       }
     ],
-    "prev": "The symbols",
+    "prev": "Plain words",
     "next": "Run an app",
     "words": [],
     "path": "/docs-install",
-    "prevPath": "/docs-symbols",
-    "nextPath": "/docs-run-an-app"
+    "prevPath": "/docs-plain-words",
+    "nextPath": "/docs-run-an-app",
+    "lines": []
   },
   {
     "name": "Run an app",
@@ -185,7 +307,8 @@
     "words": [],
     "path": "/docs-run-an-app",
     "prevPath": "/docs-install",
-    "nextPath": "/docs-vs-code"
+    "nextPath": "/docs-vs-code",
+    "lines": []
   },
   {
     "name": "Glide in VS Code",
@@ -269,7 +392,8 @@
     "nextPath": "/docs-first-app",
     "firstDemo": "/shots/computer-vscode.mp4",
     "firstDemoAbout": "Finding Glidelang in VS Code, pressing Install, and typing Glide code that shows in colors",
-    "firstDemoNote": "This is a drawing of the steps. On a Mac, File is at the very top of the screen."
+    "firstDemoNote": "This is a drawing of the steps. On a Mac, File is at the very top of the screen.",
+    "runs": true
   },
   {
     "name": "Your first app",
@@ -285,7 +409,8 @@
     "words": [],
     "path": "/docs-first-app",
     "prevPath": "/docs-vs-code",
-    "nextPath": "/docs-files"
+    "nextPath": "/docs-files",
+    "runs": true
   },
   {
     "name": "Files and folders",
@@ -295,7 +420,11 @@
       "name: \"My app\"",
       "theme: dark",
       "",
-      "count is 0"
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add one\") → count is count + 1"
     ],
     "prev": "Your first app",
     "next": "App settings",
@@ -330,7 +459,8 @@
           "Show it, and say what it is: Image(\"cat.png\", about: \"My cat\")"
         ]
       }
-    ]
+    ],
+    "runs": true
   },
   {
     "name": "App settings",
@@ -416,7 +546,8 @@
     ],
     "path": "/docs-app-settings",
     "prevPath": "/docs-files",
-    "nextPath": "/docs-write-with-ai"
+    "nextPath": "/docs-write-with-ai",
+    "runs": true
   },
   {
     "name": "Write Glide with AI",
@@ -491,7 +622,8 @@
     "nextPath": "/docs-values",
     "thenDemo": "shots/computer-ai.mp4",
     "thenDemoAbout": "A replaying demo. Open your app's folder in your AI coding tool, say what you want, read the Glide it writes, type npm run build to look for mistakes, and try the app.",
-    "thenDemoNote": "This is a drawing. Your AI tool looks different, and may write the lines another way."
+    "thenDemoNote": "This is a drawing. Your AI tool looks different, and may write the lines another way.",
+    "lines": []
   },
   {
     "name": "Values that change",
@@ -509,24 +641,34 @@
     "words": [],
     "path": "/docs-values",
     "prevPath": "/docs-write-with-ai",
-    "nextPath": "/docs-if-and-or"
+    "nextPath": "/docs-if-and-or",
+    "runs": true
   },
   {
     "name": "if, and, or",
     "group": "The language",
     "sum": "if at the end of a line shows that part only while it's true. and, or, not and has build the question, and is more than or is less than checks a number.",
     "lines": [
-      "Button(\"Start over\") → count is 0  if not count is 0",
-      "Card if app.name has search",
-      "Card if category is \"All\" or app.category is category",
-      "Text(\"Almost there\") if left is less than 10"
+      "count is 0",
+      "search is \"\"",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add one\") → count is count + 1 if count is less than 10",
+      "  Text(\"Almost there\") if count is more than 7 and count is less than 10",
+      "  Text(\"You did it\") if count is 10",
+      "  Button(\"Start over\") → count is 0 if not count is 0",
+      "  Input(search, hint: \"Type apple or pear\")",
+      "  Text(\"That's a fruit\") if search is \"apple\" or search is \"pear\"",
+      "  Text(\"There's an a in it\") if search has \"a\""
     ],
     "prev": "Values that change",
     "next": "Values that work themselves out",
     "words": [],
     "path": "/docs-if-and-or",
     "prevPath": "/docs-values",
-    "nextPath": "/docs-worked-out-values"
+    "nextPath": "/docs-worked-out-values",
+    "runs": true
   },
   {
     "name": "Values that work themselves out",
@@ -546,7 +688,8 @@
     "words": [],
     "path": "/docs-worked-out-values",
     "prevPath": "/docs-if-and-or",
-    "nextPath": "/docs-remember"
+    "nextPath": "/docs-remember",
+    "runs": true
   },
   {
     "name": "Remember",
@@ -579,7 +722,8 @@
     ],
     "path": "/docs-remember",
     "prevPath": "/docs-worked-out-values",
-    "nextPath": "/docs-keep-list"
+    "nextPath": "/docs-keep-list",
+    "runs": true
   },
   {
     "name": "A list you keep",
@@ -590,7 +734,7 @@
       "note is \"\"",
       "",
       "Screen(Home)",
-      "  Input(\"Write something\", note)",
+      "  Input(note, hint: \"Write something\")",
       "  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"",
       "  List(each n in notes)",
       "    Card {row}",
@@ -617,7 +761,8 @@
     ],
     "path": "/docs-keep-list",
     "prevPath": "/docs-remember",
-    "nextPath": "/docs-find-and-any"
+    "nextPath": "/docs-find-and-any",
+    "runs": true
   },
   {
     "name": "Find and any",
@@ -632,7 +777,7 @@
       "",
       "Screen(Home)",
       "  Title(\"All done!\") if allDone",
-      "  Input(\"What needs doing?\", task)",
+      "  Input(task, hint: \"What needs doing?\")",
       "  Button(\"Add it\") → Add(tasks, text: task, done: false) then: task is \"\" if task is not \"\"",
       "  Button(\"What's next?\") → chosen is Find(each t in tasks if t.done is false)",
       "  Text(\"Next: \" chosen.text) if chosen is not \"\"",
@@ -656,7 +801,9 @@
     ],
     "path": "/docs-find-and-any",
     "prevPath": "/docs-keep-list",
-    "nextPath": "/docs-random"
+    "nextPath": "/docs-random",
+    "later": "You don't need this for your first apps. Come back when you want more.",
+    "runs": true
   },
   {
     "name": "Random",
@@ -687,7 +834,8 @@
     ],
     "path": "/docs-random",
     "prevPath": "/docs-find-and-any",
-    "nextPath": "/docs-every"
+    "nextPath": "/docs-every",
+    "runs": true
   },
   {
     "name": "Every",
@@ -717,7 +865,8 @@
     ],
     "path": "/docs-every",
     "prevPath": "/docs-random",
-    "nextPath": "/docs-screen"
+    "nextPath": "/docs-screen",
+    "runs": true
   },
   {
     "name": "Screen",
@@ -749,16 +898,22 @@
     ],
     "path": "/docs-screen",
     "prevPath": "/docs-every",
-    "nextPath": "/docs-card"
+    "nextPath": "/docs-card",
+    "runs": true
   },
   {
     "name": "Card",
     "group": "Parts",
     "sum": "A Card is a box that holds other parts. Style words change its shape and how its parts sit.",
     "lines": [
-      "Card {row, drop} → /saved",
-      "  Title(\"Saved\")",
-      "  Text(\"3 apps\") {gray}"
+      "Screen(Home)",
+      "  Card {row, drop} → /saved",
+      "    Title(\"Saved\")",
+      "    Text(\"3 apps\") {gray}",
+      "",
+      "Screen(Saved)",
+      "  Button(\"Back\") {ghost} → back",
+      "  Title(\"Saved\") {huge}"
     ],
     "prev": "Screen",
     "next": "Button",
@@ -814,16 +969,21 @@
     ],
     "path": "/docs-card",
     "prevPath": "/docs-screen",
-    "nextPath": "/docs-button"
+    "nextPath": "/docs-button",
+    "runs": true
   },
   {
     "name": "Button",
     "group": "Parts",
     "sum": "A Button shows words and does something when tapped. → after it says what it does.",
     "lines": [
-      "Button(\"Add\") → count is count + 1",
-      "Button(\"More\") {ghost, drop} → Sheet",
-      "  Title(\"More\")"
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add\") → count is count + 1",
+      "  Button(\"More\") {ghost, drop} → Sheet",
+      "    Title(\"More\")"
     ],
     "prev": "Card",
     "next": "Link",
@@ -863,7 +1023,8 @@
     ],
     "path": "/docs-button",
     "prevPath": "/docs-card",
-    "nextPath": "/docs-link"
+    "nextPath": "/docs-link",
+    "runs": true
   },
   {
     "name": "Link",
@@ -896,16 +1057,18 @@
     ],
     "path": "/docs-link",
     "prevPath": "/docs-button",
-    "nextPath": "/docs-text-and-title"
+    "nextPath": "/docs-text-and-title",
+    "runs": true
   },
   {
     "name": "Text and Title",
     "group": "Parts",
     "sum": "Title is for headings and Text for everything else. Size and color words change how they look.",
     "lines": [
-      "Title(\"Today\") {giant}",
-      "Text(\"Six of eight glasses.\") {gray}",
-      "Text(\"Two to go\") {size: 30, teal 70%, center}"
+      "Screen(Home)",
+      "  Title(\"Today\") {giant}",
+      "  Text(\"Six of eight glasses.\") {gray}",
+      "  Text(\"Two to go\") {size: 30, teal 70%, center}"
     ],
     "prev": "Link",
     "next": "Image and Video",
@@ -965,7 +1128,8 @@
     ],
     "path": "/docs-text-and-title",
     "prevPath": "/docs-link",
-    "nextPath": "/docs-image-and-video"
+    "nextPath": "/docs-image-and-video",
+    "runs": true
   },
   {
     "name": "Image and Video",
@@ -1052,18 +1216,31 @@
     ],
     "path": "/docs-small-parts",
     "prevPath": "/docs-image-and-video",
-    "nextPath": "/docs-list"
+    "nextPath": "/docs-list",
+    "runs": true
   },
   {
     "name": "List",
     "group": "Parts",
     "sum": "A List shows each thing in a list the same way, and can keep only some with if.",
     "lines": [
-      "List(each app in apps if app.name has search)",
-      "  Card → /detail[app]",
-      "    Title(app.name)",
-      "  Otherwise",
-      "    Text(\"Nothing matches \" search)"
+      "fruits is empty",
+      "fruit is \"\"",
+      "search is \"\"",
+      "",
+      "Screen(Home)",
+      "  Input(fruit, hint: \"Name a fruit\")",
+      "  Button(\"Add it\") → Add(fruits, name: fruit) then: fruit is \"\" if fruit is not \"\"",
+      "  Input(search, hint: \"Search\")",
+      "  List(each f in fruits if f.name has search)",
+      "    Card → /detail[f]",
+      "      Title(f.name)",
+      "    Otherwise",
+      "      Text(\"Nothing here\")",
+      "",
+      "Screen(Detail[f])",
+      "  Button(\"Back\") {ghost} → back",
+      "  Title(f.name) {huge}"
     ],
     "prev": "Badge, Divider and Loader",
     "next": "Input",
@@ -1079,7 +1256,8 @@
     ],
     "path": "/docs-list",
     "prevPath": "/docs-small-parts",
-    "nextPath": "/docs-input"
+    "nextPath": "/docs-input",
+    "runs": true
   },
   {
     "name": "Input",
@@ -1088,7 +1266,9 @@
     "lines": [
       "search is \"\"",
       "",
-      "Input(search, hint: \"Search apps\") {drop}"
+      "Screen(Home)",
+      "  Input(search, hint: \"Search apps\") {drop}",
+      "  Text(\"You typed \" search) if search is not \"\""
     ],
     "prev": "List",
     "next": "Toggle, Choice and Stars",
@@ -1112,7 +1292,8 @@
     ],
     "path": "/docs-input",
     "prevPath": "/docs-list",
-    "nextPath": "/docs-choices"
+    "nextPath": "/docs-choices",
+    "runs": true
   },
   {
     "name": "Toggle, Choice and Stars",
@@ -1156,7 +1337,8 @@
     ],
     "path": "/docs-choices",
     "prevPath": "/docs-input",
-    "nextPath": "/docs-upload"
+    "nextPath": "/docs-upload",
+    "runs": true
   },
   {
     "name": "Upload",
@@ -1191,7 +1373,8 @@
     ],
     "path": "/docs-upload",
     "prevPath": "/docs-choices",
-    "nextPath": "/docs-meter"
+    "nextPath": "/docs-meter",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Meter",
@@ -1220,7 +1403,8 @@
     ],
     "path": "/docs-meter",
     "prevPath": "/docs-upload",
-    "nextPath": "/docs-steps-and-slides"
+    "nextPath": "/docs-steps-and-slides",
+    "runs": true
   },
   {
     "name": "Steps and Slides",
@@ -1256,16 +1440,22 @@
     ],
     "path": "/docs-steps-and-slides",
     "prevPath": "/docs-meter",
-    "nextPath": "/docs-sheet"
+    "nextPath": "/docs-sheet",
+    "runs": true
   },
   {
     "name": "Sheet",
     "group": "Parts",
     "sum": "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.",
     "lines": [
-      "Button(\"Rate it\") → Sheet {popup}",
-      "  Title(\"How was it?\")",
-      "  Button(\"Next\") {stay} → step is 2"
+      "step is 1",
+      "",
+      "Screen(Home)",
+      "  Button(\"Rate it\") → Sheet {popup}",
+      "    Title(\"How was it?\") if step is 1",
+      "    Button(\"Next\") {stay} → step is 2 if step is 1",
+      "    Title(\"Thank you\") if step is 2",
+      "    Button(\"Done\") → step is 1 if step is 2"
     ],
     "prev": "Steps and Slides",
     "next": "Your own parts",
@@ -1281,7 +1471,8 @@
     ],
     "path": "/docs-sheet",
     "prevPath": "/docs-steps-and-slides",
-    "nextPath": "/docs-your-own-parts"
+    "nextPath": "/docs-your-own-parts",
+    "runs": true
   },
   {
     "name": "Your own parts",
@@ -1311,7 +1502,8 @@
     ],
     "path": "/docs-your-own-parts",
     "prevPath": "/docs-sheet",
-    "nextPath": "/docs-3d"
+    "nextPath": "/docs-3d",
+    "runs": true
   },
   {
     "name": "3D: Model and Scene",
@@ -1348,7 +1540,8 @@
     ],
     "path": "/docs-3d",
     "prevPath": "/docs-your-own-parts",
-    "nextPath": "/docs-run-code"
+    "nextPath": "/docs-run-code",
+    "later": "You don't need this for your first apps. Come back when you want more."
   },
   {
     "name": "Run code in a page",
@@ -1382,17 +1575,21 @@
     ],
     "path": "/docs-run-code",
     "prevPath": "/docs-3d",
-    "nextPath": "/docs-style-words"
+    "nextPath": "/docs-style-words",
+    "later": "You don't need this for your first apps. Come back when you want more.",
+    "runs": true
   },
   {
     "name": "Style words",
     "group": "Looks",
     "sum": "Words in { } say how a part looks. Put several together with commas. A word that needs an answer takes a colon, like size: 30. A word that works alone doesn't: teal, or teal 70% to say how much.",
     "lines": [
-      "Text(\"Hello\") {size: 30, teal 70%, center}",
-      "Title(\"Hi\") {huge, teal}",
-      "Card {row, clear}",
-      "Button(\"Get\") {small, ghost, drop}"
+      "Screen(Home)",
+      "  Text(\"Hello\") {size: 30, teal 70%, center}",
+      "  Title(\"Hi\") {huge, teal}",
+      "  Card {row, clear}",
+      "    Text(\"Glide\")",
+      "    Button(\"Get\") {small, ghost, drop} → Toast(\"Got it\")"
     ],
     "prev": "Run code in a page",
     "next": "Movement",
@@ -1576,7 +1773,8 @@
     ],
     "path": "/docs-style-words",
     "prevPath": "/docs-run-code",
-    "nextPath": "/docs-movement"
+    "nextPath": "/docs-movement",
+    "runs": true
   },
   {
     "name": "Movement",
@@ -1627,7 +1825,8 @@
     ],
     "path": "/docs-movement",
     "prevPath": "/docs-style-words",
-    "nextPath": "/docs-board"
+    "nextPath": "/docs-board",
+    "runs": true
   },
   {
     "name": "Board",
@@ -1653,7 +1852,8 @@
     "words": [],
     "path": "/docs-board",
     "prevPath": "/docs-movement",
-    "nextPath": "/docs-things-that-move"
+    "nextPath": "/docs-things-that-move",
+    "runs": true
   },
   {
     "name": "Things that move",
@@ -1700,17 +1900,19 @@
     "group": "Looks",
     "sum": "Card {story} is a tall glowing story card. Card {orb} adds just the soft glow in its corner.",
     "lines": [
-      "Card {teal, story}",
-      "  Title(\"Built with Glide\")",
-      "Card {purple, orb}",
-      "  Title(app.name)"
+      "Screen(Home)",
+      "  Card {teal, story}",
+      "    Title(\"Built with Glide\")",
+      "  Card {purple, orb}",
+      "    Title(\"Orbit Run\")"
     ],
     "prev": "Things that move",
     "next": "Fonts, glow and motion",
     "words": [],
     "path": "/docs-story-and-orb",
     "prevPath": "/docs-things-that-move",
-    "nextPath": "/docs-fonts-and-motion"
+    "nextPath": "/docs-fonts-and-motion",
+    "runs": true
   },
   {
     "name": "Fonts, glow and motion",
@@ -1719,9 +1921,12 @@
     "lines": [
       "color: blue",
       "layout: narrow",
-      "headings: \"fonts/Display.woff2\"",
       "glow: soft",
-      "motion: lively"
+      "motion: lively",
+      "",
+      "Screen(Home)",
+      "  Title(\"My app\") {huge}",
+      "  Button(\"Tap me\") → Toast(\"Hello\")"
     ],
     "prev": "Story and orb",
     "next": "Light and dark",
@@ -1741,7 +1946,8 @@
     ],
     "path": "/docs-fonts-and-motion",
     "prevPath": "/docs-story-and-orb",
-    "nextPath": "/docs-light-and-dark"
+    "nextPath": "/docs-light-and-dark",
+    "runs": true
   },
   {
     "name": "Light and dark",
@@ -1777,16 +1983,23 @@
     ],
     "path": "/docs-light-and-dark",
     "prevPath": "/docs-fonts-and-motion",
-    "nextPath": "/docs-data"
+    "nextPath": "/docs-data",
+    "runs": true
   },
   {
     "name": "Data()",
     "group": "Data",
-    "sum": "Data reads a list from a file, a table or the web. sort:, newest and first: choose the order and how many.",
+    "sum": "Data reads a list from a file, a table or the web. On a table online, sort:, newest and first: choose the order and how many.",
     "lines": [
-      "apps is Data(\"apps\", sort: rating)",
-      "latest is Data(\"comments\", sort: at, newest, first: 3)",
-      "words is Data(\"site_words\", by: id)"
+      "snacks is Data(\"snacks.json\")",
+      "",
+      "Screen(Home)",
+      "  Title(\"Snacks\") {huge}",
+      "  Text(snacks.count \" snacks\")",
+      "  List(each snack in snacks)",
+      "    Card",
+      "      Text(snack.name)",
+      "      Text(\"$\" snack.price)"
     ],
     "prev": "Light and dark",
     "next": "Saving",
@@ -1822,15 +2035,25 @@
     ],
     "path": "/docs-data",
     "prevPath": "/docs-light-and-dark",
-    "nextPath": "/docs-saving"
+    "nextPath": "/docs-saving",
+    "after": [
+      "This one reads a file called snacks.json in your public folder. Lesson 7 shows how to make it.",
+      "sort:, first:, where:, one and by: are for tables online, like Data(\"apps\", sort: rating, first: 3). For a file, pick with if: List(each snack in snacks if snack.healthy)."
+    ]
   },
   {
     "name": "Saving",
     "group": "Data",
     "sum": "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.",
     "lines": [
-      "Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
-      "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
+      "appName is \"\"",
+      "myName is \"\"",
+      "",
+      "Screen(Home)",
+      "  Input(appName, hint: \"Name of the app\")",
+      "  Button(\"Send\") → Add(\"submissions\", name: appName) then: Toast(\"Sent\")",
+      "  Input(myName, hint: \"Your name\")",
+      "  Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
     ],
     "prev": "Data()",
     "next": "Ask",
@@ -1862,7 +2085,8 @@
     ],
     "path": "/docs-saving",
     "prevPath": "/docs-data",
-    "nextPath": "/docs-ask"
+    "nextPath": "/docs-ask",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Ask",
@@ -1895,7 +2119,8 @@
     ],
     "path": "/docs-ask",
     "prevPath": "/docs-saving",
-    "nextPath": "/docs-choose-backend"
+    "nextPath": "/docs-choose-backend",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Choose a backend",
@@ -2007,7 +2232,8 @@
     "nextPath": "/docs-private-table",
     "firstDemo": "shots/computer-supabase.mp4",
     "firstDemoAbout": "A replaying demo. Make a project at Supabase, press Connect and copy the project's address, open API Keys and copy the publishable key, then put both in app.glide.",
-    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them, and the address and key here are made up."
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them, and the address and key here are made up.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Make a private table",
@@ -2074,7 +2300,8 @@
     "nextPath": "/docs-sign-in",
     "firstDemo": "shots/computer-table.mp4",
     "firstDemoAbout": "A replaying demo. In Supabase, open the SQL Editor. Copy the lines from this page, paste them in and press Run. Then use the table in your app. Two people each see only their own notes.",
-    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them."
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Sign people in",
@@ -2141,7 +2368,8 @@
     "nextPath": "/docs-own-server",
     "firstDemo": "shots/computer-signin.mp4",
     "firstDemoAbout": "A replaying demo. In Supabase, open Authentication, then URL Configuration, and add your app's address. Put the lines in your app, type your email, open the link in the email, and you are signed in.",
-    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them. The email is made up."
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them. The email is made up.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Use your own server",
@@ -2211,7 +2439,9 @@
     "nextPath": "/docs-server-answers",
     "demo": "shots/computer-server.mp4",
     "demoAbout": "A replaying demo. In a second terminal, go into your app's folder, get the practice server and start it. Add its address to app.glide. Ask for a sign-in code in your app, and it shows in the terminal.",
-    "demoNote": "This is a drawing. Your code is a different one each time."
+    "demoNote": "This is a drawing. Your code is a different one each time.",
+    "lines": [],
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "What your server answers",
@@ -2273,7 +2503,8 @@
     ],
     "path": "/docs-server-answers",
     "prevPath": "/docs-own-server",
-    "nextPath": "/docs-server-safety"
+    "nextPath": "/docs-server-safety",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Before others use your server",
@@ -2324,7 +2555,8 @@
     "nextPath": "/docs-add-plugin",
     "firstDemo": "shots/computer-safety.mp4",
     "firstDemoAbout": "A replaying demo. The practice server beside a server for real people: it keeps the rows, emails the codes, lets in only your app, and is online. Then the new address goes in app.glide.",
-    "firstDemoNote": "This is a drawing. The address is made up."
+    "firstDemoNote": "This is a drawing. The address is made up.",
+    "later": "It needs a place online that keeps things, called a backend. Made a few apps first? Then this page is for you."
   },
   {
     "name": "Add a plugin",
@@ -2402,7 +2634,8 @@
     "nextPath": "/docs-make-plugin",
     "demo": "shots/computer-plugin.mp4",
     "demoAbout": "A replaying demo. Type npx glide add listen, copy the three lines it shows into Home.glide, save, press the new button, allow the microphone and speak. The words show up in the app.",
-    "demoNote": "This is a drawing. Your browser's own microphone question looks a little different."
+    "demoNote": "This is a drawing. Your browser's own microphone question looks a little different.",
+    "lines": []
   },
   {
     "name": "Make a plugin",
@@ -2475,7 +2708,9 @@
     "nextPath": "/docs-plugin-settings",
     "demo": "shots/computer-makeplugin.mp4",
     "demoAbout": "A replaying demo. Type npx glide plugin new wave, put the line it shows on a screen, and press the button. Then change the words in wave.js, say what it's for in wave.glide, and check it.",
-    "demoNote": "This is a drawing. The words in the terminal are the real ones."
+    "demoNote": "This is a drawing. The words in the terminal are the real ones.",
+    "lines": [],
+    "later": "You don't need this for your first apps. Come back when you want more."
   },
   {
     "name": "Plugin settings",
@@ -2511,38 +2746,54 @@
     ],
     "path": "/docs-plugin-settings",
     "prevPath": "/docs-make-plugin",
-    "nextPath": "/docs-nav"
+    "nextPath": "/docs-nav",
+    "later": "You don't need this for your first apps. Come back when you want more."
   },
   {
     "name": "Nav",
     "group": "Going places",
     "sum": "Nav is the app's menu: a bar at the bottom of a phone, or at the top of a website.",
     "lines": [
-      "Nav(top, Start → /, Learn → /learn)",
-      "  Button(\"Get started\") → /learn"
+      "Nav(bottom, Home → /, Learn → /learn)",
+      "",
+      "Screen(Home)",
+      "  Title(\"Home\") {huge}",
+      "",
+      "Screen(Learn)",
+      "  Title(\"Learn\") {huge}"
     ],
     "prev": "Plugin settings",
     "next": "Screens and [ ]",
     "words": [],
     "path": "/docs-nav",
     "prevPath": "/docs-plugin-settings",
-    "nextPath": "/docs-open-screen"
+    "nextPath": "/docs-open-screen",
+    "runs": true
   },
   {
     "name": "Screens and [ ]",
     "group": "Going places",
     "sum": "→ /name goes to a screen. [ ] takes something along, and → back comes back.",
     "lines": [
-      "Card → /detail[app]",
-      "Screen(Detail[app])",
-      "  Button(\"‹\") → back"
+      "people is empty",
+      "",
+      "Screen(Home)",
+      "  Button(\"Add Ada\") → Add(people, name: \"Ada\")",
+      "  List(each p in people)",
+      "    Card → /detail[p]",
+      "      Title(p.name)",
+      "",
+      "Screen(Detail[p])",
+      "  Button(\"‹ Back\") {ghost} → back",
+      "  Title(p.name) {huge}"
     ],
     "prev": "Nav",
     "next": "What → can do",
     "words": [],
     "path": "/docs-open-screen",
     "prevPath": "/docs-nav",
-    "nextPath": "/docs-actions"
+    "nextPath": "/docs-actions",
+    "runs": true
   },
   {
     "name": "What → can do",
@@ -2625,22 +2876,25 @@
     ],
     "path": "/docs-actions",
     "prevPath": "/docs-open-screen",
-    "nextPath": "/docs-notify"
+    "nextPath": "/docs-notify",
+    "runs": true
   },
   {
     "name": "Toast and Notify",
     "group": "Actions and publishing",
     "sum": "Toast shows a short message on the screen. Notify sends one to the phone, now or later.",
     "lines": [
-      "Button(\"Save\") → Toast(\"Saved\")",
-      "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
+      "Screen(Home)",
+      "  Button(\"Save\") → Toast(\"Saved\")",
+      "  Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
     ],
     "prev": "What → can do",
     "next": "When something is wrong",
     "words": [],
     "path": "/docs-notify",
     "prevPath": "/docs-actions",
-    "nextPath": "/docs-mistakes"
+    "nextPath": "/docs-mistakes",
+    "runs": true
   },
   {
     "name": "When something is wrong",
@@ -2843,7 +3097,8 @@
     "next": "Put it in Drop",
     "path": "/docs-put-it-online",
     "prevPath": "/docs-mistakes",
-    "nextPath": "/docs-put-it-in-drop"
+    "nextPath": "/docs-put-it-in-drop",
+    "lines": []
   },
   {
     "name": "Put it in Drop",
@@ -2907,6 +3162,7 @@
     "prevPath": "/docs-put-it-online",
     "demo": "shots/computer-publish.mp4",
     "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
-    "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app."
+    "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app.",
+    "lines": []
   }
 ]
