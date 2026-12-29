@@ -169,31 +169,46 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Text("Cloudflare's own page looks different from this drawing. It may say Wrangler, which is the name of Cloudflare's tool that sends your app.") {small, gray}
 
   Title("Which web host should I pick?") {large}
-  Text("Pick from the list, or type its own line below to skip the list. You can move to another one later, but your app then gets a new address.") {gray}
+  Text("Not sure? Pick Cloudflare: it's free for any app, also one that makes money, and the demo above shows it. Here are the other three. You can move to another one later, but your app then gets a new address.") {gray}
   Card {row, clear}
     Card
-      Title("Cloudflare") {normal}
-      Card {code, copy}
-        Text("npx glide publish --to=cloudflare")
-      Text("Free for any app, also one that makes money. Pick this one if you're not sure.") {gray}
+      Video("shots/computer-netlify.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press Make public on Netlify's page, and anyone can open it.")
     Card
-      Title("Netlify") {normal}
+      Title("Netlify: type 2") {normal}
+      Text("Free for up to 20 updates a month. After that, your apps there stop opening until the next month.") {gray}
+      Text("1. Type 2, then press Enter ↵.")
+      Text("2. Sign in, or make a free account.")
+      Text("3. Press Authorize.")
+      Text("4. If Glide says it doesn't open for other people yet, open the page it shows you and press Make public.")
+      Text("Want to skip the list? Type this:") {small, gray}
       Card {code, copy}
         Text("npx glide publish --to=netlify")
-      Text("Free for up to 20 updates a month. After that, your apps there stop opening until the next month. If only you can open your app, Glide shows you where to press Make public.") {gray}
+  Card {row, clear}
     Card
-      Title("Vercel") {normal}
+      Video("shots/computer-vercel.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 3 for Vercel, sign in and say yes in the browser. Glide shows your app's address, and the app opens there.")
+    Card
+      Title("Vercel: type 3") {normal}
+      Text("Free for personal apps. If your app makes money, Vercel wants you on a paid plan.") {gray}
+      Text("1. Type 3, then press Enter ↵.")
+      Text("2. Pick how you want to sign in.")
+      Text("3. Sign in, or make a free account, and say yes when it asks.")
+      Text("Want to skip the list? Type this:") {small, gray}
       Card {code, copy}
         Text("npx glide publish --to=vercel")
-      Text("Free for personal apps. If your app makes money, Vercel wants you on a paid plan.") {gray}
-  Card
-    Title("Do it myself, on any other web host") {normal}
-    Card {code, copy}
-      Text("npx glide publish --to=me")
-    Text("Glide puts your finished app in the folder dist. Then you do the rest:") {gray}
-    Text("Sign in to your web host and find where it keeps your files. It may say File Manager, public_html or Upload.")
-    Text("Put everything inside dist there, not the folder itself.")
-    Text("Open your address. It must start with https://, or phones can't install your app.")
+  Card {row, clear}
+    Card
+      Video("shots/computer-byhand.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 4 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https.")
+    Card
+      Title("Do it myself: type 4") {normal}
+      Text("For any other web host. Glide makes the files, and you put them there.") {gray}
+      Text("1. Type 4, then press Enter ↵. Your finished app is in the folder dist.")
+      Text("2. Sign in to your web host and find where it keeps your files. It may say File Manager, public_html or Upload.")
+      Text("3. Put everything inside dist there, not the folder itself.")
+      Text("4. Open your address. It must start with https://, or phones can't install your app.")
+      Text("Want to skip the list? Type this:") {small, gray}
+      Card {code, copy}
+        Text("npx glide publish --to=me")
+  Text("The browser parts are drawings. Each web host's own pages look different, and their buttons may use other words.") {small, gray}
 
   Title("Now install it on your phone") {large}
   Text("Type that address in your phone's browser: Chrome on Android, Safari on iPhone. This is what you'll see.") {gray}

@@ -2650,6 +2650,37 @@
         ]
       },
       {
+        "title": "Picked Netlify?",
+        "points": [
+          "Type 2, then press Enter ↵.",
+          "Sign in, or make a free account, and press Authorize.",
+          "New apps there can start private. If Glide says it doesn't open for other people yet, open the page it shows you and press Make public."
+        ],
+        "demo": "shots/computer-netlify.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press Make public on Netlify's page, and anyone can open it."
+      },
+      {
+        "title": "Picked Vercel?",
+        "points": [
+          "Type 3, then press Enter ↵.",
+          "Pick how you want to sign in.",
+          "Sign in, or make a free account, and say yes when it asks."
+        ],
+        "demo": "shots/computer-vercel.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 3 for Vercel, sign in and say yes in the browser. Glide shows your app's address, and the app opens there."
+      },
+      {
+        "title": "Picked Do it myself?",
+        "points": [
+          "Glide puts your finished app in the folder dist. To skip the list, type npx glide publish --to=me.",
+          "Sign in to your web host, and find where it keeps your files. It may say File Manager, public_html or Upload.",
+          "Put everything inside dist there, not the folder itself. index.html goes at the top.",
+          "Open your address. It must start with https://, or phones can't install your app."
+        ],
+        "demo": "shots/computer-byhand.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 4 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https."
+      },
+      {
         "title": "Get your address",
         "says": "It looks like https://water-14s.pages.dev. A brand new one can take a minute to open."
       },
@@ -2676,19 +2707,6 @@
           "Glide tells you what to press and what to type.",
           "Type the line again to check it."
         ]
-      },
-      {
-        "title": "Do it yourself, on any web host",
-        "points": [
-          "Type npx glide publish --to=me. Glide puts your finished app in the folder dist.",
-          "Sign in to your web host, and find where it keeps your files. It may say File Manager, public_html or Upload.",
-          "Put everything inside dist there, not the folder itself. index.html goes at the top.",
-          "Open your address. It must start with https://, or phones can't install your app."
-        ]
-      },
-      {
-        "title": "On Netlify, can nobody else open it?",
-        "says": "New apps there can start private. Glide shows you a page to open. Press Make public on it."
       },
       {
         "title": "Want to move to another one?",

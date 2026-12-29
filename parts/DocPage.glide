@@ -81,10 +81,20 @@ Part(DocPage, page, group, sum)
               Link(d.next, to: d.nextPath)
 
 -- One step to follow: what to do, in short lines, with a button to press when it leads somewhere.
+-- A step with its own demo shows it at the side.
 Part(DocStep, s)
-  Card
+  Card if not s.demo
     Text(s.title) {bold}
     Text(s.says) {gray} if s.says
     List(each line in s.points)
       Text(line)
     Link(s.link, to: s.to) if s.link
+  Card {row, clear} if s.demo
+    Card
+      Video(s.demo, about: s.demoAbout)
+    Card
+      Text(s.title) {bold}
+      Text(s.says) {gray} if s.says
+      List(each line in s.points)
+        Text(line)
+      Link(s.link, to: s.to) if s.link
