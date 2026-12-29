@@ -72,6 +72,9 @@ diaryHome is "Supabase"
 tryNotes is empty
 tryWords is ""
 
+-- Learn: which screen the little "An app is screens" card is on.
+learnScreen is "Home"
+
 -- Looks like English: its three apps (in a file), the one picked, and the code being changed.
 englishApps is Data("lists/like-english.json")
 englishPick is "Water counter"
