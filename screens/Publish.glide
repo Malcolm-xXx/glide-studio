@@ -15,9 +15,9 @@ Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide
     Card
       Badge("2") {teal}
       Title("Put it online.") {large}
-      Text("The dist folder is just files, so any web host can serve it, many of them free. Drag the folder in, and you get an address that starts with https://.") {gray}
+      Text("One more command puts it online for free and shows you its address. The first time, your browser opens so you can make a free account.") {gray}
       Card {code}
-        Text("https://my-water.netlify.app")
+        Text("npx glide publish")
   Card {row, clear}
     Card {clear}
       Badge("3") {teal}
@@ -105,7 +105,7 @@ Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("Type npm run build in your app's folder, the one with app.glide in it.") {gray}
-    Text("Drop needs an address that starts with https://. Most web hosts give you one by themselves.") {gray}
-    Text("Put a new version online any time. If your web host is slow to switch, your app tries again and opens by itself.") {gray}
+    Text("Drop needs an address that starts with https://. npx glide publish gives you one.") {gray}
+    Text("Changed your app? Type npx glide publish again. The address stays the same.") {gray}
     Text("Flash tells you if your icon is missing, not square, or too small, before you send it.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

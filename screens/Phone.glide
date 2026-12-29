@@ -29,7 +29,12 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Text("Makes the finished app: tiny, with its icon, and everything a phone needs to install it and run it offline. You don't set any of that up.") {gray}
 
   Title("4. Put it online, then install it") {huge}
-  Text("Upload the finished folder to any website host. Many are free. Then open its address on your phone.") {gray}
+  Card {row, clear}
+    Card {code}
+      Text("npx glide publish")
+    Card {clear}
+      Text("Puts your app online for free and shows you its address. The first time, your browser opens: make a free account or sign in, then press Allow.") {gray}
+  Text("Now open that address on your phone and install it. This is what you'll see.") {gray}
   Card {row, clear}
     Card
       Title("On Android") {normal}
@@ -41,10 +46,13 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Text("Tap Share, then Add to Home Screen. Your app shows these two steps by itself.") {gray}
 
   Card {row, clear}
-    Card {code}
-      Text("npx glide publish")
-    Card {clear}
-      Text("Tells you the three steps to put your app in Drop, the store for Glide apps. Lesson 10 walks you through them.") {gray}
+    Card
+      Title("Changed something?") {normal}
+      Text("Type npx glide publish again. The address stays the same, and phones get the new version by themselves.") {gray}
+    Card
+      Title("Have your own domain?") {normal}
+      Text("Glide tells you what to press and what to type, then checks it for you.") {gray}
+      Link("Use your own domain", to: "/docs-put-it-online")
 
   Title("Now try it with no signal.") {huge}
   Card {row, clear}

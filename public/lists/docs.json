@@ -2115,7 +2115,7 @@
       "Line 9: Sizes don't use px. Write {24} or {large}."
     ],
     "prev": "Toast and Notify",
-    "next": "Put it in Drop",
+    "next": "Put it online",
     "words": [
       {
         "word": "Line 4",
@@ -2140,6 +2140,49 @@
     ],
     "path": "/docs-mistakes",
     "prevPath": "/docs-notify",
+    "nextPath": "/docs-put-it-online"
+  },
+  {
+    "name": "Put it online",
+    "group": "Actions and publishing",
+    "sum": "One line puts your app online for free and gives you its address. Type the same line again whenever you change your app.",
+    "steps": [
+      "Install Node 22.19 or newer. It's free from nodejs.org.",
+      "Open your terminal in your app's folder, the one with app.glide in it."
+    ],
+    "lines": [
+      "npx glide publish"
+    ],
+    "after": [
+      "The first time, press Enter to go ahead. Your browser opens Cloudflare: make a free account or sign in, then press Allow.",
+      "Glide shows your app's address. Open it on your phone and install it.",
+      "Changed your app? Type npx glide publish again. The address stays the same.",
+      "Keep the file publish.json. It remembers your app's address.",
+      "Have your own domain? Type npx glide publish --domain=www.mywater.com with your own name in it. Glide tells you what to press and what to type. Type the line again to check it.",
+      "Want another web host? Type npm run build, then put the files from the dist folder there."
+    ],
+    "words": [
+      {
+        "word": "Cloudflare",
+        "means": "The company that keeps your app online. Its free plan is enough for most apps"
+      },
+      {
+        "word": "Address",
+        "means": "What people type or tap to open your app. It starts with https://"
+      },
+      {
+        "word": "Domain",
+        "means": "An address of your own, like mywater.com. You buy it from a domain shop, usually for a year at a time"
+      },
+      {
+        "word": "DNS",
+        "means": "The settings, at the shop where you bought your domain, that say where it leads"
+      }
+    ],
+    "prev": "When something is wrong",
+    "next": "Put it in Drop",
+    "path": "/docs-put-it-online",
+    "prevPath": "/docs-mistakes",
     "nextPath": "/docs-put-it-in-drop"
   },
   {
@@ -2149,10 +2192,10 @@
     "lines": [
       "npm run build"
     ],
-    "prev": "When something is wrong",
+    "prev": "Put it online",
     "next": "",
     "words": [],
     "path": "/docs-put-it-in-drop",
-    "prevPath": "/docs-mistakes"
+    "prevPath": "/docs-put-it-online"
   }
 ]

@@ -175,5 +175,8 @@ Screen(DocsNotify, in: Docs, title: "Send a message or phone notification · Gli
 Screen(DocsMistakes, in: Docs, title: "When something is wrong: how to read Glide's messages · Glide docs", about: "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.")
   DocPage("When something is wrong", "Actions and publishing", "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.")
 
+Screen(DocsPutItOnline, in: Docs, title: "Put your app online for free · Glide docs", about: "One line puts your app online for free and gives you its address. Type the same line again whenever you change your app.")
+  DocPage("Put it online", "Actions and publishing", "One line puts your app online for free and gives you its address. Type the same line again whenever you change your app.")
+
 Screen(DocsPutItInDrop, in: Docs, title: "Put your app in Drop · Glide docs", about: "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.")
   DocPage("Put it in Drop", "Actions and publishing", "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.")
