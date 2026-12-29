@@ -2275,6 +2275,10 @@
         "says": "Write diary is Data(\"diary\") in your app."
       },
       {
+        "title": "Check it's really private",
+        "says": "In your Supabase project, open Security Advisor. It looks for tables that strangers can open. If it shows an error with your table's name, fix it before you share your app."
+      },
+      {
         "title": "Want another table?",
         "says": "Change diary to its name, and text to what you keep in it. Leave the rest."
       }
