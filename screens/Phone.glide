@@ -155,12 +155,16 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
           Text("1. Cloudflare")
           Text("2. Netlify")
           Text("3. Vercel")
-          Text("4. Do it myself")
+          Text("4. GitHub")
+          Text("5. Do it myself")
         Text("Not sure? Press Enter ↵. That picks Cloudflare, like in the demo.") {gray}
   Card {row, clear}
     Card
       Title("3. Sign in, the first time only") {normal}
-      Text("Your browser opens the web host you picked. Make a free account or sign in, then say yes when it asks: the button says Allow on Cloudflare and Authorize on Netlify. Then go back to your terminal.") {gray}
+      Text("Your browser opens a page of the web host you picked.") {gray}
+      Text("Make a free account there, or sign in.") {gray}
+      Text("It asks if your computer may send apps to your account. Say yes: press Allow on Cloudflare, or Authorize on Netlify.") {gray}
+      Text("Go back to your terminal. Glide does the rest.") {gray}
     Card
       Title("4. Get your address") {normal}
       Card {code}
@@ -169,7 +173,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Text("Cloudflare's own page looks different from this drawing. It may say Wrangler, which is the name of Cloudflare's tool that sends your app.") {small, gray}
 
   Title("Which web host should I pick?") {large}
-  Text("Not sure? Pick Cloudflare: it's free for any app, also one that makes money, and the demo above shows it. The other three start the same way: type npx glide publish, then the number you want. That one line is all you need to remember. You can move to another one later, but your app then gets a new address.") {gray}
+  Text("Not sure? Pick Cloudflare: it's free for any app, also one that makes money, and the demo above shows it. The others start the same way: type npx glide publish, then the number you want. That one line is all you need to remember. You can move to another one later, but your app then gets a new address.") {gray}
   Card {row, clear}
     Card
       Video("shots/computer-netlify.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press Make public on Netlify's page, and anyone can open it.")
@@ -191,11 +195,26 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Text("3. Sign in, or make a free account, and say yes when it asks.")
   Card {row, clear}
     Card
-      Video("shots/computer-byhand.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 4 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https.")
+      Video("shots/computer-github.mp4", about: "A replaying demo of a computer. Type npx glide publish, then 4 for GitHub. In GitHub Desktop, choose your app's folder, press create a repository, then Publish repository with Keep this code private switched off. On GitHub, pick GitHub Actions under Source, then press Run workflow. Glide shows your app's address, and the app opens there.")
     Card
-      Title("Do it myself: type 4") {normal}
+      Title("GitHub: type 4") {normal}
+      Text("Free for personal apps, not for shops or a business. GitHub also keeps your code, and everyone can read it there. So never write a password or a secret key in your app.") {gray}
+      Text("1. Type 4, then press Enter ↵.")
+      Text("2. Get GitHub Desktop, a free app, from desktop.github.com. Open it and sign in, or make a free account.")
+      Text("3. Press File, then Add Local Repository, and choose your app's folder. Press create a repository, then Create Repository. A repository is GitHub's word for a project.")
+      Text("4. Press Publish repository. Take the tick off Keep this code private, then press Publish Repository.")
+      Text("5. Go back to your terminal and press Enter ↵. Glide shows two addresses.")
+      Text("6. Open the first one. Under Source, pick GitHub Actions.")
+      Text("7. Open the second one. Press Run workflow, then the green Run workflow.")
+      Text("8. Go back to your terminal and press Enter ↵. Your address shows in a minute or two.")
+      Text("Changed something? In GitHub Desktop, type a few words in the Summary box, press Commit, then Push origin. Your app updates by itself.") {gray}
+  Card {row, clear}
+    Card
+      Video("shots/computer-byhand.mp4", about: "A replaying demo of a computer. Type npx glide publish, type 5 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https.")
+    Card
+      Title("Do it myself: type 5") {normal}
       Text("For any other web host. Glide makes the files, and you put them there.") {gray}
-      Text("1. Type 4, then press Enter ↵. Your finished app is in the folder dist.")
+      Text("1. Type 5, then press Enter ↵. Your finished app is in the folder dist.")
       Text("2. Sign in to your web host and find where it keeps your files. It may say File Manager, public_html or Upload.")
       Text("3. Put everything inside dist there, not the folder itself.")
       Text("4. Open your address. It must start with https://, or phones can't install your app.")
@@ -217,7 +236,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Card {row, clear}
     Card
       Title("Changed something?") {normal}
-      Text("Type npx glide publish again. The address stays the same, and phones get the new version by themselves.") {gray}
+      Text("Type npx glide publish again. On GitHub, send the change with GitHub Desktop instead. The address stays the same, and phones get the new version by themselves.") {gray}
     Card
       Title("Have your own domain?") {normal}
       Text("Glide tells you what to press and what to type, then checks it for you.") {gray}

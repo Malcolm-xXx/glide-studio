@@ -2637,7 +2637,8 @@
           "1. Cloudflare: free for any app. Pick this one if you're not sure.",
           "2. Netlify: free for up to 20 updates a month. After that, your apps there stop opening until the next month.",
           "3. Vercel: free for personal apps that don't make money.",
-          "4. Do it myself: Glide makes the files, and you put them on any web host."
+          "4. GitHub: free for personal apps. Everyone can read your app's code there.",
+          "5. Do it myself: Glide makes the files, and you put them on any web host."
         ]
       },
       {
@@ -2670,6 +2671,23 @@
         "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 3 for Vercel, sign in and say yes in the browser. Glide shows your app's address, and the app opens there."
       },
       {
+        "title": "Picked GitHub?",
+        "points": [
+          "Type 4, then press Enter ↵.",
+          "Get GitHub Desktop, a free app, from desktop.github.com. Open it and sign in, or make a free account.",
+          "Press File, then Add Local Repository, and choose your app's folder. Press create a repository, then Create Repository.",
+          "Press Publish repository. Take the tick off Keep this code private, then press Publish Repository.",
+          "Go back to your terminal and press Enter ↵. Glide shows two addresses.",
+          "Open the first one. Under Source, pick GitHub Actions.",
+          "Open the second one. Press Run workflow, then the green Run workflow.",
+          "Go back to your terminal and press Enter ↵. Your address shows in a minute or two.",
+          "Changed something? In GitHub Desktop, type a few words in the Summary box, press Commit, then Push origin. Your app updates by itself."
+        ],
+        "demo": "shots/computer-github.mp4",
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, then 4 for GitHub. In GitHub Desktop, choose your app's folder, press create a repository, then Publish repository with Keep this code private switched off. On GitHub, pick GitHub Actions under Source, then press Run workflow. Glide shows your app's address, and the app opens there.",
+        "says": "Free for personal apps, not for shops or a business. GitHub also keeps your code, and everyone can read it there, so never write a password or a secret key in your app."
+      },
+      {
         "title": "Picked Do it myself?",
         "points": [
           "Glide puts your finished app in the folder dist. To skip the list, type npx glide publish me.",
@@ -2678,7 +2696,7 @@
           "Open your address. It must start with https://, or phones can't install your app."
         ],
         "demo": "shots/computer-byhand.mp4",
-        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 4 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https."
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 5 for Do it myself. Everything inside the dist folder is copied to the File Manager of a web host, and the app opens at an address that starts with https."
       },
       {
         "title": "Get your address",
@@ -2694,7 +2712,7 @@
       },
       {
         "title": "Changed your app?",
-        "says": "Type npx glide publish again. The address stays the same. Keep the file publish.json: it remembers your address."
+        "says": "Type npx glide publish again. On GitHub, send the change with GitHub Desktop instead. The address stays the same. Keep the file publish.json: it remembers your address."
       },
       {
         "title": "See a red ✗ instead?",
@@ -2710,13 +2728,13 @@
       },
       {
         "title": "Want to move to another one?",
-        "says": "Type npx glide publish netlify, or cloudflare, or vercel. Your app gets a new address. The old one stays online until you delete it there."
+        "says": "Type npx glide publish netlify, or cloudflare, vercel or github. Your app gets a new address. The old one stays online until you delete it there."
       }
     ],
     "words": [
       {
         "word": "Web host",
-        "means": "A company whose computers keep your app online, day and night. Cloudflare, Netlify and Vercel are three"
+        "means": "A company whose computers keep your app online, day and night. Cloudflare, Netlify, Vercel and GitHub are four"
       },
       {
         "word": "Address",
@@ -2729,6 +2747,10 @@
       {
         "word": "DNS",
         "means": "The settings, at the shop where you bought your domain, that say where it leads"
+      },
+      {
+        "word": "Repository",
+        "means": "GitHub's word for a project: your app's folder, with a memory of every change you sent."
       }
     ],
     "prev": "When something is wrong",
