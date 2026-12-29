@@ -488,7 +488,10 @@
     ],
     "path": "/docs-write-with-ai",
     "prevPath": "/docs-app-settings",
-    "nextPath": "/docs-values"
+    "nextPath": "/docs-values",
+    "thenDemo": "shots/computer-ai.mp4",
+    "thenDemoAbout": "A replaying demo. Open your app's folder in your AI coding tool, say what you want, read the Glide it writes, type npm run build to look for mistakes, and try the app.",
+    "thenDemoNote": "This is a drawing. Your AI tool looks different, and may write the lines another way."
   },
   {
     "name": "Values that change",
@@ -1982,7 +1985,10 @@
     ],
     "path": "/docs-private-table",
     "prevPath": "/docs-supabase",
-    "nextPath": "/docs-sign-in"
+    "nextPath": "/docs-sign-in",
+    "firstDemo": "shots/computer-table.mp4",
+    "firstDemoAbout": "A replaying demo. In Supabase, open the SQL Editor. Copy the lines from this page, paste them in and press Run. Then use the table in your app. Two people each see only their own notes.",
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them."
   },
   {
     "name": "Sign people in",
@@ -2046,7 +2052,10 @@
     ],
     "path": "/docs-sign-in",
     "prevPath": "/docs-private-table",
-    "nextPath": "/docs-own-server"
+    "nextPath": "/docs-own-server",
+    "firstDemo": "shots/computer-signin.mp4",
+    "firstDemoAbout": "A replaying demo. In Supabase, open Authentication, then URL Configuration, and add your app's address. Put the lines in your app, type your email, open the link in the email, and you are signed in.",
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them. The email is made up."
   },
   {
     "name": "Use your own server",
@@ -2113,7 +2122,10 @@
     ],
     "path": "/docs-own-server",
     "prevPath": "/docs-sign-in",
-    "nextPath": "/docs-server-answers"
+    "nextPath": "/docs-server-answers",
+    "demo": "shots/computer-server.mp4",
+    "demoAbout": "A replaying demo. In a second terminal, go into your app's folder, get the practice server and start it. Add its address to app.glide. Ask for a sign-in code in your app, and it shows in the terminal.",
+    "demoNote": "This is a drawing. Your code is a different one each time."
   },
   {
     "name": "What your server answers",
@@ -2223,7 +2235,10 @@
     "words": [],
     "path": "/docs-server-safety",
     "prevPath": "/docs-server-answers",
-    "nextPath": "/docs-add-plugin"
+    "nextPath": "/docs-add-plugin",
+    "firstDemo": "shots/computer-safety.mp4",
+    "firstDemoAbout": "A replaying demo. The practice server beside a server for real people: it keeps the rows, emails the codes, lets in only your app, and is online. Then the new address goes in app.glide.",
+    "firstDemoNote": "This is a drawing. The address is made up."
   },
   {
     "name": "Add a plugin",
@@ -2371,7 +2386,10 @@
     ],
     "path": "/docs-make-plugin",
     "prevPath": "/docs-add-plugin",
-    "nextPath": "/docs-plugin-settings"
+    "nextPath": "/docs-plugin-settings",
+    "demo": "shots/computer-makeplugin.mp4",
+    "demoAbout": "A replaying demo. Type npx glide plugin new wave, put the line it shows on a screen, and press the button. Then change the words in wave.js, say what it's for in wave.glide, and check it.",
+    "demoNote": "This is a drawing. The words in the terminal are the real ones."
   },
   {
     "name": "Plugin settings",
