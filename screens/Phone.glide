@@ -70,6 +70,10 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Text("added 18 packages")
     Text("See lines that start with npm warn? You can skip them.") {gray}
 
+  Title("What's in your folder") {large}
+  Text("You didn't have to make any of these. Glide made them when you typed npm create glide water. They look like this in VS Code, a free app for writing code. Later you also see dist, your finished app, and package-lock.json, which you leave alone.") {gray}
+  FolderMap("water")
+
   Title("2. Watch it as you work") {huge}
   Text("Now you see your app in the browser, and it changes every time you save.") {gray}
   Card {row, clear}
@@ -86,12 +90,12 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
         Text("Only your computer can open this address. Leave the terminal open while you work.") {gray}
       Card
         Title("2. Open your code") {normal}
-        Text("Get VS Code, a free app for writing code. In it, press File, then Open Folder, and pick water. It's in your own folder, the one with your name. Then open screens, and Home.glide.") {gray}
+        Text("Get VS Code, a free app for writing code. In it, press File, then Open Folder, and pick water. It's in your own folder, the one with your name. On the left you see your files. Press screens, then Home.glide.") {gray}
         Link("Set up VS Code for Glide", to: "/docs-vs-code")
   Card {row, clear}
     Card
       Title("3. Paste the Water code") {normal}
-      Text("Copy this, then put it in place of everything in Home.glide. On a Mac, hold ⌘ and press A to pick it all, V to paste, then S to save. On Windows, hold Ctrl instead of ⌘.") {gray}
+      Text("Home.glide is already there, in the screens folder. Glide made it, with the Hello! page inside. Copy this, then put it in place of everything in that file. On a Mac, hold ⌘ and press A to pick it all, V to paste, then S to save. On Windows, hold Ctrl instead of ⌘.") {gray}
       Card {code, copy}
         Text("remember glasses is 0 each day")
         Text("")
@@ -103,7 +107,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Text("Look at your browser: it's Water now. The app you made in lesson 1 works here too.") {gray}
     Card
       Title("4. Give it its name") {normal}
-      Text("Open app.glide, paste this over everything in it, and save.") {gray}
+      Text("app.glide is already there too. It isn't inside screens: look lower down in the list on the left. Press it, paste this over everything in it, and save.") {gray}
       Card {code, copy}
         Text("name: \"Water\"")
         Text("theme: dark")

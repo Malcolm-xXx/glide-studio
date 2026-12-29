@@ -290,7 +290,7 @@
   {
     "name": "Files and folders",
     "group": "Get started",
-    "sum": "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.",
+    "sum": "Glide makes your app's folder and the files in it, so you never start from nothing. app.glide is about the whole app, and each page has its own file in the screens folder.",
     "lines": [
       "name: \"My app\"",
       "theme: dark",
@@ -302,7 +302,35 @@
     "words": [],
     "path": "/docs-files",
     "prevPath": "/docs-first-app",
-    "nextPath": "/docs-app-settings"
+    "nextPath": "/docs-app-settings",
+    "then": [
+      {
+        "title": "Open your files",
+        "points": [
+          "Open VS Code.",
+          "Press File, then Open Folder, and pick your app's folder.",
+          "Press a file's name on the left to open it."
+        ],
+        "link": "Set up VS Code for Glide",
+        "to": "/docs-vs-code"
+      },
+      {
+        "title": "Add a page",
+        "points": [
+          "Press the screens folder, then the New File button above the list.",
+          "Name it with a capital letter and .glide at the end, like Things.glide.",
+          "Start it with Screen(Things).",
+          "Go to it from another page with Button(\"See my things\") → /things"
+        ]
+      },
+      {
+        "title": "Add a picture",
+        "points": [
+          "Drag the picture into the public folder.",
+          "Show it, and say what it is: Image(\"cat.png\", about: \"My cat\")"
+        ]
+      }
+    ]
   },
   {
     "name": "App settings",
@@ -1828,7 +1856,8 @@
         "title": "Make a project",
         "points": [
           "Make a free account at Supabase.",
-          "Make a new project. Any name works. The free plan allows two at a time."
+          "Press New project. Any name works. The free plan allows two at a time.",
+          "It asks for a database password. Press Generate a password, and keep it somewhere safe. Your app doesn't need it."
         ],
         "link": "Open Supabase",
         "to": "https://supabase.com"
@@ -1836,16 +1865,20 @@
       {
         "title": "Copy its address",
         "points": [
-          "Open Project Settings, then Data API.",
-          "Copy the address under API URL. Keep it just as it is."
-        ]
+          "Open your project, and press Connect at the top.",
+          "Copy the project URL. It starts with https:// and ends with supabase.co"
+        ],
+        "link": "Open Connect",
+        "to": "https://supabase.com/dashboard/project/_?showConnect=true"
       },
       {
         "title": "Copy its key",
         "points": [
-          "Open API Keys, next to it.",
-          "Copy the publishable key. It starts with sb_publishable_."
-        ]
+          "Open Project Settings, then API Keys.",
+          "Copy the publishable key. It starts with sb_publishable_"
+        ],
+        "link": "Open API Keys",
+        "to": "https://supabase.com/dashboard/project/_/settings/api-keys"
       },
       {
         "title": "Put both in app.glide",
@@ -1882,7 +1915,10 @@
     ],
     "path": "/docs-supabase",
     "prevPath": "/docs-choose-backend",
-    "nextPath": "/docs-private-table"
+    "nextPath": "/docs-private-table",
+    "firstDemo": "shots/computer-supabase.mp4",
+    "firstDemoAbout": "A replaying demo. Make a project at Supabase, press Connect and copy the project's address, open API Keys and copy the publishable key, then put both in app.glide.",
+    "firstDemoNote": "This is a drawing of the steps. Supabase's own pages have more on them, and the address and key here are made up."
   },
   {
     "name": "Make a private table",
@@ -2223,7 +2259,13 @@
     "then": [
       {
         "title": "Use it",
-        "says": "Write its name after an arrow: Button(\"Speak a note\") → note is Listen."
+        "says": "The terminal shows you the lines to write. For Listen, there are three.",
+        "points": [
+          "At the very top of Home.glide, write note is \"\"",
+          "Under Screen, two spaces in, write Button(\"Speak a note\") → note is Listen",
+          "Under that, write Text(note)",
+          "Save, then press the button in your app and speak."
+        ]
       },
       {
         "title": "Take it out",
@@ -2256,7 +2298,10 @@
     ],
     "path": "/docs-add-plugin",
     "prevPath": "/docs-server-safety",
-    "nextPath": "/docs-make-plugin"
+    "nextPath": "/docs-make-plugin",
+    "demo": "shots/computer-plugin.mp4",
+    "demoAbout": "A replaying demo. Type npx glide add listen, copy the three lines it shows into Home.glide, save, press the new button, allow the microphone and speak. The words show up in the app.",
+    "demoNote": "This is a drawing. Your browser's own microphone question looks a little different."
   },
   {
     "name": "Make a plugin",

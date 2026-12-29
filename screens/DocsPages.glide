@@ -16,8 +16,8 @@ Screen(DocsVsCode, in: Docs, title: "Glide in VS Code: add colors to your code �
 Screen(DocsFirstApp, in: Docs, title: "Your first Glide app, line by line · Glide docs", about: "An app is a file of plain English. A Screen with a Title inside it is already an app.")
   DocPage("Your first app", "Get started", "An app is a file of plain English. A Screen with a Title inside it is already an app.")
 
-Screen(DocsFiles, in: Docs, title: "Files and folders in a Glide app · Glide docs", about: "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.")
-  DocPage("Files and folders", "Get started", "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.")
+Screen(DocsFiles, in: Docs, title: "Files and folders in a Glide app · Glide docs", about: "Glide makes your app's folder and the files in it, so you never start from nothing. app.glide is about the whole app, and each page has its own file in the screens folder.")
+  DocPage("Files and folders", "Get started", "Glide makes your app's folder and the files in it, so you never start from nothing. app.glide is about the whole app, and each page has its own file in the screens folder.")
 
 Screen(DocsAppSettings, in: Docs, title: "App settings: every line at the top of app.glide · Glide docs", about: "Lines at the top of app.glide describe the whole app: its name, its logo, its look and where it saves. Only name is worth writing on day one. The rest have a usual choice.")
   DocPage("App settings", "Get started", "Lines at the top of app.glide describe the whole app: its name, its logo, its look and where it saves. Only name is worth writing on day one. The rest have a usual choice.")

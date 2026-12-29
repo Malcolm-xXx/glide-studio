@@ -34,7 +34,7 @@ Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", 
         Link("Open Supabase", to: "https://supabase.com")
       Card
         Title("Copy two things") {normal}
-        Text("In Project Settings, open Data API and copy the API URL, then open API Keys for the publishable key. Leave the secret key alone.") {gray}
+        Text("Press Connect at the top of your project and copy the project URL. Then open Project Settings, API Keys, and copy the publishable key. Leave the secret key alone.") {gray}
       Card
         Title("Let your app in") {normal}
         Text("In Authentication, open URL Configuration, and add this under Redirect URLs.") {gray}

@@ -16,6 +16,8 @@ Part(DocPage, page, group, sum)
       SymbolWords("Words", "Word") if page is "The symbols"
       Title("Each one in a line") {large} if page is "The symbols"
       SymbolLines() if page is "The symbols"
+      -- Files and folders opens with a map of the folder.
+      FolderMap("my-app") if page is "Files and folders"
       List(each d in docs if d.name is page)
         Card {clear}
           -- Some pages have steps before their lines. A replaying demo can sit beside them.

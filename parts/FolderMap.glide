@@ -1,0 +1,63 @@
+-- The folder npm create glide makes. It works like the list in VS Code: press a folder to open or close it, press a file to see what it does.
+Part(FolderMap, folder)
+  Card {row, clear}
+    Card
+      Text("Press a name to see what it does") {bold}
+      Card {code}
+        Card {row, clear} → folderOpen is false then: folderPick is "water"  if folderOpen
+          Text("▾ " folder) {bold}
+        Card {row, clear} → folderOpen is true then: folderPick is "water"  if not folderOpen
+          Text("▸ " folder) {bold}
+        Card {row, clear} → modulesOpen is false then: folderPick is "node_modules"  if modulesOpen and folderOpen
+          Text("  ▾ " "node_modules") {bold}
+        Card {row, clear} → modulesOpen is true then: folderPick is "node_modules"  if not modulesOpen and folderOpen
+          Text("  ▸ " "node_modules") {bold}
+        FolderNote("      Glide's own files") if modulesOpen and folderOpen
+        Card {row, clear} → publicOpen is false then: folderPick is "public"  if publicOpen and folderOpen
+          Text("  ▾ " "public") {bold}
+        Card {row, clear} → publicOpen is true then: folderPick is "public"  if not publicOpen and folderOpen
+          Text("  ▸ " "public") {bold}
+        FolderNote("      empty for now") if publicOpen and folderOpen
+        Card {row, clear} → screensOpen is false then: folderPick is "screens"  if screensOpen and folderOpen
+          Text("  ▾ " "screens") {bold}
+        Card {row, clear} → screensOpen is true then: folderPick is "screens"  if not screensOpen and folderOpen
+          Text("  ▸ " "screens") {bold}
+        FileRow("Home.glide", "      Home.glide") if screensOpen and folderOpen
+        FileRow("Settings.glide", "      Settings.glide") if screensOpen and folderOpen
+        FileRow("AGENTS.md", "    AGENTS.md") if folderOpen
+        FileRow("app.glide", "    app.glide") if folderOpen
+        FileRow("CLAUDE.md", "    CLAUDE.md") if folderOpen
+        FileRow("package.json", "    package.json") if folderOpen
+        -- Empty lines take the place of what is closed, so the box never changes size.
+        FolderNote(" ") if not modulesOpen or not folderOpen
+        FolderNote(" ") if not publicOpen or not folderOpen
+        FolderNote(" ") if not screensOpen or not folderOpen
+        FolderNote(" ") if not screensOpen or not folderOpen
+        FolderNote(" ") if not folderOpen
+        FolderNote(" ") if not folderOpen
+        FolderNote(" ") if not folderOpen
+        FolderNote(" ") if not folderOpen
+        FolderNote(" ") if not folderOpen
+        FolderNote(" ") if not folderOpen
+        FolderNote(" ") if not folderOpen
+    Card {clear}
+      List(each f in folderFiles if f.name is folderPick)
+        Card
+          Text(f.name) {bold} if f.name is not "water"
+          Text(folder) {bold} if f.name is "water"
+          Text(f.yours) {small, bold, teal}
+          Text(f.what) {gray}
+          Card {code} if f.lines.count
+            List(each line in f.lines)
+              Text(line)
+
+-- One file in the list. The one you pressed is lit.
+Part(FileRow, name, label)
+  Card {row, clear} → folderPick is name
+    Text(label) {teal, bold} if folderPick is name
+    Text(label) if folderPick is not name
+
+-- A line in the list you can't press.
+Part(FolderNote, label)
+  Card {row, clear}
+    Text(label) {gray}

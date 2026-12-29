@@ -26,6 +26,12 @@ docs is Data("lists/docs.json")
 symbols is Data("lists/symbols.json")
 docGroup is ""
 docShut is ""
+folderFiles is Data("lists/folder.json")
+folderPick is "Home.glide"
+folderOpen is true
+screensOpen is true
+publicOpen is false
+modulesOpen is false
 docSearch is ""
 
 -- The water app on Page 0 runs on this.
