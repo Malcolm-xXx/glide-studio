@@ -250,6 +250,9 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {clear}
       Title("Now try them in your first app.") {large}
       Text("Copy a line from the back of a card, type it under your Screen in lesson 1, and press Run. Screen and List are whole apps, so give those an empty box. Nav goes above your Screen. Upload and Video need files of their own, so keep them for later.") {gray}
+
+  Practice(practice.components)
+
   Divider
   Card {row, clear}
     Button("‹ Back: On your phone") {ghost} → /phone

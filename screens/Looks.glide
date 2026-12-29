@@ -439,6 +439,8 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
         Text("The first Card is the front, the second the back.") {gray}
   Text("Every moving part stays still on a phone that asks for less motion. Glide checks that for you.") {gray}
 
+  Practice(practice.looks)
+
   Divider
   Card {row, clear}
     Button("‹ Back: The parts") {ghost} → /components

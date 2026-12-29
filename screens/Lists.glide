@@ -298,6 +298,8 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address �
       Title("Lists that keep up by themselves.") {large}
       Text("While a list loads, a spinner shows on its own. With no signal, your app shows what it read last, and reads everything again when the phone is back online.") {gray}
 
+  Practice(practice.lists)
+
   Divider
   Card {row, clear}
     Button("‹ Back: Screens") {ghost} → /screens

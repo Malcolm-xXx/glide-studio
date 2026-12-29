@@ -125,6 +125,8 @@ Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Cou
     Card {code}
       Text("Button(\"Save\") → Add(\"notes\", text: note) then: Toast(\"Saved\") catch: Toast(\"No signal. Try again soon.\")")
 
+  Practice(practice.actions)
+
   Divider
   Card {row, clear}
     Button("‹ Back: How it looks") {ghost} → /looks

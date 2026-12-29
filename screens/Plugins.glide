@@ -73,6 +73,8 @@ Screen(Plugins, in: Learn, title: "Make your own parts · Glide", about: "Write 
     Text("Made a plugin other people would like? Send it to the shared list on GitHub. A person reads it first, and then anyone can add it with npx glide add.") {gray}
     Link("Share a plugin on GitHub", to: "https://github.com/Malcolm-xXx/glide-plugins")
 
+  Practice(practice.plugins)
+
   Divider
   Card {row, clear}
     Button("‹ Back: Notifications") {ghost} → /notifications

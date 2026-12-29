@@ -1,0 +1,79 @@
+{
+ "components": {
+  "id": "components",
+  "say": "This app has a Title and a Text. Put a Badge under them that says New.",
+  "hint": "Go to the end of the last line and press Enter ↵. Then type the word Badge, and in brackets and quotes, what it says. Press Run.",
+  "done": "A Badge takes its words in brackets and quotes, like Title and Text do. Next, try a Button, a Toggle or Stars.",
+  "want": "Badge(",
+  "also": "Badge(",
+  "code": "Screen(Home)\n  Title(\"My day\")\n  Text(\"Good morning.\")",
+  "answer": "Screen(Home)\n  Title(\"My day\")\n  Text(\"Good morning.\")\n  Badge(\"New\")",
+  "other": "Badge("
+ },
+ "looks": {
+  "id": "looks",
+  "say": "This card is plain. Make the Card purple, and its Title huge.",
+  "hint": "Style words go in { } at the end of a line. Card needs {purple}, and the Title needs {huge}. Press Run to see each change.",
+  "done": "Two words changed the whole look. Next, try {teal} or {coral} on the Card, or {center}.",
+  "want": "{purple",
+  "also": "{huge",
+  "code": "Screen(Home)\n  Card\n    Title(\"Hello\")\n    Text(\"This card is a bit plain.\")\n    Button(\"Wave\") → Toast(\"Hi!\")",
+  "answer": "Screen(Home)\n  Card {purple}\n    Title(\"Hello\") {huge}\n    Text(\"This card is a bit plain.\")\n    Button(\"Wave\") → Toast(\"Hi!\")",
+  "other": "no other way"
+ },
+ "actions": {
+  "id": "actions",
+  "say": "This app only counts up. Add a second button that takes one away.",
+  "hint": "It looks like the last line, with other words on the button, and a minus where the plus is. Press Run, then tap both buttons.",
+  "done": "Two buttons change the same value, and the Title follows by itself. Next, add a button that puts count back to 0.",
+  "want": "-",
+  "also": "-",
+  "code": "count is 0\n\nScreen(Home)\n  Title(count) {giant}\n  Button(\"Add one\") → count is count + 1",
+  "answer": "count is 0\n\nScreen(Home)\n  Title(count) {giant}\n  Button(\"Add one\") → count is count + 1\n  Button(\"Take one away\") → count is count - 1",
+  "other": "-"
+ },
+ "screens": {
+  "id": "screens",
+  "say": "Tap Help on the phone: you get there, but there is no way back. Give the Help screen a Back button.",
+  "hint": "Put it in the Help screen, on a line of its own with two spaces in front. What it does is → back. Press Run, tap Help, and try it.",
+  "done": "Every screen people can go to needs a way home. Next, add a third screen and a button that opens it.",
+  "want": "→ back",
+  "also": "→ back",
+  "code": "Screen(Home)\n  Title(\"Water\") {huge}\n  Button(\"Help\") → /help\n\nScreen(Help)\n  Title(\"Help\") {huge}\n  Text(\"Keep a glass where you can see it.\")",
+  "answer": "Screen(Home)\n  Title(\"Water\") {huge}\n  Button(\"Help\") → /help\n\nScreen(Help)\n  Title(\"Help\") {huge}\n  Text(\"Keep a glass where you can see it.\")\n  Button(\"Back\") → back",
+  "other": "-> back"
+ },
+ "lists": {
+  "id": "lists",
+  "say": "You can write notes here, but not take one away. Give each note a Delete button.",
+  "hint": "It goes inside the Card, under Text(n.text), with six spaces in front. What it does is → Delete(notes, n.id). Press Run, write a note, and delete it.",
+  "done": "Write a few notes and delete the one in the middle: n.id makes sure the right one goes. Next, add Otherwise for when there are none.",
+  "want": "Delete(notes",
+  "also": "Delete(notes",
+  "code": "notes is empty\nnote is \"\"\n\nScreen(Home)\n  Title(\"Notes\") {huge}\n  Input(note, hint: \"Write a note\")\n  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"\n  List(each n in notes)\n    Card {row}\n      Text(n.text)",
+  "answer": "notes is empty\nnote is \"\"\n\nScreen(Home)\n  Title(\"Notes\") {huge}\n  Input(note, hint: \"Write a note\")\n  Button(\"Keep it\") → Add(notes, text: note) then: note is \"\" if note is not \"\"\n  List(each n in notes)\n    Card {row}\n      Text(n.text)\n      Button(\"Delete\") {small, ghost} → Delete(notes, n.id)",
+  "other": "Delete(notes"
+ },
+ "notifications": {
+  "id": "notifications",
+  "say": "Add a button that sends a reminder ten seconds after you tap it.",
+  "hint": "What it does is → Notify( ). It takes a title and a message in quotes, with a comma between them. Then a comma and in: \"10 seconds\". Press Run and tap it.",
+  "done": "Tap it and wait ten seconds. If your browser says no to notifications, the words show on the page. Next, change it to 5 seconds.",
+  "want": "Notify(",
+  "also": "in:",
+  "code": "Screen(Home)\n  Title(\"Water\") {huge}\n  Text(\"Time for a glass?\")",
+  "answer": "Screen(Home)\n  Title(\"Water\") {huge}\n  Text(\"Time for a glass?\")\n  Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"10 seconds\")",
+  "other": "no other way"
+ },
+ "plugins": {
+  "id": "plugins",
+  "say": "The part called Weather is used once, for Lagos. Use it again for Oslo, where it is snowing.",
+  "hint": "Copy the last line onto a new line, and change the two words in quotes. The part itself stays as it is. Press Run.",
+  "done": "One line gave you a whole card. Next, change {blue} to {purple} at the top, and see both cards change.",
+  "want": "\"Oslo\"",
+  "also": "\"Oslo\"",
+  "code": "Part(Weather, city, sky)\n  Card {blue}\n    Title(city) {large}\n    Text(\"Today: \" sky)\n\nScreen(Home)\n  Weather(\"Lagos\", \"Sunny\")",
+  "answer": "Part(Weather, city, sky)\n  Card {blue}\n    Title(city) {large}\n    Text(\"Today: \" sky)\n\nScreen(Home)\n  Weather(\"Lagos\", \"Sunny\")\n  Weather(\"Oslo\", \"Snow\")",
+  "other": "\"Oslo\""
+ }
+}

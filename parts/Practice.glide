@@ -1,0 +1,19 @@
+-- want and also: what the code needs for You did it. other: another way to write it.
+-- Your turn: a small task in a lesson, a box to type in, and a phone that runs it. The tasks are in public/lists/practice.json.
+Part(Practice, task)
+  Title("Your turn") {huge}
+  Text(task.say | "")
+  Button("Start the task") {drop} → practiceOn is task.id then: practiceCode is task.code then: practiceRan is task.code if practiceOn is not task.id
+  Card {row, clear} if practiceOn is task.id
+    Card {clear}
+      Input(practiceCode, hint: "Type here…") {code}
+      Button("Run ›") → practiceRan is practiceCode
+      Card {teal} if practiceGood has task.want and practiceGood has task.also or practiceGood has task.other
+        Title("You did it.") {large}
+        Text(task.done)
+      Text(task.hint) {gray} if not practiceGood has task.want and not practiceGood has task.other or not practiceGood has task.also and not practiceGood has task.other
+      Card {row, clear}
+        Button("Show me the answer") {small, ghost} → practiceCode is task.answer then: practiceRan is task.answer
+        Button("Start again") {small, ghost} → practiceCode is task.code then: practiceRan is task.code
+    Card {phone}
+      Run(practiceRan, worked: practiceGood)

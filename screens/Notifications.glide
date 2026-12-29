@@ -62,6 +62,8 @@ Screen(Notifications, in: Learn, title: "Reminders and notifications · Glide", 
     Title("Notifications from your server.") {large}
     Text("Next, Glide will send them from your tables, like when someone replies, so they arrive even while the app is closed. They'll be in What's new when they land.") {gray}
 
+  Practice(practice.notifications)
+
   Divider
   Card {row, clear}
     Button("‹ Back: Real data") {ghost} → /lists

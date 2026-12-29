@@ -99,6 +99,13 @@ ownCode is ""
 firstStep is 1
 ranApp is ""
 
+-- Your turn, in lessons 3 to 9: the tasks (in a file), the one that's open, what's typed, what Run was pressed on, and the last code that worked.
+practice is Data("lists/practice.json")
+practiceOn is ""
+practiceCode is ""
+practiceRan is ""
+practiceGood is ""
+
 -- Make a shopping list app: its four steps (in a file), the one picked, and the code being changed.
 listSteps is Data("lists/shopping-app.json")
 listStep is "1. Add"

@@ -122,6 +122,8 @@ Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", 
       Title("Every screen has its own address.") {large}
       Text("Look at the address bar as you move around this site: /screens, /learn. Refreshing keeps you where you were, and you can send someone a link straight to a screen.") {gray}
 
+  Practice(practice.screens)
+
   Divider
   Card {row, clear}
     Button("‹ Back: Actions") {ghost} → /actions
