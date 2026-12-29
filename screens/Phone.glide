@@ -44,7 +44,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Title("On iPhone") {normal}
       Video("shots/install-iphone.mp4", about: "A replaying recording of an iPhone. Tap Share, tap Add to Home Screen, tap Add, and the app is on the home screen.")
       Text("Tap Share, then Add to Home Screen. Can't see Share? Tap the button with dots or lines beside the address first.") {gray}
-  Text("These are real phones, installing a web app called Squoosh. Yours installs the same way. Recordings by Google, shortened and with words added.") {small, gray}
+  Text("These are real Android and iPhone screens, installing a web app called Squoosh. Yours installs the same way. Recordings by Google, shortened and with words added.") {small, gray}
   Card {row, clear}
     Link("See the originals", to: "https://web.dev/learn/pwa/installation")
     Link("Their licence, CC BY 4.0", to: "https://creativecommons.org/licenses/by/4.0/")
