@@ -38,8 +38,8 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Card {row, clear}
     Card
       Title("On Android") {normal}
-      Video("shots/install-android.mp4", about: "A replaying recording of an Android phone. Tap Install in the app, tap Install again, and the phone adds the app and opens it.")
-      Text("A bar appears at the top of your app. Tap Install, then tap Install once more to say yes.") {gray}
+      Video("shots/install-android.mp4", about: "A replaying recording of an Android phone. Tap Install in the app, tap Install again, and a message says it was added. Tap the message and the app opens.")
+      Text("A bar appears at the top of your app. Tap Install, then tap Install once more to say yes. Your app is now with your other apps.") {gray}
     Card
       Title("On iPhone") {normal}
       Video("shots/install-iphone.mp4", about: "A replaying recording of an iPhone. Tap Share, tap Add to Home Screen, tap Add, and the app is on the home screen.")
