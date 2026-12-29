@@ -2624,23 +2624,28 @@
       {
         "title": "Put it online",
         "line": "npx glide publish",
-        "sees": "Press Enter ↵ to say yes. The first time, sign in on the page that opens. Then you see Your app is online, with its address."
+        "sees": "Glide shows a list of web hosts. Press Enter ↵ to pick Cloudflare, or type another number first. The first time, sign in on the page that opens. Then you see Your app is online, with its address."
       }
     ],
     "demo": "shots/computer-publish.mp4",
-    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to say yes, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
+    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
     "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app.",
     "then": [
       {
-        "title": "Say yes",
-        "says": "The first time, it asks if you want to go ahead. Press Enter ↵ for yes, or hold ⌃ Ctrl and press C to stop."
+        "title": "Pick where it lives",
+        "points": [
+          "1. Cloudflare: free for any app. Pick this one if you're not sure.",
+          "2. Netlify: free for up to 20 updates a month. After that, your apps there stop opening until the next month.",
+          "3. Vercel: free for personal apps that don't make money.",
+          "4. Do it myself: Glide makes the files, and you put them on any web host."
+        ]
       },
       {
         "title": "Sign in, the first time only",
         "points": [
-          "Your browser opens Cloudflare.",
-          "Make a free account or sign in. It doesn't ask for a card.",
-          "Press Allow.",
+          "Your browser opens the web host you picked.",
+          "Make a free account or sign in.",
+          "Press Allow on Cloudflare, or Authorize on Netlify.",
           "Go back to your terminal."
         ]
       },
@@ -2673,14 +2678,27 @@
         ]
       },
       {
-        "title": "Want another web host?",
-        "says": "Type npm run build, then put the files from the dist folder there."
+        "title": "Do it yourself, on any web host",
+        "points": [
+          "Type npx glide publish --to=me. Glide puts your finished app in the folder dist.",
+          "Sign in to your web host, and find where it keeps your files. It may say File Manager, public_html or Upload.",
+          "Put everything inside dist there, not the folder itself. index.html goes at the top.",
+          "Open your address. It must start with https://, or phones can't install your app."
+        ]
+      },
+      {
+        "title": "On Netlify, can nobody else open it?",
+        "says": "New apps there can start private. Glide shows you a page to open. Press Make public on it."
+      },
+      {
+        "title": "Want to move to another one?",
+        "says": "Type npx glide publish --to=netlify, or cloudflare, or vercel. Your app gets a new address. The old one stays online until you delete it there."
       }
     ],
     "words": [
       {
-        "word": "Cloudflare",
-        "means": "The company that keeps your app online. Its free plan is enough for most apps"
+        "word": "Web host",
+        "means": "A company whose computers keep your app online, day and night. Cloudflare, Netlify and Vercel are three"
       },
       {
         "word": "Address",
@@ -2762,7 +2780,7 @@
     "path": "/docs-put-it-in-drop",
     "prevPath": "/docs-put-it-online",
     "demo": "shots/computer-publish.mp4",
-    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to say yes, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
+    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
     "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app."
   }
 ]

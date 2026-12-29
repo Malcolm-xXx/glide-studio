@@ -141,7 +141,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
   Text("Your finished app is still only on your computer. Putting it online gives it an address, like a website, so any phone can open it and install it. One line does it, for free.") {gray}
   Card {row, clear}
     Card
-      Video("shots/computer-publish.mp4", about: "A replaying demo of a computer. Type npx glide publish, press Enter to say yes, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.")
+      Video("shots/computer-publish.mp4", about: "A replaying demo of a computer. Type npx glide publish, press Enter to pick Cloudflare from the list of four, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.")
     Card {clear}
       Card
         Title("1. Type this") {normal}
@@ -149,21 +149,51 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
           Text("npx glide publish")
         Text("Type it inside your water folder. Glide finishes your app again by itself, so the newest version goes online.") {gray}
       Card
-        Title("2. Say yes") {normal}
-        Text("Glide asks before it does anything:") {gray}
+        Title("2. Pick where it lives") {normal}
+        Text("An app online lives on a company's computers, which never sleep. That company is called a web host. Glide shows you a list:") {gray}
         Card {code}
-          Text("Press Enter to go ahead, or Ctrl+C to stop.")
-        Text("Press Enter ↵.") {gray}
+          Text("1. Cloudflare")
+          Text("2. Netlify")
+          Text("3. Vercel")
+          Text("4. Do it myself")
+        Text("Not sure? Press Enter ↵. That picks Cloudflare, like in the demo.") {gray}
   Card {row, clear}
     Card
       Title("3. Sign in, the first time only") {normal}
-      Text("Your browser opens Cloudflare, the company that keeps your app online. Make a free account or sign in, press Allow, then go back to your terminal. It doesn't ask for a card.") {gray}
+      Text("Your browser opens the web host you picked. Make a free account or sign in, then say yes when it asks: the button says Allow on Cloudflare and Authorize on Netlify. Then go back to your terminal.") {gray}
     Card
       Title("4. Get your address") {normal}
       Card {code}
         Text("◈ Your app is online: https://water-14s.pages.dev")
       Text("Yours is different. It's brand new, so give it a minute to open.") {gray}
   Text("Cloudflare's own page looks different from this drawing. It may say Wrangler, which is the name of Cloudflare's tool that sends your app.") {small, gray}
+
+  Title("Which web host should I pick?") {large}
+  Text("Pick from the list, or type its own line below to skip the list. You can move to another one later, but your app then gets a new address.") {gray}
+  Card {row, clear}
+    Card
+      Title("Cloudflare") {normal}
+      Card {code, copy}
+        Text("npx glide publish --to=cloudflare")
+      Text("Free for any app, also one that makes money. Pick this one if you're not sure.") {gray}
+    Card
+      Title("Netlify") {normal}
+      Card {code, copy}
+        Text("npx glide publish --to=netlify")
+      Text("Free for up to 20 updates a month. After that, your apps there stop opening until the next month. If only you can open your app, Glide shows you where to press Make public.") {gray}
+    Card
+      Title("Vercel") {normal}
+      Card {code, copy}
+        Text("npx glide publish --to=vercel")
+      Text("Free for personal apps. If your app makes money, Vercel wants you on a paid plan.") {gray}
+  Card
+    Title("Do it myself, on any other web host") {normal}
+    Card {code, copy}
+      Text("npx glide publish --to=me")
+    Text("Glide puts your finished app in the folder dist. Then you do the rest:") {gray}
+    Text("Sign in to your web host and find where it keeps your files. It may say File Manager, public_html or Upload.")
+    Text("Put everything inside dist there, not the folder itself.")
+    Text("Open your address. It must start with https://, or phones can't install your app.")
 
   Title("Now install it on your phone") {large}
   Text("Type that address in your phone's browser: Chrome on Android, Safari on iPhone. This is what you'll see.") {gray}
