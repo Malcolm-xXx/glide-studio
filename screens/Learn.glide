@@ -2,10 +2,9 @@
 Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an app in plain English. Ten short lessons, starting with your first app, right in your browser.")
   Title(site.learnTitle.text | "Learn Glide.") {giant}
   Text(site.learnText.text | "Ten short lessons. You type real code from the first one, and by the second your app is on your phone.") {gray}
-  Button("Start lesson 1") {drop} → /first
 
   Title("Before you start") {huge}
-  Card {row, clear}
+  Card {columns, clear}
     Card {drop}
       Title("An app is screens") {normal}
       Text("Each screen has words, pictures and buttons. Tapping a button does something, like going to another screen.") {gray}
@@ -21,7 +20,10 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
   Title("First, learn to read it") {huge}
   Text("Every symbol stands for a word, so a line of Glide reads out loud like a sentence. These five are all you need for lesson 1.") {gray}
   SymbolTable()
-  Button("See every symbol") {ghost, drop} → /docs-symbols
+  -- The way into lesson 1 comes after the symbols it needs.
+  Card {row, clear}
+    Button("Start lesson 1") {drop} → /first
+    Button("See every symbol") {ghost, drop} → /docs-symbols
 
   Title("The lessons") {huge}
   -- Each lesson with its number drawn in outline; two columns on a wide window.
