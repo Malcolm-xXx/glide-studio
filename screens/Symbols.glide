@@ -2,7 +2,7 @@
 -- Each card is the symbol, what it reads as out loud, one real line, and that line read as a sentence.
 Screen(Symbols, in: Learn, title: "Every Glide symbol on one page", about: "The Glide cheat sheet: every symbol in the language, what it does, and an example.")
   Text("Cheat sheet") {gray}
-  Title(site.symbolsTitle.text | "Fifteen symbols. That's the whole language.") {giant}
+  Title("A few symbols. That's the whole language.") {giant}
   Text(site.symbolsText.text | "Everything else in Glide is a word you already know. Keep this page open while you build: each symbol, what it says out loud, and a line that uses it.") {gray}
   Card {teal}
     Image(site.symbolsPicture.picture | "mascot/ray-main.webp", about: "Ray, Glide's manta ray, gliding") {whole}
@@ -28,6 +28,12 @@ Screen(Symbols, in: Learn, title: "Every Glide symbol on one page", about: "The 
       Card {code}
         Text("→ Save(\"notes\", text: note) catch: Toast(\"Try again\")")
       Text("Save the note, and if it couldn't be saved, ask to try again.") {gray}
+    Card
+      Title("/") {giant}
+      Text("the screen called") {bold}
+      Card {code}
+        Text("Button(\"Home\") → /home")
+      Text("A button called Home that goes to the screen called Home. Between two numbers, it means divided by.") {gray}
 
   Title("Holding values") {huge}
   Text("Values are what an app remembers: a count, a name, the app you tapped.") {gray}
@@ -57,6 +63,18 @@ Screen(Symbols, in: Learn, title: "Every Glide symbol on one page", about: "The 
       Card {code}
         Text("Input(name, hint: \"Your name\")")
       Text("A box for a name, whose hint is Your name. The word before the colon says what the value is for.") {gray}
+    Card
+      Title(".") {giant}
+      Text("'s") {bold}
+      Card {code}
+        Text("Title(app.name)")
+      Text("A title with the app's name.") {gray}
+    Card
+      Title("+ - *") {giant}
+      Text("plus, minus, times") {bold}
+      Card {code}
+        Text("Button(\"Less\") → count is count - 1")
+      Text("A button called Less. Count becomes count minus one.") {gray}
 
   Title("Deciding") {huge}
   Text("Parts that show, or actions that happen, only when something is true.") {gray}
@@ -120,9 +138,27 @@ Screen(Symbols, in: Learn, title: "Every Glide symbol on one page", about: "The 
         Text("-- The shop's front page")
         Text("Screen(Shop)")
       Text("Anything after two dashes is a note. The app never sees it.") {gray}
+    Card
+      Title("\" \"") {giant}
+      Text("these exact words") {bold}
+      Card {code}
+        Text("Text(\"Good morning\")")
+      Text("Text that says exactly Good morning.") {gray}
+    Card
+      Title(",") {giant}
+      Text("and also") {bold}
+      Card {code}
+        Text("Badge(\"New\") {small, teal}")
+      Text("A New badge that looks small and also teal.") {gray}
+    Card
+      Title("#") {giant}
+      Text("the color") {bold}
+      Card {code}
+        Text("Title(\"Hi\") {#00C9A7}")
+      Text("A title in a color of your own. The code comes from any color picker.") {gray}
 
   Title("That's all of it.") {huge}
-  Text("Fifteen symbols and the words you already speak. Now go and use them.") {gray}
+  Text("A few symbols and the words you already speak. Now go and use them.") {gray}
   Button("Build your first app") → /first
 
   Button("‹ Back to the lessons") {ghost} → /learn

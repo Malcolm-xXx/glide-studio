@@ -2,7 +2,7 @@
 -- A journey, not a manual: you land as a stranger and leave as a builder.
 -- Each page lives in its own file in the screens folder.
 name: "Glide Studio"
-about: "Learn Glide: write an app in plain English, see it run as you type, and put it in Drop."
+about: "Learn Glide: write an app in plain English, watch it run, and put it in Drop."
 icon: "logo.png"
 address: "https://glidelang.dev"
 theme: auto   -- light or dark, like the visitor's device
@@ -22,6 +22,8 @@ showcase is Data("apps", sort: topRank)
 
 -- Docs: the reference pages (in a file), the menu group that's open, and what's typed in the Docs search.
 docs is Data("lists/docs.json")
+-- Every symbol and how to say it, for the Docs and Learn.
+symbols is Data("lists/symbols.json")
 docGroup is ""
 docShut is ""
 docSearch is ""

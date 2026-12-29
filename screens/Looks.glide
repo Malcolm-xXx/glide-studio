@@ -307,5 +307,5 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
     Title("Stuck? Try these.") {large}
     Text("Look words go in curly brackets, after the part: Title(\"Hi\") {huge, teal}.") {gray}
     Text("Several words go in the same brackets, with a comma between them.") {gray}
-    Text("A word Glide doesn't know shows under the phone, with the word it thinks you meant.") {gray}
+    Text("When you use a word Glide doesn't know, it says so, with the word it thinks you meant.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

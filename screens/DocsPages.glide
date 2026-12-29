@@ -1,8 +1,11 @@
 -- Every page in the Docs, each with its own address, so people can share it and search engines can list it.
 -- Adding one: put it in public/lists/docs.json with its path, then give it its two lines here, in the same order.
 
-Screen(DocsInstall, in: Docs, title: "Install Glide and make your first app · Glide docs", about: "Four short lines make your first app and open it. You need a computer and Node, which is free.")
-  DocPage("Install Glide", "Get started", "Four short lines make your first app and open it. You need a computer and Node, which is free.")
+Screen(DocsSymbols, in: Docs, title: "Every Glide symbol and how to say it out loud · Glide docs", about: "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.")
+  DocPage("The symbols", "Get started", "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.")
+
+Screen(DocsInstall, in: Docs, title: "Install Glide and make your first app · Glide docs", about: "Four short commands make your first app and open it. You need a computer and Node, which is free.")
+  DocPage("Install Glide", "Get started", "Four short commands make your first app and open it. You need a computer and Node, which is free.")
 
 Screen(DocsRunAnApp, in: Docs, title: "Run your app and see changes as you save · Glide docs", about: "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.")
   DocPage("Run an app", "Get started", "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.")
@@ -16,11 +19,11 @@ Screen(DocsFirstApp, in: Docs, title: "Your first Glide app, line by line · Gli
 Screen(DocsFiles, in: Docs, title: "Files and folders in a Glide app · Glide docs", about: "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.")
   DocPage("Files and folders", "Get started", "app.glide holds the app's name and values. Each screen can live in its own file in the screens folder, and pictures go in public.")
 
+Screen(DocsAppSettings, in: Docs, title: "App settings: every line at the top of app.glide · Glide docs", about: "Lines at the top of app.glide describe the whole app: its name, its logo, its look and where it saves. Only name is worth writing on day one. The rest have a usual choice.")
+  DocPage("App settings", "Get started", "Lines at the top of app.glide describe the whole app: its name, its logo, its look and where it saves. Only name is worth writing on day one. The rest have a usual choice.")
+
 Screen(DocsWriteWithAi, in: Docs, title: "Write a Glide app with AI · Glide docs", about: "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.")
   DocPage("Write Glide with AI", "Get started", "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.")
-
-Screen(DocsSymbols, in: Docs, title: "The 12 symbols in Glide and how to say them · Glide docs", about: "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".")
-  DocPage("The 12 symbols", "The language", "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".")
 
 Screen(DocsValues, in: Docs, title: "Values that change in your app · Glide docs", about: "is sets up a value and changes it later. Anything that shows the value updates by itself.")
   DocPage("Values that change", "The language", "is sets up a value and changes it later. Anything that shows the value updates by itself.")
@@ -55,8 +58,17 @@ Screen(DocsCard, in: Docs, title: "Group things in a card · Glide docs", about:
 Screen(DocsButton, in: Docs, title: "Add a button and make it do something · Glide docs", about: "A Button shows words and does something when tapped. → after it says what it does.")
   DocPage("Button", "Parts", "A Button shows words and does something when tapped. → after it says what it does.")
 
+Screen(DocsLink, in: Docs, title: "Link in Glide · Glide docs", about: "A Link is words you tap to go somewhere. A web address opens in a new tab, and a screen opens right here.")
+  DocPage("Link", "Parts", "A Link is words you tap to go somewhere. A web address opens in a new tab, and a screen opens right here.")
+
 Screen(DocsTextAndTitle, in: Docs, title: "Show words with Text and Title · Glide docs", about: "Title is for headings and Text for everything else. Size and color words change how they look.")
   DocPage("Text and Title", "Parts", "Title is for headings and Text for everything else. Size and color words change how they look.")
+
+Screen(DocsImageAndVideo, in: Docs, title: "Image and Video in Glide · Glide docs", about: "An Image shows a picture and a Video plays a short clip without sound. Keep the files in the public folder, and say what they show with about: for people who cannot see them.")
+  DocPage("Image and Video", "Parts", "An Image shows a picture and a Video plays a short clip without sound. Keep the files in the public folder, and say what they show with about: for people who cannot see them.")
+
+Screen(DocsSmallParts, in: Docs, title: "Badge, Divider and Loader in Glide · Glide docs", about: "Three small parts. A Badge is a little label, a Divider is a thin line, and a Loader shows that something is on its way.")
+  DocPage("Badge, Divider and Loader", "Parts", "Three small parts. A Badge is a little label, a Divider is a thin line, and a Loader shows that something is on its way.")
 
 Screen(DocsList, in: Docs, title: "Show a list of things · Glide docs", about: "A List shows each thing in a list the same way, and can keep only some with if.")
   DocPage("List", "Parts", "A List shows each thing in a list the same way, and can keep only some with if.")
@@ -64,14 +76,35 @@ Screen(DocsList, in: Docs, title: "Show a list of things · Glide docs", about: 
 Screen(DocsInput, in: Docs, title: "Let people type with Input · Glide docs", about: "An Input is a box to type in. What's typed goes straight into its value.")
   DocPage("Input", "Parts", "An Input is a box to type in. What's typed goes straight into its value.")
 
+Screen(DocsChoices, in: Docs, title: "Toggle, Choice and Stars in Glide · Glide docs", about: "Three ways to let people pick. A Toggle is on or off, a Choice is one of a few, and Stars are a rating out of 5. Each one changes its value by itself.")
+  DocPage("Toggle, Choice and Stars", "Parts", "Three ways to let people pick. A Toggle is on or off, a Choice is one of a few, and Stars are a rating out of 5. Each one changes its value by itself.")
+
+Screen(DocsUpload, in: Docs, title: "Upload in Glide · Glide docs", about: "An Upload is a button that picks a picture from the phone and sends it to your backend. The picture's web address goes into the value you name. It needs supabase: or server: in app.glide.")
+  DocPage("Upload", "Parts", "An Upload is a button that picks a picture from the phone and sends it to your backend. The picture's web address goes into the value you name. It needs supabase: or server: in app.glide.")
+
 Screen(DocsMeter, in: Docs, title: "Show progress with a bar · Glide docs", about: "A Meter shows how much of something there is. Add ring for a round dial, with anything you like in the middle.")
   DocPage("Meter", "Parts", "A Meter shows how much of something there is. Add ring for a round dial, with anything you like in the middle.")
+
+Screen(DocsStepsAndSlides, in: Docs, title: "Steps and Slides in Glide · Glide docs", about: "Steps shows how far along someone is. Slides shows one Card at a time and moves to the next by itself.")
+  DocPage("Steps and Slides", "Parts", "Steps shows how far along someone is. Slides shows one Card at a time and moves to the next by itself.")
 
 Screen(DocsSheet, in: Docs, title: "Open a panel or popup with Sheet · Glide docs", about: "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.")
   DocPage("Sheet", "Parts", "A Sheet slides up from the bottom with the parts indented under it. {popup} opens it in the middle instead.")
 
-Screen(DocsStyleWords, in: Docs, title: "Change how things look with style words · Glide docs", about: "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.")
-  DocPage("Style words", "Looks", "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.")
+Screen(DocsYourOwnParts, in: Docs, title: "Your own parts in Glide · Glide docs", about: "Write the same few lines often? Give them a name with Part and use them like any other part. The words after its name are what it takes each time.")
+  DocPage("Your own parts", "Parts", "Write the same few lines often? Give them a name with Part and use them like any other part. The words after its name are what it takes each time.")
+
+Screen(Docs3d, in: Docs, title: "3D: Model and Scene in Glide · Glide docs", about: "A Model shows a 3D object you can turn with a finger. A Scene puts models together, with a light and a camera.")
+  DocPage("3D: Model and Scene", "Parts", "A Model shows a 3D object you can turn with a finger. A Scene puts models together, with a light and a camera.")
+
+Screen(DocsRunCode, in: Docs, title: "Run code in a page in Glide · Glide docs", about: "This is how the lessons here work: a box to type Glide in, and a phone that runs it. Use it to teach, or to show what you made.")
+  DocPage("Run code in a page", "Parts", "This is how the lessons here work: a box to type Glide in, and a phone that runs it. Use it to teach, or to show what you made.")
+
+Screen(DocsStyleWords, in: Docs, title: "Every style word in Glide · Glide docs", about: "Words in { } say how a part looks. This is all of them, and you can put several together with commas.")
+  DocPage("Style words", "Looks", "Words in { } say how a part looks. This is all of them, and you can put several together with commas.")
+
+Screen(DocsMovement, in: Docs, title: "Movement in Glide · Glide docs", about: "Parts can move when they appear, when a mouse is on them and when they are tapped. A little goes a long way. Phones set to less motion stay still.")
+  DocPage("Movement", "Looks", "Parts can move when they appear, when a mouse is on them and when they are tapped. A little goes a long way. Phones set to less motion stay still.")
 
 Screen(DocsBoard, in: Docs, title: "Make a game board · Glide docs", about: "board turns a Card into equal squares, for a game or a keypad. The number says how many go across, from 2 to 20, and it stays that way on a phone and on a computer.")
   DocPage("Board", "Looks", "board turns a Card into equal squares, for a game or a keypad. The number says how many go across, from 2 to 20, and it stays that way on a phone and on a computer.")
@@ -93,6 +126,9 @@ Screen(DocsData, in: Docs, title: "Show data from a file, a table or the web · 
 
 Screen(DocsSaving, in: Docs, title: "Save data online from your app · Glide docs", about: "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.")
   DocPage("Saving", "Data", "Add puts a new row in a table and Save changes yours. then: says what happens after, and catch: what happens if it fails.")
+
+Screen(DocsAsk, in: Docs, title: "Ask in Glide · Glide docs", about: "Ask sends a question to a function on your backend and waits for the answer. Use it for work the phone should not do itself, like anything that needs a secret key.")
+  DocPage("Ask", "Data", "Ask sends a question to a function on your backend and waits for the answer. Use it for work the phone should not do itself, like anything that needs a secret key.")
 
 Screen(DocsChooseBackend, in: Docs, title: "Choose a backend for your app · Glide docs", about: "A backend is a computer on the internet that keeps what people save, so it is there on every phone. You only need one if people sign in or share things.")
   DocPage("Choose a backend", "Data", "A backend is a computer on the internet that keeps what people save, so it is there on every phone. You only need one if people sign in or share things.")
@@ -130,8 +166,14 @@ Screen(DocsNav, in: Docs, title: "Add a menu or tab bar with Nav · Glide docs",
 Screen(DocsOpenScreen, in: Docs, title: "Open a screen and take something along · Glide docs", about: "→ /name goes to a screen. [ ] takes something along, and → back comes back.")
   DocPage("Screens and [ ]", "Going places", "→ /name goes to a screen. [ ] takes something along, and → back comes back.")
 
+Screen(DocsActions, in: Docs, title: "What → can do in Glide · Glide docs", about: "Everything that can come after an arrow, in one place. One tap can do several things: join them with then:.")
+  DocPage("What → can do", "Actions and publishing", "Everything that can come after an arrow, in one place. One tap can do several things: join them with then:.")
+
 Screen(DocsNotify, in: Docs, title: "Send a message or phone notification · Glide docs", about: "Toast shows a short message on the screen. Notify sends one to the phone, now or later.")
   DocPage("Toast and Notify", "Actions and publishing", "Toast shows a short message on the screen. Notify sends one to the phone, now or later.")
+
+Screen(DocsMistakes, in: Docs, title: "When something is wrong: how to read Glide's messages · Glide docs", about: "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.")
+  DocPage("When something is wrong", "Actions and publishing", "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.")
 
 Screen(DocsPutItInDrop, in: Docs, title: "Put your app in Drop · Glide docs", about: "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.")
   DocPage("Put it in Drop", "Actions and publishing", "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.")

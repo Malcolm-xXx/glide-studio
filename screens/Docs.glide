@@ -7,15 +7,15 @@ Screen(Docs, title: "Glide docs: the language, parts and publishing", about: "Lo
     Card {clear}
       Title("Look anything up.") {huge}
       Text("One short page for each thing Glide can do, with an example to copy. Search for a word, or pick a page from the menu.") {gray}
+      Card {teal, drop} → /docs-symbols
+        Title("Start with the symbols") {normal}
+        Text("Every mark in Glide and how to say it. Know these, and you can read any code out loud.") {gray}
       Card {drop} → /docs-install
         Title("Install Glide") {normal}
         Text("Get it on your computer and make an app.") {gray}
       Card {drop} → /docs-vs-code
         Title("Glide in VS Code") {normal}
         Text("Add colors to your code, free.") {gray}
-      Card {drop} → /docs-symbols
-        Title("The 12 symbols") {normal}
-        Text("Every mark in Glide, and how to say it out loud.") {gray}
       Card {drop} → /docs-saving
         Title("Save things online") {normal}
         Text("Keep what people write, and show it on any phone.") {gray}

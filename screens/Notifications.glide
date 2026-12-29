@@ -14,7 +14,7 @@ Screen(Notifications, in: Learn, title: "Reminders and notifications · Glide", 
       Text("Button(\"Send me one\") → Notify(\"Glide\", \"This came from one line of Glide.\")")
 
   Title("Copy any one") {huge}
-  Text("Each is a whole line. The first words are the title, the second the message.") {gray}
+  Text("The first words are the title, the second the message. The reminder works as it is. The other two use things your app sets up first: a notes table from lesson 5, and glasses is 0 above your Screen.") {gray}
   Card {row, clear}
     Card
       Badge("A reminder") {blue}

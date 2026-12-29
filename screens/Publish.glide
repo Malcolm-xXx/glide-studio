@@ -57,7 +57,7 @@ Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide
       Card {code}
         Text("public/screenshots/1.png")
 
-  Title("Two more things") {huge}
+  Title("Three more things") {huge}
   Card {row, clear}
     Card
       Title("It offers to install") {normal}
@@ -69,6 +69,12 @@ Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide
       Text("A top bar with your icon and name, wider pages, bigger headlines, and parts that glide in as you scroll. A picture straight on a page becomes a wide banner. This site is made that way.") {gray}
       Card {code}
         Text("layout: site")
+    Card
+      Title("Let search engines find it") {normal}
+      Text("Name your app's own address in app.glide. Each screen then gets a page that search engines can read, with the title: and about: you give it.") {gray}
+      Card {code}
+        Text("address: \"https://my-water.netlify.app\"")
+        Text("Screen(Home, title: \"Water counter\", about: \"Count your glasses.\")")
 
   -- The wall: the real apps in Drop right now, read live from the store (sample apps left out).
   Title("They're already in Drop") {huge}

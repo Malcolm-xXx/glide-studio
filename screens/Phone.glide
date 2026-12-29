@@ -60,7 +60,7 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
     Button("Next: The parts") → /components
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
-    Text("Read the words under the phone. They say what's wrong and on which line.") {gray}
-    Text("Check your line against the card, letter by letter. Quotes and brackets always come in pairs.") {gray}
-    Text("Lines inside a Screen start with two spaces. The box adds them when you press Enter.") {gray}
+    Text("It says npm isn't found? Install Node from nodejs.org, then close that window, open it again and type the line once more.") {gray}
+    Text("Type the lines one at a time, and wait for each to finish before the next. npm install can take a minute.") {gray}
+    Text("A mistake in your app shows on its page in the browser, with the line it's on and what to change.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

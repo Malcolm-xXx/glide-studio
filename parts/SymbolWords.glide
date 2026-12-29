@@ -1,0 +1,10 @@
+-- The symbols as a Docs table: the symbol beside how to say it.
+Part(SymbolWords, group, first)
+  Card {drop}
+    Card {row, clear}
+      Text(first) {small, bold, gray}
+      Text("Say it as") {small, bold, gray}
+    List(each s in symbols if s.kind is group)
+      Card {row, clear}
+        Text(s.sign) {bold, teal}
+        Text(s.say)

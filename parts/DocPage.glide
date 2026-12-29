@@ -9,6 +9,13 @@ Part(DocPage, page, group, sum)
       Card {teal, drop}
         Text("What's the point?") {bold}
         Text(sum)
+      -- The symbols page opens with the whole table.
+      Title("The symbols") {large} if page is "The symbols"
+      SymbolWords("Symbols", "Symbol") if page is "The symbols"
+      Title("The joining words") {large} if page is "The symbols"
+      SymbolWords("Words", "Word") if page is "The symbols"
+      Title("Each one in a line") {large} if page is "The symbols"
+      SymbolLines() if page is "The symbols"
       List(each d in docs if d.name is page)
         Card {clear}
           -- Install Glide has steps before its lines, and what happens after them.
@@ -16,12 +23,14 @@ Part(DocPage, page, group, sum)
           List(each s in d.steps)
             Card {drop}
               Text(s)
-          Title("Example") {large} if not d.steps.count
+          Title("Example") {large} if not d.steps.count and page is not "The symbols"
+          Title("Now put them together") {large} if page is "The symbols"
           Title("Type these") {large} if d.steps.count
           Card {code, copy}
             List(each line in d.lines)
               Text(line)
-          Title("Then") {large} if d.after.count
+          Title("Then") {large} if d.after.count and page is not "The symbols"
+          Title("Read out loud") {large} if d.after.count and page is "The symbols"
           List(each s in d.after)
             Card {drop}
               Text(s)

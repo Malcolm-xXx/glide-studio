@@ -1,6 +1,6 @@
 -- Page 0, the front page: what Glide is, real apps, every screen,
 -- every phone, the code beside the app it makes, why Glide, Drop, Ray, then your turn.
-Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Glide is a small language that reads like plain English. Write an app, see it run as you type, and put it on any phone with one link.")
+Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Glide is a small language that reads like plain English. Write an app, watch it run, and put it on any phone with one link.")
   -- The words stay still; the picture beside them fades through what's on this site.
   Card {row, clear}
     Card {clear}
@@ -9,7 +9,7 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
       Button("Start learning") {drop} → /learn
     Slides(every: 6)
       Card {teal, drop}
-        Image("shots/first-app.jpg", light: "shots/first-app-light.jpg", about: "Lesson 1: four lines of Glide typed in, a phone running them, and Ray cheering")
+        Image("shots/first-app.jpg", light: "shots/first-app-light.jpg", about: "Lesson 1: lines of Glide typed in, a phone running them, and Ray cheering")
         Title("Ten short lessons, starting with your first app.") {normal}
         Link("Start learning", to: "/learn")
       Card {blue, drop}
@@ -71,20 +71,27 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
     Card {phone}
       Image("shots/store-home.jpg", light: "shots/store-home-light.jpg", about: "Drop's Home: Orbit Run as App of the day, then what's new this week")
 
-  -- The twelve lines beside the app they make: tap I drank one.
+  -- The whole app, all twelve lines, beside what they make: tap I drank one. Keep the two the same.
   Card {row, clear}
     Card {code}
+      Text("-- Water: eight glasses a day")
+      Text("name: \"Water\"")
+      Text("glasses is 0")
       Text("Screen(Today)")
       Text("  Title(\"Water\") {huge}")
       Text("  Text(glasses \" of 8 glasses today\") {gray}")
       Text("  Meter(glasses, of: 8) {blue}")
-      Text("  Button(\"I drank one\") → glasses is glasses + 1")
+      Text("  Button(\"I drank one\") → glasses is glasses + 1 if not glasses is 8")
+      Text("  Card if glasses is 8")
+      Text("    Title(\"Done for today\")")
+      Text("    Text(\"That's all eight. See you tomorrow.\") {gray}")
+      Text("  Button(\"Start over\") {ghost} → glasses is 0 if not glasses is 0")
 
     Card {drop, animate: slide-up}
       Title("Water") {huge}
       Text(glasses " of 8 glasses today") {gray}
       Meter(glasses, of: 8) {blue}
-      Button("I drank one") {drop} → glasses is glasses + 1 if not glasses is 8
+      Button("I drank one") → glasses is glasses + 1 if not glasses is 8
       Card if glasses is 8
         Title("Done for today")
         Text("That's all eight. See you tomorrow.") {gray}
@@ -141,7 +148,7 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
       Text("Your app's files are yours to host.") {small, gray}
     Card {teal, orb, drop}
       Title("Your first one takes minutes") {normal}
-      Text("Four lines, running as you type.") {small, gray}
+      Text("Five lines, running beside them.") {small, gray}
 
   Title(site.builtTitle.text | "Built with Glide.") {huge} if not site.builtPart.hidden
   -- A glowing story about Drop beside a picture of it, like Drop's own App of the day.
@@ -171,7 +178,7 @@ Screen(Home, title: "Glide (Glidelang): build apps in plain English", about: "Gl
 
   Card {orb, drop}
     Title(site.turnTitle.text | "Your turn.") {huge}
-    Text(site.turnText.text | "Your first app is four lines, typed by you, running as you type them.") {gray}
+    Text("Your first app is five lines, typed by you. Press Run and watch it work.") {gray}
     Button("Start learning") {drop} → /learn
 
   Divider

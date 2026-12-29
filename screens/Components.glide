@@ -31,8 +31,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Text("Badge") {gray}
       Card
         Card {code}
-          Text("Badge(\"New\") if app.isNew")
-        Text("A small label, here only when the app is new.") {gray}
+          Text("Badge(\"New\") {teal}")
+        Text("A small label. Put if at the end of its line, and it shows only when something is true.") {gray}
 
   Title("Taps") {huge}
   Text("Things people press. They work right here.") {gray}
@@ -120,8 +120,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Text("Meter") {gray}
       Card
         Card {code}
-          Text("Meter(balance, of: 100) {teal}")
-        Text("A bar filled by how much there is out of a whole. It glides when the value changes.") {gray}
+          Text("Meter(60, of: 100) {teal}")
+        Text("A bar filled by how much there is out of a whole. Put a value in place of 60, and it glides when the value changes.") {gray}
     Card {flip}
       Card
         Loader("Getting your apps")
@@ -140,8 +140,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Text("Image") {gray}
       Card
         Card {code}
-          Text("Image(\"ray.webp\", about: \"Ray waving\") {whole}")
-        Text("A picture. about: says what's in it, for people who can't see it. {whole} shows all of it.") {gray}
+          Text("Image(\"mascot/ray-cheer.webp\", about: \"Ray cheering\") {whole}")
+        Text("A picture. This one lives on this site; yours goes in your app's public folder. about: says what's in it, for people who can't see it. {whole} shows all of it.") {gray}
     Card {flip}
       Card
         Card {purple}
@@ -208,11 +208,14 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Text("One card for each thing in a list, and Otherwise when there's nothing.") {gray}
       Card
         Card {code}
-          Text("List(each app in apps)")
-          Text("  Card(Title(app.name))")
-          Text("  Otherwise")
-          Text("    Text(\"Nothing here yet\")")
-        Text("Add if to keep some: List(each app in apps if app.free).") {gray}
+          Text("snacks is empty")
+          Text("Screen(Home)")
+          Text("  Button(\"Add one\") → Add(snacks, name: \"Apple\")")
+          Text("  List(each snack in snacks)")
+          Text("    Text(snack.name)")
+          Text("    Otherwise")
+          Text("      Text(\"Nothing here yet\")")
+        Text("A whole app: tap Add one and the list grows. empty means the list starts with nothing in it.") {gray}
     Card {flip}
       Card
         Title("Upload and Video") {large}
@@ -227,15 +230,15 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {teal}
       Image("mascot/ray-cheer.webp", about: "Ray the manta ray cheering, with sparkles") {whole}
     Card {clear}
-      Title("Every line on this page works in your first app.") {large}
-      Text("Copy one from the back of a card and type it under your Screen in lesson 1. The phone runs it as you go. ") {gray}
+      Title("Now try them in your first app.") {large}
+      Text("Copy a line from the back of a card, type it under your Screen in lesson 1, and press Run. Screen and List are whole apps, so give those an empty box. Nav goes above your Screen. Upload and Video need files of their own, so keep them for later.") {gray}
   Divider
   Card {row, clear}
     Button("‹ Back: On your phone") {ghost} → /phone
     Button("Next: How it looks") → /looks
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
-    Text("Read the words under the phone. They say what's wrong and on which line.") {gray}
+    Text("A line doesn't work in lesson 1? The words under the box there say what's wrong, and on which line.") {gray}
     Text("Check your line against the card, letter by letter. Quotes and brackets always come in pairs.") {gray}
-    Text("Lines inside a Screen start with two spaces. The box adds them when you press Enter.") {gray}
+    Text("Lines inside a Screen start with two spaces. Lesson 1's box adds them when you press Enter.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

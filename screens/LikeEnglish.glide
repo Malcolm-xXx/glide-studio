@@ -90,7 +90,7 @@ Screen(LikeEnglish, in: Learn, title: "A programming language that looks like En
       Title("Not made for") {normal}
       Text("Big 3D games, data science, or programs that run on a server. Glide is also new, so fewer people can help than with Python.") {gray}
 
-  Title("Write your first four lines.") {huge}
+  Title("Write your first five lines.") {huge}
   Text("Lesson 1 runs in your browser. There's nothing to install and no account to make.") {gray}
   Card {row, clear}
     Button("Start lesson 1") {drop} → /first

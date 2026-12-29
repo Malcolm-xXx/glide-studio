@@ -1,0 +1,12 @@
+-- Every symbol, how to say it, and a line that uses it read out loud. The list is public/lists/symbols.json.
+-- This one, in Learn, shows only the few marked start. The Docs have them all as tables: SymbolWords and SymbolLines.
+Part(SymbolTable)
+  Card {drop}
+    List(each s in symbols if s.start)
+      Card {row, clear}
+        Title(s.sign) {large, teal}
+        Card {clear}
+          Text(s.say) {bold}
+          Card {code}
+            Text(s.line)
+          Text(s.read) {gray}

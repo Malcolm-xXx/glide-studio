@@ -8,6 +8,7 @@ Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", 
   Card {row, clear}
     Card {code}
       Badge("Snacks.glide") {gray}
+      Text("snacks is Data(\"snacks.json\")")
       Text("Screen(Snacks)")
       Text("  Title(\"Snacks\") {huge}")
       Text("  List(each snack in snacks)")
@@ -34,7 +35,7 @@ Screen(Screens, in: Learn, title: "Add screens and move between them · Glide", 
           Badge("Healthy") {green} if s.healthy
           Text("$" s.price " each") {gray}
           Button("Add to basket") → Toast("In your basket")
-  Text("→ /snack goes to the Snack screen, and [snack] takes the one you tapped along with it. The Snack screen names it in its own brackets, Screen(Snack[snack]), and uses it like any value.") {gray}
+  Text("snacks.json is the file from lesson 5. → /snack goes to the Snack screen, and [snack] takes the one you tapped along with it. The Snack screen names it in its own brackets, Screen(Snack[snack]), and uses it like any value.") {gray}
 
   Title("Getting around") {huge}
   Text("Tap a card to see the line that does it.") {gray}

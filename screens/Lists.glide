@@ -40,6 +40,17 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address Â
           Badge("Healthy") {green} if s.healthy
           Text("$" s.price) {gray}
   Text("The first line reads the file. List makes one Card for each snack, and the lines under it say what each Card shows, with snack standing for the one it's on. Add if to keep only some.") {gray}
+  Card {row, clear}
+    Card {clear}
+      Title("The file it reads") {large}
+      Text("Make a file called snacks.json in your app's public folder, and put this in it. Each line is one snack: its id, its name, its price, and whether it's healthy.") {gray}
+    Card {code, copy}
+      Badge("public/snacks.json") {gray}
+      Text("[")
+      Text("  { \"id\": 1, \"name\": \"Apple\", \"price\": 1, \"healthy\": true },")
+      Text("  { \"id\": 2, \"name\": \"Crisps\", \"price\": 2, \"healthy\": false },")
+      Text("  { \"id\": 3, \"name\": \"Banana\", \"price\": 1, \"healthy\": true }")
+      Text("]")
 
   Title("Where a list lives") {huge}
   Text("The same Data line reads all three. Glide tells them apart by how the name looks.") {gray}
@@ -176,5 +187,5 @@ Screen(Lists, in: Learn, title: "Show a list from a file, table or web address Â
     Title("Stuck? Try these.") {large}
     Text("A file name needs its ending, like \"snacks.json\". A table is just its name, like \"apps\".") {gray}
     Text("Inside a List, use the word after each for the item it's on: snack.name, not snacks.name.") {gray}
-    Text("A table needs supabase: and supabaseKey: in app.glide. The words under the phone say so if they're missing.") {gray}
+    Text("A table needs supabase: and supabaseKey: in app.glide. Glide tells you if they're missing.") {gray}
     Link("Open the cheat sheet", to: "/symbols")
