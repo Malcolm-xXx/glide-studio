@@ -246,6 +246,22 @@ Screen(Phone, in: Learn, title: "Put your app on your phone · Glide", about: "M
       Title("Keep publish.json") {normal}
       Text("Glide makes this small file in your folder the first time. It remembers your app's address, so don't delete it.") {gray}
 
+  Title("Coming back another day") {huge}
+  Text("Closed the terminal, or turned your computer off? Your app is safe in its folder. You don't make it again, you just start it again.") {gray}
+  Card {row, clear}
+    Card
+      Title("1. Start it again") {normal}
+      Text("Open the terminal, like the first time. Type these two lines, one at a time, and press Enter ↵ after each:") {gray}
+      Card {code, copy}
+        Text("cd water")
+      Card {code, copy}
+        Text("npm run dev")
+      Text("Then open the address it shows in your browser.") {gray}
+    Card
+      Title("2. Open your code") {normal}
+      Text("Open VS Code. Your folder is usually still there. If not, press File, then Open Folder, and pick water.") {gray}
+      Text("Change something, save, and look at your browser. When you like it, stop the app with ⌃ Ctrl C and type npx glide publish.") {gray}
+
   Title("Now try it with no signal.") {huge}
   Card {row, clear}
     Card {teal}

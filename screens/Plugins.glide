@@ -26,6 +26,7 @@ Screen(Plugins, in: Learn, title: "Make your own parts · Glide", about: "Write 
       Weather("Lagos", "Sunny")
       Weather("Oslo", "Snow")
       Weather("Tokyo", "Rain")
+  Text("To try it, make a folder called parts: in VS Code, right-click the empty space under your files, press New Folder, and type parts. It stands beside screens, not inside it. Then right-click parts, press New File, and call it Weather.glide.") {gray}
   Text("Change the Card to purple in one place, and all three change. That's the whole point.") {gray}
 
   Card {row, teal}

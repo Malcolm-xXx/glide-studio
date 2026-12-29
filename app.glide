@@ -50,18 +50,22 @@ demoLevel is 60
 lookSize is "Large"
 boardPick is ""
 lookColor is "Teal"
--- Lesson 5: a short list of snacks, kept in a file, and which ones the phone shows.
+-- Lesson 7: the notes written on its phone, and the one being typed.
+demoNotes is empty
+demoNote is ""
+-- Lesson 7: a short list of snacks, kept in a file, and which ones the phone shows.
 snacks is Data("lists/snacks.json")
 snackShow is "All"
--- Lesson 6: the snack the phone has open. Lesson 7: how many times Ray has been clapped.
+-- Lesson 7: the snack the phone has open. Lesson 6: whether its Help page is open. Lesson 5: how many times Ray has been clapped.
 chosen is ""
+helpOpen is false
 claps is 0
--- Lesson 7: taps kept on this device, a dice, and a short countdown.
+-- Lesson 5: taps kept on this device, a dice, and a short countdown.
 remember keptTaps is 0
 rolled is 6
 countdown is 10
 counting is false
--- Lesson 7: the two-step drawer, on its second step.
+-- Lesson 5: the two-step drawer, on its second step.
 stayStep is false
 
 -- Plugins: the list (in a file), what's typed in its search, the kind that's picked, the tab that's open, and what the phone has heard and found.

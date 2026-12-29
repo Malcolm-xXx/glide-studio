@@ -1,26 +1,19 @@
--- Lesson 10, Put it in Drop: build it, put it online, send the link. Then it's on people's phones.
+-- Lesson 10, Put it in Drop: put it online, send the link. Then it's on people's phones.
 Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide", about: "Build your app, put it on a web host, and share one link that works on every device. Then put it in Drop.")
   Text("Lesson 10 of 10: Put it in Drop") {gray}
   Meter(10, of: 10) {teal}
   Title(site.publishTitle.text | "Put your app on people's phones.") {giant}
-  Text(site.publishText.text | "Three steps: build it, put it online, and send its link to Drop. Then anyone can find it, tap Install, and have it on their home screen.") {gray}
+  Text("Two steps: put your app online, and send its link to Drop. Then anyone can find it, tap Install, and have it on their home screen.") {gray}
 
-  Card {row, clear}
-    Card
-      Badge("1") {teal}
-      Title("Build it.") {large}
-      Text("One command turns your app into the finished one: small, quick to open, installable and working offline. It puts it all in a folder called dist.") {gray}
-      Card {code, copy}
-        Text("npm run build")
-    Card
-      Badge("2") {teal}
-      Title("Put it online.") {large}
-      Text("One more command puts it online for free and shows you its address. The first time, your browser opens so you can make a free account.") {gray}
-      Card {code, copy}
-        Text("npx glide publish")
+  Card
+    Badge("1") {teal}
+    Title("Put it online.") {large}
+    Text("Type this in your app's folder. Glide finishes your app, puts it online for free, and shows you its address. Did it in lesson 2? Type it again if you changed something. The address stays the same.") {gray}
+    Card {code, copy}
+      Text("npx glide publish")
   Card {row, clear}
     Card {clear}
-      Badge("3") {teal}
+      Badge("2") {teal}
       Title("Send it to Drop.") {huge}
       Text("Drop is the store for Glide apps. Tap Put your app in Drop, sign in with your email, and paste the address. Drop reads your app's name, icon and screenshots by itself, and gives it a page like this one, with a Get button.") {gray}
     Card {purple}
@@ -104,8 +97,8 @@ Screen(Publish, in: Learn, title: "Publish an app without the App Store · Glide
     Button("‹ Back: Plugins") {ghost} → /plugins
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
-    Text("Type npm run build in your app's folder, the one with app.glide in it.") {gray}
+    Text("Type npx glide publish in your app's folder, the one with app.glide in it. In the terminal, cd water takes you there.") {gray}
     Text("Drop needs an address that starts with https://. npx glide publish gives you one.") {gray}
     Text("Changed your app? Type npx glide publish again. The address stays the same.") {gray}
-    Text("Flash tells you if your icon is missing, not square, or too small, before you send it.") {gray}
+    Text("Glide tells you if your icon is missing, not square, or too small, before you send it.") {gray}
     Link("Open the cheat sheet", to: "/symbols")

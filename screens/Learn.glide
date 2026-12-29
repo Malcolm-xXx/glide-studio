@@ -68,22 +68,22 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
         Card {clear}
           Title("How it looks") {normal}
           Text("Sizes, colors, layout and motion.") {small, gray}
-      Card {row, drop} → /lists
+      Card {row, drop} → /actions
         Title("05") {outline}
         Card {clear}
-          Title("Real data") {normal}
-          Text("Lists from a file, a table or the web, and saving what people do.") {small, gray}
+          Title("Actions") {normal}
+          Text("What happens when someone taps.") {small, gray}
     Card {clear}
       Card {row, drop} → /screens
         Title("06") {outline}
         Card {clear}
           Title("Screens") {normal}
-          Text("Moving between them, and taking things along.") {small, gray}
-      Card {row, drop} → /actions
+          Text("Moving between them, and giving your app a menu.") {small, gray}
+      Card {row, drop} → /lists
         Title("07") {outline}
         Card {clear}
-          Title("Actions") {normal}
-          Text("What happens when someone taps.") {small, gray}
+          Title("Real data") {normal}
+          Text("Lists people make and keep, lists from a file, and lists online.") {small, gray}
       Card {row, drop} → /notifications
         Title("08") {outline}
         Card {clear}

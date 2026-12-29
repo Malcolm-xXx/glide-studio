@@ -1,13 +1,13 @@
--- Lesson 7, Actions: → says what happens when someone taps. Change a value, show a message, open a drawer, and chain them.
+-- Lesson 5, Actions: → says what happens when someone taps. Change a value, show a message, open a drawer, and chain them.
 Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Count taps, remember things on the phone, roll a dice and open a drawer, in plain English.")
-  Text("Lesson 7 of 10: Actions") {gray}
-  Meter(7, of: 10) {teal}
+  Text("Lesson 5 of 10: Actions") {gray}
+  Meter(5, of: 10) {teal}
   Title(site.actionsTitle.text | "Make taps do things.") {giant}
   Text(site.actionsText.text | "The arrow → means \"when this is tapped\". What comes after it happens. Clap for Ray on the phone, and watch each line do its part.") {gray}
 
   Card {row, clear}
-    Card {code}
-      Badge("show.glide") {gray}
+    Card {code, copy}
+      Badge("Ray's show") {gray}
       Text("claps is 0")
       Text("")
       Text("Screen(Show)")
@@ -30,9 +30,13 @@ Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Cou
         Text("Every clap is counted. Clap five times for an encore.") {gray}
       Button("Start over") {ghost} → claps is 0 if not claps is 0
   Text("claps is claps + 1 changes a value, and everything that shows it changes too. then: adds a second thing to do. if at the end of a line means that line is only there when it's true.") {gray}
+  Card {teal}
+    Title("Try it yourself") {large}
+    Text("Copy the code above. Open lesson 1, put it in the box in place of what's there, and press Run. Then change something: let Encore! come after 3 claps.")
+    Link("Open the box in lesson 1", to: "/first")
 
   Title("What a tap can do") {huge}
-  Text("Everything after → is one of these, or a few chained with then:. When a line changes a value, like count, set it up first: count is 0, above your Screen.") {gray}
+  Text("Everything after → is one of these, or a few chained with then:. When a line changes a value, like count, set it up first, on a line above your Screen: count is 0.") {gray}
   Card {row, clear}
     Card
       Title("Change a value") {normal}
@@ -92,11 +96,12 @@ Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Cou
       Title("Go to a screen") {normal}
       Card {code}
         Text("→ /saved")
+      Text("The next lesson shows how to make one.") {small, gray}
     Card
       Title("Save to a table") {normal}
       Card {code}
         Text("→ Add(\"notes\", text: note)")
-      Text("From lesson 5.") {small, gray}
+      Text("Lesson 7 shows what a table is.") {small, gray}
     Card
       Title("Keep an app") {normal}
       Card {code}
@@ -111,7 +116,7 @@ Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Cou
       Title("Send a notification") {normal}
       Card {code}
         Text("→ Notify(\"Water\", \"Time for a glass\")")
-      Text("Next lesson.") {small, gray}
+      Text("Lesson 8 shows how.") {small, gray}
 
   Title("When it doesn't work") {huge}
   Card {row, clear}
@@ -122,11 +127,11 @@ Screen(Actions, in: Learn, title: "Make buttons do things · Glide", about: "Cou
 
   Divider
   Card {row, clear}
-    Button("‹ Back: Screens") {ghost} → /screens
-    Button("Next: Notifications") → /notifications
+    Button("‹ Back: How it looks") {ghost} → /looks
+    Button("Next: Screens") → /screens
   Button("I'm stuck") {ghost} → Sheet
     Title("Stuck? Try these.") {large}
     Text("→ is an arrow. If your keyboard has none, type -> and Glide reads it the same.") {gray}
-    Text("A value has to be set up before → can change it: claps is 0 near the top of app.glide.") {gray}
+    Text("A value has to be set up before → can change it: claps is 0, on a line above your Screen, in the same file.") {gray}
     Text("is changes a value after →, and checks one after if: → claps is 0, but if claps is 5.") {gray}
     Link("Open the cheat sheet", to: "/symbols")
