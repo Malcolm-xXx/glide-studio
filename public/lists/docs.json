@@ -855,6 +855,10 @@
       {
         "word": "{center}",
         "means": "Puts it in the middle. {left} and {right} work too"
+      },
+      {
+        "word": "{bottom right}",
+        "means": "Pins it to a corner of its Card or the screen, like a + button. The other corners work too"
       }
     ],
     "path": "/docs-button",
@@ -1040,6 +1044,10 @@
       {
         "word": "{sign}",
         "means": "On a Badge: a cardboard sign, tilted a little"
+      },
+      {
+        "word": "{top right}",
+        "means": "Pins a Badge to a corner of its Card, like New over a picture. The other corners work too"
       }
     ],
     "path": "/docs-small-parts",
@@ -1424,6 +1432,10 @@
       {
         "word": "{left}  {center}  {right}",
         "means": "Puts words, a Button or a picture on that side. On a Card, everything inside it"
+      },
+      {
+        "word": "{top right}",
+        "means": "Pins a part to a corner of its Card, or of the screen when it sits straight on a Screen. Also {top left}, {bottom left} and {bottom right}. Nothing makes room for it, so keep it small"
       },
       {
         "word": "{space: 20}",

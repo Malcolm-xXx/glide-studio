@@ -129,6 +129,19 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
         Text("  Title(\"Well done\") {large}")
         Text("  Text(\"You drank eight glasses.\")")
         Text("  Button(\"Share\")")
+    Card
+      Title("In a corner") {large}
+      Text("Say top or bottom, then left or right. The part sits on top of what's in the Card.") {gray}
+      Card
+        Image("mascot/ray-wave.webp", about: "Ray the manta ray waving") {whole, small, center}
+        Badge("New") {top right}
+        Button("+") {bottom right}
+      Card {code}
+        Text("Card")
+        Text("  Image(\"ray.webp\", about: \"Ray\") {whole, small, center}")
+        Text("  Badge(\"New\") {top right}")
+        Text("  Button(\"+\") {bottom right}")
+      Text("Straight on a Screen, not in a Card, it goes to a corner of the whole screen and stays there while you scroll. Use a Button or a Badge for that: the page slides under it, so plain words get hard to read.") {gray}
   Card {row, clear}
     Card
       Title("Room around it") {large}
