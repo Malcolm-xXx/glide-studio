@@ -2,13 +2,13 @@
 Part(DocGroup, g, page, group)
   Card {row, clear} → docShut is g  if g is group and docShut is not g
     Text(g) {bold}
-    Badge("⌄")
+    Badge("∨") {small}
   Card {row, clear} → docShut is ""  if g is group and docShut is g
     Text(g) {bold}
     Badge("›")
   Card {row, clear} → docGroup is ""  if docGroup is g and g is not group
     Text(g) {bold}
-    Badge("⌄")
+    Badge("∨") {small}
   Card {row, clear} → docGroup is g  if docGroup is not g and g is not group
     Text(g) {bold, gray}
     Badge("›")
