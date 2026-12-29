@@ -60,10 +60,11 @@ Screen(Diary, in: Learn, title: "Build a diary app that saves online · Glide", 
       Text("  using (owner = auth.uid()) with check (owner = auth.uid());")
     Text("The last lines are the rule that keeps each diary private. Supabase checks it, so nobody can get around it.") {gray}
   Card {clear} if diaryHome is "My own server"
-    Text("Start with a practice server on your own computer. Open a second terminal in your app's folder, and type these one at a time. The first terminal keeps running your app.") {gray}
+    Text("Start with a practice server on your own computer. Open a second terminal, type cd and a space, drag your app's folder onto it, and press Enter ↵. Then copy these one at a time. The first terminal keeps running your app.") {gray}
     Card {code, copy}
       Badge("In the terminal") {gray}
       Text("curl -o server.mjs https://glidelang.dev/server.mjs")
+    Card {code, copy}
       Text("node server.mjs")
     Text("When it says Ready, put its address in app.glide.") {gray}
     Card {code, copy}

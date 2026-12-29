@@ -20,22 +20,111 @@
   {
     "name": "Install Glide",
     "group": "Get started",
-    "sum": "Four short commands make your first app and open it. You need a computer and Node, which is free.",
+    "sum": "A few short lines make your first app and open it. You need a computer and Node, which is free.",
     "steps": [
-      "Get Node from nodejs.org, version 20 or newer. Pick the one marked LTS and install it like any other program.",
-      "Open the terminal, the window where you type commands. On a Mac it is called Terminal. On Windows it is called Command Prompt.",
-      "Type the lines below one at a time, and press Enter after each. my-app is your app's name, so change it if you like."
+      {
+        "title": "Get Node",
+        "says": "Glide runs on Node, which is free.",
+        "points": [
+          "Open the Node page below.",
+          "Scroll past the box of code. You don't need it.",
+          "Press the green button. On a Mac it says macOS Installer (.pkg), and on Windows it says Windows Installer (.msi)."
+        ],
+        "link": "Open the Node page",
+        "to": "https://nodejs.org/en/download"
+      },
+      {
+        "title": "Install it",
+        "points": [
+          "Open the file you got.",
+          "Press Continue, or Next on Windows, until it's done.",
+          "If it asks for your computer's password, that's normal."
+        ]
+      },
+      {
+        "title": "On a Mac, open the terminal",
+        "says": "It's a window where you type a line and your computer does it.",
+        "points": [
+          "Hold ⌘ Cmd and press Space, the long key at the bottom.",
+          "Type Terminal.",
+          "Press Enter ↵. On many Macs this key says return."
+        ]
+      },
+      {
+        "title": "On Windows, open the terminal",
+        "says": "It's called Command Prompt.",
+        "points": [
+          "Press ⊞, the Windows key.",
+          "Type cmd.",
+          "Press Enter ↵."
+        ]
+      }
     ],
-    "lines": [
-      "npm create glide my-app",
-      "cd my-app",
-      "npm install",
-      "npm run dev"
+    "typed": [
+      {
+        "title": "Check that Node is ready",
+        "line": "node -v",
+        "sees": "Did you just install Node? Close the terminal and open a new one first. A number like v26.15.1 means Node is ready. Yours should be 22.19 or higher."
+      },
+      {
+        "title": "Make your app",
+        "line": "npm create glide my-app",
+        "sees": "The first time, it asks Ok to proceed? Type y and press Enter ↵. When it says Made my-app, there's a new folder with your app inside. my-app is the name, so change it if you like."
+      },
+      {
+        "title": "Go into its folder",
+        "line": "cd my-app",
+        "sees": "This goes into the folder. Nothing is printed, but the start of the line now says my-app."
+      },
+      {
+        "title": "Get Glide's pieces",
+        "line": "npm install",
+        "sees": "It can take a minute. The word added means it worked. Skip any lines that start with npm warn."
+      },
+      {
+        "title": "See your app",
+        "line": "npm run dev",
+        "sees": "You see an address, like http://localhost:5180. Copy it into your browser and your app is there."
+      }
     ],
-    "after": [
-      "The last line shows an address, like http://localhost:5180. Open it in your browser and your app is there.",
-      "Open the my-app folder in any text editor, change a line in screens/Home.glide and save. The page changes by itself.",
-      "When you want the finished app to share, type npm run build."
+    "firstDemo": "shots/computer-node.mp4",
+    "firstDemoAbout": "A replaying demo of installing Node. Open nodejs.org/en/download, scroll past the code, press the green Installer button, open the file, press Continue until it is done, then type node -v in a new terminal and see a number.",
+    "firstDemoNote": "This is a drawing of the steps. The real page and installer look a little different.",
+    "thenDemo": "shots/computer-dev.mp4",
+    "thenDemoAbout": "A replaying demo. Type npm run dev, open the address it shows, then open Home.glide in the screens folder, paste new code and save. The app in the browser changes by itself.",
+    "thenDemoNote": "Save the file, and the app beside it changes.",
+    "demo": "shots/computer-create.mp4",
+    "demoAbout": "A replaying demo of a terminal. Type npm create glide water, type y when it asks, type cd water, then type npm install.",
+    "demoNote": "Here the app is called water. Yours has the name you typed.",
+    "then": [
+      {
+        "title": "Leave the terminal open",
+        "says": "Your app runs as long as it's open. To stop your app, hold ⌃ Ctrl and press C there. It's Ctrl on a Mac too."
+      },
+      {
+        "title": "Open your code",
+        "points": [
+          "Get VS Code, a free app for writing code.",
+          "In it, press File, then Open Folder, and pick my-app.",
+          "Open screens, then Home.glide."
+        ],
+        "link": "Set up VS Code for Glide",
+        "to": "/docs-vs-code"
+      },
+      {
+        "title": "Change something",
+        "points": [
+          "Change a word between two quote marks.",
+          "Save: hold ⌘ and press S on a Mac, or hold Ctrl and press S on Windows.",
+          "Look at your browser. The page has changed by itself."
+        ]
+      },
+      {
+        "title": "Ready to share it?",
+        "says": "One more line puts your app online, for free.",
+        "link": "Put it online",
+        "to": "/docs-put-it-online"
+      }
     ],
     "prev": "The symbols",
     "next": "Run an app",
@@ -48,13 +137,48 @@
     "name": "Run an app",
     "group": "Get started",
     "sum": "An app is a folder with an app.glide file in it. npm run dev shows it as you type, and npm run build gets it ready to share.",
-    "lines": [
-      "npm run dev",
-      "npm run build"
+    "steps": [
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      },
+      {
+        "title": "Is your app already running there?",
+        "says": "Stop it before you type another line. Hold ⌃ Ctrl and press C. It's Ctrl on a Mac too, not ⌘."
+      }
     ],
-    "after": [
-      "npm run dev tells you when a newer Glide is out, at most once a day. It only asks npm for the latest version number, and it never updates by itself.",
-      "Don't want the notice? Set GLIDE_UPDATES=off on your computer."
+    "typed": [
+      {
+        "title": "See your app while you work",
+        "line": "npm run dev",
+        "sees": "Shows your app while you work. Copy the address it gives you into your browser. Every time you save, the page changes by itself."
+      },
+      {
+        "title": "Finish it",
+        "line": "npm run build",
+        "sees": "Gets your app ready to share. The word Built means it worked, and the finished app is in a new folder called dist."
+      }
+    ],
+    "demo": "shots/computer-build.mp4",
+    "demoAbout": "A replaying demo of a terminal. Type npm run build, wait for the word Built, and the finished app is in a folder called dist.",
+    "demoNote": "This is npm run build.",
+    "then": [
+      {
+        "title": "When a newer Glide is out",
+        "says": "npm run dev tells you, at most once a day. It only asks npm for the latest version number, and it never updates by itself."
+      },
+      {
+        "title": "Don't want the notice?",
+        "says": "Set GLIDE_UPDATES=off on your computer."
+      }
     ],
     "prev": "Install Glide",
     "next": "Glide in VS Code",
@@ -68,10 +192,32 @@
     "group": "Get started",
     "sum": "A free extension colors your Glide code, so names, words and numbers are easy to tell apart. It takes about a minute to add.",
     "steps": [
-      "Open VS Code. If you don't have it, get it free from code.visualstudio.com.",
-      "Press Extensions, the four small squares on the left side.",
-      "Type Glidelang in the search box. Pick the one with the green diamond, made by Glidelang, and press Install.",
-      "Make a new file, save it as app.glide, and type the lines below."
+      {
+        "title": "Open VS Code",
+        "says": "Don't have it yet? It's free.",
+        "link": "Get VS Code",
+        "to": "https://code.visualstudio.com"
+      },
+      {
+        "title": "Find the extension",
+        "points": [
+          "Press Extensions, the four small squares on the left side.",
+          "Type Glidelang in the search box.",
+          "Pick the one with the green diamond, made by Glidelang."
+        ]
+      },
+      {
+        "title": "Add it",
+        "says": "Press Install. It takes a few seconds."
+      },
+      {
+        "title": "Try it",
+        "points": [
+          "Press File, then New Text File.",
+          "Save it as app.glide: hold ⌘ and press S on a Mac, or hold Ctrl and press S on Windows.",
+          "Type the lines below."
+        ]
+      }
     ],
     "lines": [
       "waves is 0",
@@ -80,10 +226,23 @@
       "  Text(\"You waved \" waves \" times\")",
       "  Button(\"Wave\") → waves is waves + 1"
     ],
-    "after": [
-      "The lines turn into colors as you type. If they stay plain, check that the file's name ends in .glide, then close VS Code and open it again.",
-      "Using Cursor, Windsurf or VSCodium? They have their own store. Search for Glide Language there, made by glidelang.",
-      "To see your app next to your code, open the terminal in VS Code and type npm run dev in your app's folder."
+    "then": [
+      {
+        "title": "See the colors?",
+        "says": "The lines turn into colors as you type. If they stay plain, check that the file's name ends in .glide, then close VS Code and open it again."
+      },
+      {
+        "title": "See your app next to your code",
+        "points": [
+          "Press Terminal at the top, then New Terminal.",
+          "Type npm run dev.",
+          "Press Enter ↵."
+        ]
+      },
+      {
+        "title": "Using Cursor, Windsurf or VSCodium?",
+        "says": "They have their own store. Search for Glide Language there, made by glidelang."
+      }
     ],
     "prev": "Run an app",
     "next": "Your first app",
@@ -98,16 +257,19 @@
       },
       {
         "word": "Moving in",
-        "means": "Press Enter after a Screen, Card or List and the next line moves two spaces in."
+        "means": "Press Enter ↵ after a Screen, Card or List and the next line moves two spaces in."
       },
       {
         "word": "Notes",
-        "means": "Press Command and / on a Mac, or Ctrl and / on Windows, to turn a line into a note."
+        "means": "Press ⌘ Cmd and / on a Mac, or Ctrl and / on Windows, to turn a line into a note."
       }
     ],
     "path": "/docs-vs-code",
     "prevPath": "/docs-run-an-app",
-    "nextPath": "/docs-first-app"
+    "nextPath": "/docs-first-app",
+    "firstDemo": "/shots/computer-vscode.mp4",
+    "firstDemoAbout": "Finding Glidelang in VS Code, pressing Install, and typing Glide code that shows in colors",
+    "firstDemoNote": "This is a drawing of the steps. On a Mac, File is at the very top of the screen."
   },
   {
     "name": "Your first app",
@@ -233,19 +395,56 @@
     "group": "Get started",
     "sum": "AI tools can learn Glide from its guide, and you can read what they write. New apps come with a guide called AGENTS.md that many AI coding tools read by themselves.",
     "steps": [
-      "New app? The guide is already in its folder, so there is nothing to do.",
-      "Older app? Open its folder in the terminal and type the two lines below. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
-      "After that, npm run dev and npm run build update the guide each time you get a newer Glide."
+      {
+        "title": "Made your app lately?",
+        "says": "The guide is already in its folder. Skip to Then, below."
+      },
+      {
+        "title": "Older app? Go into its folder",
+        "says": "The two lines below add the guide. Anything you wrote in AGENTS.md or CLAUDE.md stays.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npm install @glide-dev/cli@latest",
-      "npx glide ai"
+    "typed": [
+      {
+        "title": "Get the newest Glide",
+        "line": "npm install @glide-dev/cli@latest",
+        "sees": "Gets the newest Glide. The word added or changed means it worked."
+      },
+      {
+        "title": "Add the guide",
+        "line": "npx glide ai",
+        "sees": "Puts the guide in your app's folder."
+      }
     ],
-    "after": [
-      "Tell your AI what you want in your own words, like: make a screen that counts how many pages I read today.",
-      "Read the .glide files it wrote, out loud if it helps. If a line doesn't say what you meant, ask for a change.",
-      "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them.",
-      "Using an AI chat instead? Give it glidelang.dev/llms.txt first. It's the same guide."
+    "then": [
+      {
+        "title": "Tell your AI what you want",
+        "says": "Use your own words, like: make a screen that counts how many pages I read today."
+      },
+      {
+        "title": "Read what it wrote",
+        "says": "Open the .glide files, and read them out loud if it helps. If a line doesn't say what you meant, ask for a change."
+      },
+      {
+        "title": "Look for mistakes",
+        "says": "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them."
+      },
+      {
+        "title": "Using an AI chat instead?",
+        "says": "Give it glidelang.dev/llms.txt first. It's the same guide."
+      },
+      {
+        "title": "Keeping the guide new",
+        "says": "npm run dev and npm run build update it each time you get a newer Glide."
+      }
     ],
     "prev": "App settings",
     "next": "Values that change",
@@ -703,7 +902,7 @@
   {
     "name": "Image and Video",
     "group": "Parts",
-    "sum": "An Image shows a picture and a Video plays a short clip without sound. Keep the files in the public folder, and say what they show with about: for people who cannot see them.",
+    "sum": "An Image shows a picture and a Video plays a short clip without sound. On a computer, the button in a Video's corner makes it bigger, and puts it back. Keep the files in the public folder, and say what they show with about: for people who cannot see them.",
     "lines": [
       "Screen(Home)",
       "  Image(\"images/beach.jpg\", about: \"A quiet beach\") {whole}",
@@ -1625,18 +1824,49 @@
     "group": "Data",
     "sum": "Supabase keeps your lists online. Two lines in app.glide connect your app to it.",
     "steps": [
-      "Make a free account at supabase.com, then make a new project. Any name works. The free plan allows two at a time.",
-      "In the project, open Project Settings, then Data API. Copy the address under API URL. Paste it just as it is.",
-      "Open API Keys, next to it. Copy the publishable key. It starts with sb_publishable_.",
-      "Put both in app.glide, as below."
+      {
+        "title": "Make a project",
+        "points": [
+          "Make a free account at Supabase.",
+          "Make a new project. Any name works. The free plan allows two at a time."
+        ],
+        "link": "Open Supabase",
+        "to": "https://supabase.com"
+      },
+      {
+        "title": "Copy its address",
+        "points": [
+          "Open Project Settings, then Data API.",
+          "Copy the address under API URL. Keep it just as it is."
+        ]
+      },
+      {
+        "title": "Copy its key",
+        "points": [
+          "Open API Keys, next to it.",
+          "Copy the publishable key. It starts with sb_publishable_."
+        ]
+      },
+      {
+        "title": "Put both in app.glide",
+        "says": "Use the lines below, with your own address and key between the quote marks."
+      }
     ],
     "lines": [
       "supabase: \"https://your-project.supabase.co\"",
       "supabaseKey: \"sb_publishable_...\""
     ],
-    "after": [
-      "The publishable key is safe in your app. Never use the secret key: Glide stops you if you try.",
-      "Next, make a table for your app to read. The next page has one to copy."
+    "then": [
+      {
+        "title": "Use only the publishable key",
+        "says": "It's safe in your app. Never use the secret key: Glide stops you if you try."
+      },
+      {
+        "title": "Make a table",
+        "says": "Your app needs one to read. The next page has one to copy.",
+        "link": "Make a private table",
+        "to": "/docs-private-table"
+      }
     ],
     "prev": "Choose a backend",
     "next": "Make a private table",
@@ -1659,8 +1889,22 @@
     "group": "Data",
     "sum": "A table is a list kept online. This one is a diary where people only ever see their own notes.",
     "steps": [
-      "In your Supabase project, open the SQL Editor.",
-      "Copy the lines below into it, and press Run. This part is not Glide. It is SQL, the language tables are made with, and you only need it once."
+      {
+        "title": "Open the SQL Editor",
+        "says": "It's in your Supabase project, in the menu on the left."
+      },
+      {
+        "title": "Make the table",
+        "points": [
+          "Copy all the lines below.",
+          "Paste them in the SQL Editor.",
+          "Press Run."
+        ]
+      },
+      {
+        "title": "What are these lines?",
+        "says": "This part is not Glide. It's SQL, the language tables are made with, and you only need it once."
+      }
     ],
     "lines": [
       "create table diary (",
@@ -1674,9 +1918,15 @@
       "create policy \"Only my own notes\" on diary for all to authenticated",
       "  using (owner = auth.uid()) with check (owner = auth.uid());"
     ],
-    "after": [
-      "Your app can use it now: diary is Data(\"diary\").",
-      "For another table, change diary to its name and text to what you keep in it. Leave the rest."
+    "then": [
+      {
+        "title": "Use it in your app",
+        "says": "Write diary is Data(\"diary\") in your app."
+      },
+      {
+        "title": "Want another table?",
+        "says": "Change diary to its name, and text to what you keep in it. Leave the rest."
+      }
     ],
     "prev": "Connect Supabase",
     "next": "Sign people in",
@@ -1703,8 +1953,18 @@
     "group": "Data",
     "sum": "People type their email, get a code, and they are in. There are no passwords, and the first time makes their account.",
     "steps": [
-      "With your own server, this works as it is. Your server sends the code.",
-      "With Supabase, open Authentication, then URL Configuration. Add http://localhost:5180/** under Redirect URLs, and your app's own address when it has one."
+      {
+        "title": "Have your own server?",
+        "says": "This works as it is. Your server sends the code."
+      },
+      {
+        "title": "Using Supabase?",
+        "points": [
+          "Open Authentication, then URL Configuration.",
+          "Under Redirect URLs, add http://localhost:5180/**",
+          "Add your app's own address too, when it has one."
+        ]
+      }
     ],
     "lines": [
       "email is \"\"",
@@ -1719,9 +1979,18 @@
       "  Text(\"Signed in as \" me.email) if signedIn",
       "  Button(\"Sign out\") → signOut if signedIn"
     ],
-    "after": [
-      "At first, Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in.",
-      "Before other people use your app, set up your own email service in Supabase, in Authentication, under Emails, then SMTP Settings. Then put {{ .Token }} in the Magic link or OTP and Confirm sign up emails, and they show the code."
+    "then": [
+      {
+        "title": "While you try it",
+        "says": "Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in."
+      },
+      {
+        "title": "Before other people use it",
+        "points": [
+          "In Supabase, open Authentication, Emails, then SMTP Settings, and set up your own email service.",
+          "Put {{ .Token }} in the Magic link or OTP email and in the Confirm sign up email. Now they show the code."
+        ]
+      }
     ],
     "prev": "Make a private table",
     "next": "Use your own server",
@@ -1748,17 +2017,51 @@
     "group": "Data",
     "sum": "Have a server, or a friend who writes them? Give Glide its address, and every word works the same. This starts a practice server on your computer.",
     "steps": [
-      "Open a second terminal in your app's folder. The first one keeps running your app.",
-      "Type the lines below. The first gets the practice server, and the second starts it."
+      {
+        "title": "Open a second terminal",
+        "says": "The first one keeps running your app."
+      },
+      {
+        "title": "Go into your app's folder there",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Type cd, then a space.",
+          "Drag your app's folder onto the new terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "curl -o server.mjs https://glidelang.dev/server.mjs",
-      "node server.mjs"
+    "typed": [
+      {
+        "title": "Get the practice server",
+        "line": "curl -o server.mjs https://glidelang.dev/server.mjs",
+        "sees": "Gets the practice server and puts it in your app's folder."
+      },
+      {
+        "title": "Start it",
+        "line": "node server.mjs",
+        "sees": "Starts it. When it says Ready, it's working. Leave this terminal open."
+      }
     ],
-    "after": [
-      "It says Ready. Put server: \"http://localhost:3000\" in app.glide, and take out supabase: and supabaseKey: if you have them.",
-      "When someone asks for a code, it shows in this terminal. No email is sent.",
-      "The practice server forgets everything when it stops, so it is only for trying things out."
+    "then": [
+      {
+        "title": "Tell your app about it",
+        "points": [
+          "Open app.glide.",
+          "Add server: \"http://localhost:3000\"",
+          "Take out supabase: and supabaseKey: if you have them."
+        ]
+      },
+      {
+        "title": "Signing in",
+        "says": "When someone asks for a code, it shows in this terminal. No email is sent."
+      },
+      {
+        "title": "Only for trying things out",
+        "says": "The practice server forgets everything when it stops."
+      }
     ],
     "prev": "Sign people in",
     "next": "What your server answers",
@@ -1843,18 +2146,41 @@
     "group": "Data",
     "sum": "The practice server is for learning. A server real people use needs four more things, and none of them change your app.",
     "steps": [
-      "Keep the rows in a database, so they are still there after a restart.",
-      "Email the sign-in codes, and stop showing them in the terminal. Limit how often one person can ask.",
-      "Let in only your app's own address, where the practice server lets in everyone.",
-      "Put it on a web host that runs Node and gives you an https:// address."
+      {
+        "title": "Keep the rows",
+        "says": "Use a database, so they are still there after a restart."
+      },
+      {
+        "title": "Email the codes",
+        "says": "Stop showing sign-in codes in the terminal, and limit how often one person can ask."
+      },
+      {
+        "title": "Let in only your app",
+        "says": "The practice server lets in everyone. Yours should only answer your app's own address."
+      },
+      {
+        "title": "Put it online",
+        "says": "Use a web host that runs Node and gives you an https:// address."
+      }
     ],
     "lines": [
       "server: \"https://api.example.com\""
     ],
-    "after": [
-      "Put the new address in app.glide, as above, and build again.",
-      "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it.",
-      "If this sounds like a lot, use Supabase. It does all four for you."
+    "then": [
+      {
+        "title": "Use the new address",
+        "says": "Put it in app.glide, as above, and build again."
+      },
+      {
+        "title": "Keep the rules on the server",
+        "says": "The server decides who can see and change what. Never leave that to the app, because anyone can write to a server without it."
+      },
+      {
+        "title": "Sounds like a lot?",
+        "says": "Use Supabase. It does all four for you.",
+        "link": "Connect Supabase",
+        "to": "/docs-supabase"
+      }
     ],
     "prev": "What your server answers",
     "next": "Add a plugin",
@@ -1868,18 +2194,45 @@
     "group": "Plugins",
     "sum": "A plugin gives your app something new, like listening or printing. One line adds it.",
     "steps": [
-      "Pick one on the Plugins page, where you can try each of them.",
-      "Open the terminal in your app's folder, the one with app.glide in it.",
-      "Type its line, like the one below."
+      {
+        "title": "Pick one",
+        "says": "You can try each of them on the Plugins page.",
+        "link": "See the plugins",
+        "to": "/plugins"
+      },
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npx glide add listen"
+    "typed": [
+      {
+        "title": "Add it",
+        "line": "npx glide add listen",
+        "sees": "Glide copies it into plugins/listen, and says how to use it."
+      }
     ],
-    "after": [
-      "Glide copies it into plugins/listen, and says how to use it.",
-      "Use its name after an arrow: Button(\"Speak a note\") → note is Listen.",
-      "To take it out, delete its folder and the lines that use it.",
-      "To get a newer one, delete its folder and add it again."
+    "then": [
+      {
+        "title": "Use it",
+        "says": "Write its name after an arrow: Button(\"Speak a note\") → note is Listen."
+      },
+      {
+        "title": "Take it out",
+        "says": "Delete its folder and the lines that use it."
+      },
+      {
+        "title": "Get a newer one",
+        "says": "Delete its folder and add it again."
+      }
     ],
     "prev": "Before others use your server",
     "next": "Make a plugin",
@@ -1910,20 +2263,54 @@
     "group": "Plugins",
     "sum": "A plugin of your own is a folder with two small files. One line makes it, and it works straight away.",
     "steps": [
-      "Open the terminal in your app's folder.",
-      "Type the first line below. Change wave to your plugin's name.",
-      "Type the second line when you have finished it, to see if anything needs fixing."
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npx glide plugin new wave",
-      "npx glide plugin check wave"
+    "typed": [
+      {
+        "title": "Make it",
+        "line": "npx glide plugin new wave",
+        "sees": "Makes a folder called plugins/wave with two files in it. Change wave to your plugin's name."
+      },
+      {
+        "title": "Check it",
+        "line": "npx glide plugin check wave",
+        "sees": "Type this one when you have finished your plugin. It says if anything needs fixing."
+      }
     ],
-    "after": [
-      "plugins/wave/wave.glide says what it is called and how to use it.",
-      "plugins/wave/wave.js says what it does. This part is JavaScript.",
-      "Try it: Button(\"Say hello\") → Wave(\"Ada\").",
-      "To share it with everyone, send it to github.com/Malcolm-xXx/glide-plugins. A person reads it first, then anyone can add it with npx glide add.",
-      "Just for a friend? Give them the folder. They put it in their own plugins folder."
+    "then": [
+      {
+        "title": "Say what it's called",
+        "says": "Open plugins/wave/wave.glide. It has the plugin's name and how to use it."
+      },
+      {
+        "title": "Say what it does",
+        "says": "Open plugins/wave/wave.js. This part is JavaScript."
+      },
+      {
+        "title": "Try it",
+        "says": "Write Button(\"Say hello\") → Wave(\"Ada\") on a screen, and press the button."
+      },
+      {
+        "title": "Share it with everyone",
+        "says": "Send it to the Glide plugins page. A person reads it first, then anyone can add it with npx glide add.",
+        "link": "Open Glide plugins",
+        "to": "https://github.com/Malcolm-xXx/glide-plugins"
+      },
+      {
+        "title": "Just for a friend?",
+        "says": "Give them the folder. They put it in their own plugins folder."
+      }
     ],
     "prev": "Add a plugin",
     "next": "Plugin settings",
@@ -2147,19 +2534,85 @@
     "group": "Actions and publishing",
     "sum": "One line puts your app online for free and gives you its address. Type the same line again whenever you change your app.",
     "steps": [
-      "Install Node 22.19 or newer. It's free from nodejs.org.",
-      "Open your terminal in your app's folder, the one with app.glide in it."
+      {
+        "title": "Check your Node",
+        "points": [
+          "Open the terminal and type node -v.",
+          "The number should be 22.19 or higher.",
+          "Lower, or no number? Get Node again."
+        ],
+        "link": "Open the Node page",
+        "to": "https://nodejs.org/en/download"
+      },
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
     ],
-    "lines": [
-      "npx glide publish"
+    "typed": [
+      {
+        "title": "Put it online",
+        "line": "npx glide publish",
+        "sees": "Press Enter ↵ to say yes. The first time, sign in on the page that opens. Then you see Your app is online, with its address."
+      }
     ],
-    "after": [
-      "The first time, press Enter to go ahead. Your browser opens Cloudflare: make a free account or sign in, then press Allow.",
-      "Glide shows your app's address. Open it on your phone and install it.",
-      "Changed your app? Type npx glide publish again. The address stays the same.",
-      "Keep the file publish.json. It remembers your app's address.",
-      "Have your own domain? Type npx glide publish --domain=www.mywater.com with your own name in it. Glide tells you what to press and what to type. Type the line again to check it.",
-      "Want another web host? Type npm run build, then put the files from the dist folder there."
+    "demo": "shots/computer-publish.mp4",
+    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to say yes, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
+    "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app.",
+    "then": [
+      {
+        "title": "Say yes",
+        "says": "The first time, it asks if you want to go ahead. Press Enter ↵ for yes, or hold ⌃ Ctrl and press C to stop."
+      },
+      {
+        "title": "Sign in, the first time only",
+        "points": [
+          "Your browser opens Cloudflare.",
+          "Make a free account or sign in. It doesn't ask for a card.",
+          "Press Allow.",
+          "Go back to your terminal."
+        ]
+      },
+      {
+        "title": "Get your address",
+        "says": "It looks like https://water-14s.pages.dev. A brand new one can take a minute to open."
+      },
+      {
+        "title": "Install it on your phone",
+        "points": [
+          "Open the address on your phone.",
+          "On Android, tap Install.",
+          "On iPhone, tap Share, then Add to Home Screen."
+        ]
+      },
+      {
+        "title": "Changed your app?",
+        "says": "Type npx glide publish again. The address stays the same. Keep the file publish.json: it remembers your address."
+      },
+      {
+        "title": "See a red ✗ instead?",
+        "says": "Glide found a mistake, and nothing went online. It tells you the line. Fix it, save, and type the line again."
+      },
+      {
+        "title": "Have your own domain?",
+        "points": [
+          "Type npx glide publish --domain=www.mywater.com with your own name in it.",
+          "Glide tells you what to press and what to type.",
+          "Type the line again to check it."
+        ]
+      },
+      {
+        "title": "Want another web host?",
+        "says": "Type npm run build, then put the files from the dist folder there."
+      }
     ],
     "words": [
       {
@@ -2188,14 +2641,65 @@
   {
     "name": "Put it in Drop",
     "group": "Actions and publishing",
-    "sum": "npm run build makes the app ready to share. Put it in Drop and anyone can install it on their phone.",
-    "lines": [
-      "npm run build"
+    "sum": "Drop is the store for Glide apps. Put your app online, send Drop its address, and anyone can find it and install it on their phone.",
+    "steps": [
+      {
+        "title": "Get your app ready",
+        "points": [
+          "Give it a square icon, 512 by 512.",
+          "Add an about: line in app.glide.",
+          "People see both before they install."
+        ]
+      },
+      {
+        "title": "Go into your app's folder",
+        "says": "It's the one with app.glide in it.",
+        "points": [
+          "Open the terminal.",
+          "Type cd, then a space.",
+          "Drag your app's folder onto the terminal.",
+          "Press Enter ↵."
+        ],
+        "link": "How to open the terminal",
+        "to": "/docs-install"
+      }
+    ],
+    "typed": [
+      {
+        "title": "Put it online first",
+        "line": "npx glide publish",
+        "sees": "When it says Your app is online, copy the address beside it."
+      }
+    ],
+    "then": [
+      {
+        "title": "Send it to Drop",
+        "points": [
+          "Open Drop, and tap Put your app in Drop.",
+          "Sign in with your email.",
+          "Paste your app's address. Drop reads its name, icon and screenshots by itself."
+        ]
+      },
+      {
+        "title": "Wait for the check",
+        "says": "Every app gets a safety scan, then a person looks at it. You usually hear back within two days."
+      },
+      {
+        "title": "It's in",
+        "says": "People can find it and tap Install."
+      },
+      {
+        "title": "Changed your app?",
+        "says": "Type npx glide publish again. People get the new version by themselves."
+      }
     ],
     "prev": "Put it online",
     "next": "",
     "words": [],
     "path": "/docs-put-it-in-drop",
-    "prevPath": "/docs-put-it-online"
+    "prevPath": "/docs-put-it-online",
+    "demo": "shots/computer-publish.mp4",
+    "demoAbout": "A replaying demo of a computer. Type npx glide publish, press Enter to say yes, sign in and press Allow in the browser, and Glide shows your app's address. The app then opens at that address.",
+    "demoNote": "This is Water, an app made with Glide. The browser part is a drawing: Cloudflare's own page looks different, and may say Wrangler, the name of its tool that sends your app."
   }
 ]

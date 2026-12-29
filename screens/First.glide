@@ -19,7 +19,7 @@ Screen(First, in: Learn, title: "Your first app in five lines · Glide", about: 
           Button("Next: a title") → firstStep is 2
       Card if firstStep is 2
         Title("Give it a title") {normal}
-        Text("Press Enter after the first line. The box moves you two spaces in, which puts the next line inside the screen. Use your own name:") {gray}
+        Text("Press Enter ↵ after the first line. The box moves you two spaces in, which puts the next line inside the screen. Use your own name:") {gray}
         Card {code}
           Text("Screen(Home)")
           Text("  Title(\"Hi, I'm Ada\") {huge}")

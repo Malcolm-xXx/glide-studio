@@ -14,7 +14,7 @@ Screen(Plugin[plugin], in: Gallery)
           Text(l)
       Card {clear} if pluginTab is "Add it"
         Text("1. Open the terminal in your app's folder, the one with app.glide in it.")
-        Text("2. Type the line above and press Enter.")
+        Text("2. Type the line above and press Enter ↵.")
         Text("3. Copy the example into a screen, and save.")
       Card {clear} if pluginTab is "Good to know"
         List(each n in plugin.notes)

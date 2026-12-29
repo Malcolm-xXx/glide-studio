@@ -34,12 +34,13 @@ Screen(Plugins, in: Learn, title: "Make your own parts · Glide", about: "Write 
       Title("One command, one new action.") {huge}
       Text("Type this in the folder of your app. Glide copies the plugin into plugins/confetti, and → Confetti works on every screen. Go on, press the button: this site has it too.") {gray}
       Button("Throw confetti") → Confetti
-    Card {code}
+    Card {clear}
       Badge("In the terminal") {gray}
-      Text("npx glide add confetti")
-      Text("")
+      Card {code, copy}
+        Text("npx glide add confetti")
       Badge("screens/Home.glide") {gray}
-      Text("Button(\"I did it\") → Confetti")
+      Card {code, copy}
+        Text("Button(\"I did it\") → Confetti")
 
   Card {row, clear}
     Card {clear}
