@@ -1,6 +1,6 @@
 -- Make an app without AI: a score keeper in four steps, running on the page, then how it gets onto a phone.
 -- The steps are in public/lists/without-ai.json, because each is several lines long.
-Screen(WithoutAi, in: Learn, title: "How to make an app without AI, step by step · Glide", about: "Make a phone app yourself, for free, with no AI and no coding experience. Build a score keeper in four short steps, right on this page.")
+Screen(WithoutAi, in: Learn, title: "How to make an app without AI, free and by yourself · Glide", about: "Make a phone app by yourself, for free, with no AI and no coding experience. Build a score keeper in four short steps, right on this page.")
   Text("Made by you") {gray}
   Title("How to make an app without AI.") {giant}
   Text("Write what you want in short, plain lines, and watch it run. You don't need AI or any coding experience, and it's free. Here's a score keeper for game night, in four steps you can try on this page.") {gray}
@@ -75,8 +75,28 @@ Screen(WithoutAi, in: Learn, title: "How to make an app without AI, step by step
       Title("It does what it says") {normal}
       Text("The same lines always make the same app. Nothing guesses what you meant.") {gray}
 
-  Title("Does Glide use AI?") {huge}
-  Text("No. Glide reads your lines by fixed rules, with no AI inside. If you'd ever like an AI to help you write them, the Docs show how, but you never have to.") {gray}
+  Title("Questions people ask") {huge}
+  Card {row, clear}
+    Card
+      Title("Can I make an app by myself?") {normal}
+      Text("Yes. Start with one screen that does one useful thing, like the score keeper above. When it works, add the next thing.") {gray}
+    Card
+      Title("Can I make one without knowing code?") {normal}
+      Text("Yes. In Glide you learn as you go: a Button is called Button, and a mistake is explained in plain English.") {gray}
+  Card {row, clear}
+    Card
+      Title("Can I make an app for free without AI?") {normal}
+      Text("Yes. Glide is free, and many website hosts have a free plan. Your app installs from its own web address, so there's no app store fee.") {gray}
+    Card
+      Title("Is there an app builder without AI?") {normal}
+      Text("Yes. App Inventor lets you build with blocks, and Glide lets you build with plain lines. You can use both without asking an AI for anything.") {gray}
+  Card {row, clear}
+    Card
+      Title("Will it work on iPhone and Android?") {normal}
+      Text("Yes, the same app works on both. On Android, tap Install. On iPhone, tap Share, then Add to Home Screen.") {gray}
+    Card
+      Title("Does Glide use AI?") {normal}
+      Text("No. Glide reads your lines by fixed rules, with no AI inside. If you'd ever like an AI to help you write them, the Docs show how, but you never have to.") {gray}
 
   Title("Ready to type your own?") {huge}
   Text("Lesson 1 starts from an empty box and tells you what to type next. No download and no account.") {gray}
