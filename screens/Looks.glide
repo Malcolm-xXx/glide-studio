@@ -5,7 +5,7 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
   Title(site.looksTitle.text | "Make it look how you want.") {giant}
   Text(site.looksText.text | "Words in curly brackets say how a part looks. Pick a size and a color, and watch both the code and the phone change.") {gray}
 
-  Choice(lookSize, Small, Normal, Large, Huge, Giant)
+  Choice(lookSize, Small, Normal, Large, Huge, Giant, "A number")
   Choice(lookColor, Teal, Blue, Purple, Coral, Amber)
   Card {row, clear}
     Card {code}
@@ -15,6 +15,7 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
       Text("  Title(\"Hello\") {large}") if lookSize is "Large"
       Text("  Title(\"Hello\") {huge}") if lookSize is "Huge"
       Text("  Title(\"Hello\") {giant}") if lookSize is "Giant"
+      Text("  Title(\"Hello\") {60}") if lookSize is "A number"
       Text("  Button(\"Say hi\") {teal}") if lookColor is "Teal"
       Text("  Button(\"Say hi\") {blue}") if lookColor is "Blue"
       Text("  Button(\"Say hi\") {purple}") if lookColor is "Purple"
@@ -26,6 +27,7 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
       Title("Hello") {large} if lookSize is "Large"
       Title("Hello") {huge} if lookSize is "Huge"
       Title("Hello") {giant} if lookSize is "Giant"
+      Title("Hello") {60} if lookSize is "A number"
       Button("Say hi") {teal} if lookColor is "Teal"
       Button("Say hi") {blue} if lookColor is "Blue"
       Button("Say hi") {purple} if lookColor is "Purple"
@@ -33,16 +35,64 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
       Button("Say hi") {amber} if lookColor is "Amber"
 
   Title("Sizes and colors") {huge}
+  Text("The dark box in each card is the code. What you see right above the box is what that code makes.") {gray}
   Card {row, clear}
     Card
-      Title("Five sizes") {normal}
-      Text("small, normal, large, huge and giant. A number works too, like {20}.") {gray}
+      Title("Five size words") {large}
+      Text("From smallest to biggest.") {gray}
+      Text("Small") {small}
+      Text("Normal") {normal}
+      Text("Large") {large}
+      Text("Huge") {huge}
+      Text("Giant") {giant}
+      Card {code}
+        Text("Text(\"Small\") {small}")
+        Text("Text(\"Normal\") {normal}")
+        Text("Text(\"Large\") {large}")
+        Text("Text(\"Huge\") {huge}")
+        Text("Text(\"Giant\") {giant}")
     Card
-      Title("Eleven colors") {normal}
-      Text("teal, amber, red, blue, purple, coral, green, pink, gray, white and black. Or any exact color, like {#00C9A7}.") {gray}
+      Title("Or your own number") {large}
+      Text("A bigger number makes bigger words. small is 12, normal is 16, large is 24, huge is 32 and giant is 48, so {30} sits between large and huge. Write only the number: % and px don't work for sizes, and Glide tells you if you use them.") {gray}
+      Text("14") {14}
+      Text("30") {30}
+      Text("50") {50}
+      Card {code}
+        Text("Text(\"14\") {14}")
+        Text("Text(\"30\") {30}")
+        Text("Text(\"50\") {50}")
     Card
-      Title("A few more") {normal}
-      Text("bold makes thick words. ghost makes a button with just an outline. Mix them: {large, bold, purple}.") {gray}
+      Title("Eleven colors") {large}
+      Text("teal, amber, red, blue, purple, coral, green, pink, gray, white and black.") {gray}
+      Text("Teal") {teal}
+      Text("Amber") {amber}
+      Text("Coral") {coral}
+      Text("Purple") {purple}
+      Card {code}
+        Text("Text(\"Teal\") {teal}")
+        Text("Text(\"Amber\") {amber}")
+        Text("Text(\"Coral\") {coral}")
+        Text("Text(\"Purple\") {purple}")
+    Card
+      Title("A softer color") {large}
+      Text("#00C9A7 is teal written as an exact color. Two more letters or numbers at the end say how strong it is: B3 is 70%, 80 is 50% and 66 is 40%.") {gray}
+      Button("Full teal") {teal}
+      Button("70% teal") {#00C9A7B3}
+      Button("40% teal") {#00C9A766}
+      Card {code}
+        Text("Button(\"Full teal\") {teal}")
+        Text("Button(\"70% teal\") {#00C9A7B3}")
+        Text("Button(\"40% teal\") {#00C9A766}")
+    Card
+      Title("Thick words and outlines") {large}
+      Text("Put a comma between words to use several at once.") {gray}
+      Text("Thick words") {bold}
+      Button("Just an outline") {ghost}
+      Text("All three") {large, bold, purple}
+      Card {code}
+        Text("Text(\"Thick words\") {bold}")
+        Text("Button(\"Just an outline\") {ghost}")
+        Text("Text(\"All three\") {large, bold, purple}")
 
   Title("Laying things out") {huge}
   Text("Parts stack one under the other. These words change that.") {gray}
@@ -51,11 +101,12 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
       Card {row}
         Image("logo.png", about: "Glide's logo") {icon}
         Title("Water") {bold}
-        Text("Drink more, simply") {gray}
+        Text("Drink more water") {gray}
       Card {code}
         Text("Card {row}")
         Text("  Image(\"logo.png\") {icon}")
         Text("  Title(\"Water\") {bold}")
+        Text("  Text(\"Drink more water\") {gray}")
       Text("{row} puts parts side by side. {icon} makes a picture an app icon.") {gray}
     Card
       Card {clear}
@@ -64,6 +115,7 @@ Screen(Looks, in: Learn, title: "Style your app: colors, sizes and cards · Glid
       Card {code}
         Text("Card {clear}")
         Text("  Title(\"No box\") {large}")
+        Text("  Text(\"Just the words…\") {gray}")
       Text("{clear} takes away a Card's glass, for headers and plain sections.") {gray}
     Card
       Card {board: 3}

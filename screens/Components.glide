@@ -4,7 +4,7 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
   Text("Lesson 3 of 10: The parts") {gray}
   Meter(3, of: 10) {teal}
   Title(site.componentsTitle.text | "Every part, the real thing.") {giant}
-  Text(site.componentsText.text | "These cards aren't pictures: each one is the part itself, made by Glide. Tap a card to turn it over and see the line that makes it.") {gray}
+  Text(site.componentsText.text | "These cards aren't pictures: each one is the part itself, made by Glide. On each card, everything above the thin line is what the code makes. The small words under the line only tell you its name. Tap a card to turn it over and see its code.") {gray}
 
   Title("Words") {huge}
   Text("What your app says.") {gray}
@@ -12,7 +12,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Title("Good morning") {huge}
-        Text("Title") {gray}
+        Divider()
+        Text("This is a Title. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Title(\"Good morning\") {huge}")
@@ -20,7 +21,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Text("Your water today: six glasses.")
-        Text("Text") {gray}
+        Divider()
+        Text("This is a Text. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Text(\"Your water today: six glasses.\")")
@@ -28,7 +30,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Badge("New")
-        Text("Badge") {gray}
+        Divider()
+        Text("This is a Badge. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Badge(\"New\") {teal}")
@@ -40,7 +43,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Button("Say hello") → Toast("Hello back!")
-        Text("Button and Toast") {gray}
+        Divider()
+        Text("This is a Button. Pressing it shows a Toast. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Button(\"Say hello\") → Toast(\"Hello back!\")")
@@ -50,7 +54,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Button("Open the drawer") {ghost} → Sheet
           Title("A Sheet") {large}
           Text("A drawer that slides up from the bottom. Swipe it down or tap outside to close it.") {gray}
-        Text("Sheet") {gray}
+        Divider()
+        Text("This is a Sheet. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Button(\"Open the drawer\") → Sheet")
@@ -59,7 +64,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Link("Your first app", to: "/first")
-        Text("Link") {gray}
+        Divider()
+        Text("This is a Link. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Link(\"Your first app\", to: \"/first\")")
@@ -72,7 +78,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
       Card
         Input(demoName, hint: "Your name")
         Text("Hi " demoName) {bold} if demoName
-        Text("Input") {gray}
+        Divider()
+        Text("This is an Input. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Input(name, hint: \"Your name\")")
@@ -81,7 +88,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Toggle("Dark mode", demoDark)
-        Text("Toggle") {gray}
+        Divider()
+        Text("This is a Toggle. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Toggle(\"Dark mode\", darkMode)")
@@ -89,7 +97,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Choice(demoKind, Games, Tools, Health)
-        Text("Choice") {gray}
+        Divider()
+        Text("This is a Choice. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Choice(kind, Games, Tools, Health)")
@@ -97,7 +106,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Stars(demoStars, pick)
-        Text("Stars") {gray}
+        Divider()
+        Text("These are Stars. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Stars(myStars, pick)")
@@ -109,7 +119,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Steps(2, "Sign in", "Your app", Check)
-        Text("Steps") {gray}
+        Divider()
+        Text("These are Steps. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Steps(2, \"Sign in\", \"Your app\", Check)")
@@ -117,7 +128,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Meter(demoLevel, of: 100) {teal}
-        Text("Meter") {gray}
+        Divider()
+        Text("This is a Meter. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Meter(60, of: 100) {teal}")
@@ -125,7 +137,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card
         Loader("Getting your apps")
-        Text("Loader") {gray}
+        Divider()
+        Text("This is a Loader. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Loader(\"Getting your apps\")")
@@ -137,7 +150,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
     Card {flip}
       Card {teal}
         Image("mascot/ray-wave.webp", about: "Ray, Glide's manta ray, waving") {whole, small}
-        Text("Image") {gray}
+        Divider()
+        Text("This is an Image. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Image(\"mascot/ray-cheer.webp\", about: \"Ray cheering\") {whole}")
@@ -147,7 +161,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Card {purple}
           Title("A Card") {large}
           Text("Glass that holds other parts.") {gray}
-        Text("Card") {gray}
+        Divider()
+        Text("This is a Card. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Card {purple}")
@@ -162,7 +177,8 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
             Title("Two") {large}
           Card {coral}
             Title("Three") {large}
-        Text("Slides") {gray}
+        Divider()
+        Text("These are Slides. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Slides(every: 5)")
@@ -173,10 +189,12 @@ Screen(Components, in: Learn, title: "Titles, buttons, lists and more · Glide",
         Text("Cards that fade from one to the next by themselves. Dots jump to any of them, and it waits while your mouse is on it. Add at: page and Steps(page, …) lights up along with it, like the story on our front page.") {gray}
     Card {flip}
       Card
-        Text("Above the line")
+        Card
+          Text("Above the line")
+          Divider()
+          Text("Below the line")
         Divider()
-        Text("Below the line")
-        Text("Divider") {gray}
+        Text("This is a Divider. Tap to see its code.") {small, gray}
       Card
         Card {code}
           Text("Divider()")

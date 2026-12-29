@@ -1373,11 +1373,15 @@
       },
       {
         "word": "{small, normal, large, huge, giant}",
-        "means": "Sizes, from the smallest up. A number works too: {24}"
+        "means": "Sizes, from the smallest up: 12, 16, 24, 32 and 48. A number works too: {24}. Only the number, no % or px"
       },
       {
         "word": "{teal, amber, red, blue, purple, coral, green, pink, gray, white, black}",
         "means": "Colors. A code works too: {#00C9A7}"
+      },
+      {
+        "word": "{#00C9A7B3}",
+        "means": "A softer color. The last two letters or numbers say how strong it is: B3 is 70%, 80 is 50%, 66 is 40%"
       },
       {
         "word": "{bold}",
@@ -2655,10 +2659,10 @@
         "points": [
           "Type 2, then press Enter ↵.",
           "Sign in, or make a free account, and press Authorize.",
-          "New apps there can start private. If Glide says it doesn't open for other people yet, open the page it shows you, press the share button at the top (a box with an arrow pointing up), then press Public."
+          "New apps there can start private. If Glide says it doesn't open for other people yet, open the page it shows you, press the share button at the top (a box with an arrow pointing up), then press Public. Scroll to the bottom of that box and press Make public."
         ],
         "demo": "shots/computer-netlify.mp4",
-        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press the share button on Netlify's page, then Public, and anyone can open it."
+        "demoAbout": "A replaying demo of a computer. Type npx glide publish, type 2 for Netlify, sign in and press Authorize in the browser. Glide shows your app's address. If only you can open it, press the share button on Netlify's page, then Public, then Make public, and anyone can open it."
       },
       {
         "title": "Picked Vercel?",
