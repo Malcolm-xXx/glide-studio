@@ -16,6 +16,9 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
       Title("You need nothing yet") {normal}
       Text("The first lessons run right here in your browser. No download and no account.") {gray}
       Link("Make an app without AI", to: "/without-ai")
+    Card {drop}
+      Title("Mistakes are fine") {normal}
+      Text("Everyone makes them. Glide tells you which line to fix, and how, in plain English.") {gray}
 
   Title("First, learn to read it") {huge}
   Text("Every symbol stands for a word, so a line of Glide reads out loud like a sentence. These five are all you need for lesson 1.") {gray}
