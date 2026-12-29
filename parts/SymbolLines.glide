@@ -1,0 +1,10 @@
+-- The same symbols in real lines of code, each beside the line read out loud.
+Part(SymbolLines)
+  Card {drop}
+    Card {row, clear}
+      Text("The code") {small, bold, gray}
+      Text("Read out loud") {small, bold, gray}
+    List(each s in symbols)
+      Card {row, clear}
+        Text(s.line) {small, bold, teal}
+        Text(s.read)

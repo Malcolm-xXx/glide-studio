@@ -18,6 +18,12 @@ Screen(Learn, title: "Learn Glide: ten short lessons", about: "Learn to build an
       Text("The first lessons run right here in your browser. No download and no account.") {gray}
       Link("Make an app without AI", to: "/without-ai")
 
+  Title("First, learn to read it") {huge}
+  Text("Every symbol stands for a word. Learn these and you can read any line of Glide out loud, like a sentence.") {gray}
+  Card {columns, clear}
+    SymbolTable("Symbols")
+    SymbolTable("Words")
+
   Title("The lessons") {huge}
   -- Each lesson with its number drawn in outline; two columns on a wide window.
   Card {columns, clear}

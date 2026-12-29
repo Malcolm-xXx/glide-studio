@@ -22,6 +22,8 @@ showcase is Data("apps", sort: topRank)
 
 -- Docs: the reference pages (in a file), the menu group that's open, and what's typed in the Docs search.
 docs is Data("lists/docs.json")
+-- Every symbol and how to say it, for the Docs and Learn.
+symbols is Data("lists/symbols.json")
 docGroup is ""
 docShut is ""
 docSearch is ""

@@ -1,0 +1,156 @@
+[
+ {
+  "sign": "( )",
+  "say": "contains",
+  "line": "Title(\"Hi\")",
+  "read": "A title that contains the words Hi.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "{ }",
+  "say": "looks like",
+  "line": "Title(\"Hi\") {huge, teal}",
+  "read": "A title Hi that looks huge and teal.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "→",
+  "say": "goes to, or does",
+  "line": "Button(\"Apps\") → /apps",
+  "read": "A button Apps that goes to the Apps screen. Type -> and it becomes the arrow.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "\" \"",
+  "say": "these exact words",
+  "line": "Text(\"Good morning\")",
+  "read": "Text that says exactly Good morning.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": ",",
+  "say": "and also",
+  "line": "Badge(\"New\") {small, teal}",
+  "read": "A badge New that looks small and also teal.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": ":",
+  "say": "which is",
+  "line": "Input(name, hint: \"Your name\")",
+  "read": "A box for a name, with a hint, which is Your name.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "|",
+  "say": "or, if that is missing",
+  "line": "Text(user.name | \"Friend\")",
+  "read": "The user's name or, if that is missing, Friend.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "[ ]",
+  "say": "taking this along",
+  "line": "Card → /detail[app]",
+  "read": "A card that goes to Detail, taking this app along.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": ".",
+  "say": "'s",
+  "line": "Title(app.name)",
+  "read": "A title with the app's name.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "/",
+  "say": "the screen called",
+  "line": "Button(\"Home\") → /home",
+  "read": "A button Home that goes to the screen called Home. Between two numbers, / means divided by.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "#",
+  "say": "the color",
+  "line": "Title(\"Hi\") {#00C9A7}",
+  "read": "A title Hi in the color 00C9A7. A color code comes from any color picker.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "+  -  *",
+  "say": "plus, minus, times",
+  "line": "Button(\"Add\") → count is count + 1",
+  "read": "A button Add: count becomes count plus one.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "--",
+  "say": "a note for people",
+  "line": "-- The front page",
+  "read": "Glide skips everything after two dashes.",
+  "kind": "Symbols"
+ },
+ {
+  "sign": "is",
+  "say": "is, or becomes",
+  "line": "count is 0",
+  "read": "Count is zero. After an arrow, it means becomes.",
+  "kind": "Words"
+ },
+ {
+  "sign": "if",
+  "say": "only when",
+  "line": "Badge(\"New\") if app.isNew",
+  "read": "A badge New, only when the app is new.",
+  "kind": "Words"
+ },
+ {
+  "sign": "not",
+  "say": "is not",
+  "line": "Button(\"Get\") if not app.owned",
+  "read": "A button Get, only when the app is not owned.",
+  "kind": "Words"
+ },
+ {
+  "sign": "and",
+  "say": "both are true",
+  "line": "Text(\"Hi\") if signedIn and ready",
+  "read": "Hi, only when you are signed in and ready.",
+  "kind": "Words"
+ },
+ {
+  "sign": "or",
+  "say": "either is true",
+  "line": "Text(\"Yours\") if app.free or app.owned",
+  "read": "Yours, when the app is free or owned.",
+  "kind": "Words"
+ },
+ {
+  "sign": "has",
+  "say": "holds",
+  "line": "Card if app.name has search",
+  "read": "A card, when the app's name holds what was typed in search.",
+  "kind": "Words"
+ },
+ {
+  "sign": "each",
+  "say": "every one of",
+  "line": "List(each app in apps)",
+  "read": "A list of every one of the apps.",
+  "kind": "Words"
+ },
+ {
+  "sign": "then:",
+  "say": "and after that",
+  "line": "→ Add(notes, text: note) then: note is \"\"",
+  "read": "Add the note and, after that, empty the box.",
+  "kind": "Words"
+ },
+ {
+  "sign": "catch:",
+  "say": "and if that failed",
+  "line": "→ Save(\"notes\", text: note) catch: Toast(\"Try again\")",
+  "read": "Save the note and, if that failed, say Try again.",
+  "kind": "Words"
+ }
+]

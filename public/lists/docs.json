@@ -1,5 +1,23 @@
 [
   {
+    "name": "The symbols",
+    "group": "Get started",
+    "sum": "Learn these first. Every symbol in Glide reads out loud as a word, so once you know them you can read any line of code as a sentence.",
+    "lines": [
+      "Card {teal} → /detail[app] if app.free",
+      "  Title(app.name | \"No name\") {large}"
+    ],
+    "prev": "",
+    "next": "Install Glide",
+    "words": [],
+    "path": "/docs-symbols",
+    "after": [
+      "A card that looks teal and goes to Detail, taking this app along, only when the app is free.",
+      "Moving a line in, with two spaces, means inside. So inside that card: a title with the app's name or, if that is missing, No name, that looks large."
+    ],
+    "nextPath": "/docs-install"
+  },
+  {
     "name": "Install Glide",
     "group": "Get started",
     "sum": "Four short lines make your first app and open it. You need a computer and Node, which is free.",
@@ -19,10 +37,11 @@
       "Open the my-app folder in any text editor, change a line in screens/Home.glide and save. The page changes by itself.",
       "When you want the finished app to share, type npm run build."
     ],
-    "prev": "",
+    "prev": "The symbols",
     "next": "Run an app",
     "words": [],
     "path": "/docs-install",
+    "prevPath": "/docs-symbols",
     "nextPath": "/docs-run-an-app"
   },
   {
@@ -87,8 +106,8 @@
       }
     ],
     "path": "/docs-vs-code",
-    "nextPath": "/docs-first-app",
-    "prevPath": "/docs-run-an-app"
+    "prevPath": "/docs-run-an-app",
+    "nextPath": "/docs-first-app"
   },
   {
     "name": "Your first app",
@@ -117,10 +136,96 @@
       "count is 0"
     ],
     "prev": "Your first app",
-    "next": "Write Glide with AI",
+    "next": "App settings",
     "words": [],
     "path": "/docs-files",
     "prevPath": "/docs-first-app",
+    "nextPath": "/docs-app-settings"
+  },
+  {
+    "name": "App settings",
+    "group": "Get started",
+    "sum": "Lines at the top of app.glide describe the whole app: its name, its logo, its look and where it saves. Only name is worth writing on day one. The rest have a usual choice.",
+    "lines": [
+      "name: \"Water\"",
+      "about: \"Counts your glasses of water.\"",
+      "icon: \"images/logo.png\"",
+      "theme: auto",
+      "welcome: Welcome",
+      "",
+      "Screen(Welcome)",
+      "  Title(\"Hello\") {huge}",
+      "  Button(\"Start\") → /home",
+      "",
+      "Screen(Home)",
+      "  Title(\"Water\") {huge}"
+    ],
+    "prev": "Files and folders",
+    "next": "Write Glide with AI",
+    "words": [
+      {
+        "word": "name:",
+        "means": "Your app's name"
+      },
+      {
+        "word": "about:",
+        "means": "One or two lines about the app, shown when people install it"
+      },
+      {
+        "word": "icon:",
+        "means": "Your logo: a square .png, 512 by 512"
+      },
+      {
+        "word": "theme:",
+        "means": "dark, light, or auto to follow the phone"
+      },
+      {
+        "word": "color:",
+        "means": "The app's own color, for its buttons and highlights"
+      },
+      {
+        "word": "font:",
+        "means": "A font file of your own for all the words"
+      },
+      {
+        "word": "headings:",
+        "means": "A font file just for titles and big numbers"
+      },
+      {
+        "word": "welcome:",
+        "means": "A screen that opens the first time only"
+      },
+      {
+        "word": "layout:",
+        "means": "app (the usual), narrow, or site for a website"
+      },
+      {
+        "word": "glow:",
+        "means": "bright (the usual), soft or none"
+      },
+      {
+        "word": "motion:",
+        "means": "calm (the usual) or lively"
+      },
+      {
+        "word": "install:",
+        "means": "off stops the app from asking to go on the home screen"
+      },
+      {
+        "word": "address:",
+        "means": "Your app's own web address, so search engines can find each screen"
+      },
+      {
+        "word": "supabase: and supabaseKey:",
+        "means": "Your Supabase project, to keep things online"
+      },
+      {
+        "word": "server:",
+        "means": "Your own server, instead of Supabase"
+      }
+    ],
+    "path": "/docs-app-settings",
+    "prevPath": "/docs-files",
     "nextPath": "/docs-write-with-ai"
   },
   {
@@ -142,8 +247,8 @@
       "Type npm run build. It lists any mistakes in plain English, with the line, so you or your AI can fix them.",
       "Using an AI chat instead? Give it glidelang.dev/llms.txt first. It's the same guide."
     ],
-    "prev": "Files and folders",
-    "next": "The 12 symbols",
+    "prev": "App settings",
+    "next": "Values that change",
     "words": [
       {
         "word": "AGENTS.md",
@@ -155,22 +260,7 @@
       }
     ],
     "path": "/docs-write-with-ai",
-    "prevPath": "/docs-files",
-    "nextPath": "/docs-symbols"
-  },
-  {
-    "name": "The 12 symbols",
-    "group": "The language",
-    "sum": "Glide has twelve symbols, and each one reads out loud as a word: → is \"goes to\", { } is \"looks\", | is \"or else\".",
-    "lines": [
-      "Button(\"Save\") {teal} → Toast(\"Saved\")",
-      "Text(user.name | \"Friend\")"
-    ],
-    "prev": "Write Glide with AI",
-    "next": "Values that change",
-    "words": [],
-    "path": "/docs-symbols",
-    "prevPath": "/docs-write-with-ai",
+    "prevPath": "/docs-app-settings",
     "nextPath": "/docs-values"
   },
   {
@@ -184,11 +274,11 @@
       "  Title(count \" taps\") {huge}",
       "  Button(\"Add one\") → count is count + 1"
     ],
-    "prev": "The 12 symbols",
+    "prev": "Write Glide with AI",
     "next": "if, and, or",
     "words": [],
     "path": "/docs-values",
-    "prevPath": "/docs-symbols",
+    "prevPath": "/docs-write-with-ai",
     "nextPath": "/docs-if-and-or"
   },
   {
@@ -409,7 +499,24 @@
     ],
     "prev": "Every",
     "next": "Card",
-    "words": [],
+    "words": [
+      {
+        "word": "fallback: Oops",
+        "means": "The screen to show if this one fails"
+      },
+      {
+        "word": "in: Learn",
+        "means": "Keeps Learn lit in the menu while this screen is open"
+      },
+      {
+        "word": "title:",
+        "means": "Its name in the browser and in search results"
+      },
+      {
+        "word": "about:",
+        "means": "What the page is about, for search results"
+      }
+    ],
     "path": "/docs-screen",
     "prevPath": "/docs-every",
     "nextPath": "/docs-card"
@@ -485,7 +592,7 @@
       "  Title(\"More\")"
     ],
     "prev": "Card",
-    "next": "Text and Title",
+    "next": "Link",
     "words": [
       {
         "word": "{ghost}",
@@ -510,6 +617,39 @@
     ],
     "path": "/docs-button",
     "prevPath": "/docs-card",
+    "nextPath": "/docs-link"
+  },
+  {
+    "name": "Link",
+    "group": "Parts",
+    "sum": "A Link is words you tap to go somewhere. A web address opens in a new tab, and a screen opens right here.",
+    "lines": [
+      "Screen(Home)",
+      "  Link(\"See my code\", to: \"https://github.com\")",
+      "  Link(\"Call us\", to: \"tel:+2348000000000\")",
+      "  Link(\"About\", to: \"/about\")",
+      "",
+      "Screen(About)",
+      "  Title(\"About\") {huge}"
+    ],
+    "prev": "Button",
+    "next": "Text and Title",
+    "words": [
+      {
+        "word": "to:",
+        "means": "Where it goes. If it is empty, the Link hides"
+      },
+      {
+        "word": "tel: and mailto:",
+        "means": "Start a call or an email"
+      },
+      {
+        "word": "Instagram, GitHub, X",
+        "means": "A Link with one of these names shows that logo"
+      }
+    ],
+    "path": "/docs-link",
+    "prevPath": "/docs-button",
     "nextPath": "/docs-text-and-title"
   },
   {
@@ -520,8 +660,8 @@
       "Title(\"Today\") {giant}",
       "Text(\"Six of eight glasses.\") {gray}"
     ],
-    "prev": "Button",
-    "next": "List",
+    "prev": "Link",
+    "next": "Image and Video",
     "words": [
       {
         "word": "{small, normal, large, huge, giant}",
@@ -557,7 +697,82 @@
       }
     ],
     "path": "/docs-text-and-title",
-    "prevPath": "/docs-button",
+    "prevPath": "/docs-link",
+    "nextPath": "/docs-image-and-video"
+  },
+  {
+    "name": "Image and Video",
+    "group": "Parts",
+    "sum": "An Image shows a picture and a Video plays a short clip without sound. Keep the files in the public folder, and say what they show with about: for people who cannot see them.",
+    "lines": [
+      "Screen(Home)",
+      "  Image(\"images/beach.jpg\", about: \"A quiet beach\") {whole}",
+      "  Video(\"images/waves.mp4\", about: \"Waves coming in\")"
+    ],
+    "prev": "Text and Title",
+    "next": "Badge, Divider and Loader",
+    "words": [
+      {
+        "word": "about:",
+        "means": "Says what the picture shows, for people who cannot see it"
+      },
+      {
+        "word": "| \"blank.png\"",
+        "means": "The picture to use when the first one is missing"
+      },
+      {
+        "word": "light:",
+        "means": "Another picture for when the app looks light"
+      },
+      {
+        "word": "lazy",
+        "means": "Waits to load the picture until it scrolls into view"
+      },
+      {
+        "word": "{whole}",
+        "means": "Shows all of the picture, with nothing cut off"
+      },
+      {
+        "word": "{round}",
+        "means": "A circle, for a person's photo"
+      },
+      {
+        "word": "{icon}",
+        "means": "A rounded square, like an app's logo"
+      }
+    ],
+    "path": "/docs-image-and-video",
+    "prevPath": "/docs-text-and-title",
+    "nextPath": "/docs-small-parts"
+  },
+  {
+    "name": "Badge, Divider and Loader",
+    "group": "Parts",
+    "sum": "Three small parts. A Badge is a little label, a Divider is a thin line, and a Loader shows that something is on its way.",
+    "lines": [
+      "loading is true",
+      "",
+      "Screen(Home)",
+      "  Title(\"Messages\") {huge}",
+      "  Badge(\"New\") {teal}",
+      "  Divider()",
+      "  Loader() if loading",
+      "  Button(\"Stop\") → loading is false if loading"
+    ],
+    "prev": "Image and Video",
+    "next": "List",
+    "words": [
+      {
+        "word": "{initials}",
+        "means": "On a Badge of a name: a round badge with its first letters"
+      },
+      {
+        "word": "{sign}",
+        "means": "On a Badge: a cardboard sign, tilted a little"
+      }
+    ],
+    "path": "/docs-small-parts",
+    "prevPath": "/docs-image-and-video",
     "nextPath": "/docs-list"
   },
   {
@@ -571,7 +786,7 @@
       "  Otherwise",
       "    Text(\"Nothing matches \" search)"
     ],
-    "prev": "Text and Title",
+    "prev": "Badge, Divider and Loader",
     "next": "Input",
     "words": [
       {
@@ -584,7 +799,7 @@
       }
     ],
     "path": "/docs-list",
-    "prevPath": "/docs-text-and-title",
+    "prevPath": "/docs-small-parts",
     "nextPath": "/docs-input"
   },
   {
@@ -597,7 +812,7 @@
       "Input(search, hint: \"Search apps\") {drop}"
     ],
     "prev": "List",
-    "next": "Meter",
+    "next": "Toggle, Choice and Stars",
     "words": [
       {
         "word": "{private}",
@@ -618,6 +833,85 @@
     ],
     "path": "/docs-input",
     "prevPath": "/docs-list",
+    "nextPath": "/docs-choices"
+  },
+  {
+    "name": "Toggle, Choice and Stars",
+    "group": "Parts",
+    "sum": "Three ways to let people pick. A Toggle is on or off, a Choice is one of a few, and Stars are a rating out of 5. Each one changes its value by itself.",
+    "lines": [
+      "loud is true",
+      "kind is \"Games\"",
+      "myStars is 0",
+      "",
+      "Screen(Home)",
+      "  Toggle(\"Sound\", loud)",
+      "  Text(\"Sound is on\") if loud",
+      "  Choice(kind, Games, Music, Books)",
+      "  Text(\"You picked \" kind)",
+      "  Stars(myStars, pick) → Toast(\"Thank you\")"
+    ],
+    "prev": "Input",
+    "next": "Upload",
+    "words": [
+      {
+        "word": "Toggle(\"Sound\", loud)",
+        "means": "Its words, then the value it turns on and off"
+      },
+      {
+        "word": "Choice(kind, …)",
+        "means": "The value, then what people can pick from"
+      },
+      {
+        "word": "{tiles}",
+        "means": "On a Choice: a grid of tiles, for picking from many"
+      },
+      {
+        "word": "Stars(4.5)",
+        "means": "Shows a rating"
+      },
+      {
+        "word": "pick",
+        "means": "On Stars: lets people tap one to rate"
+      }
+    ],
+    "path": "/docs-choices",
+    "prevPath": "/docs-input",
+    "nextPath": "/docs-upload"
+  },
+  {
+    "name": "Upload",
+    "group": "Parts",
+    "sum": "An Upload is a button that picks a picture from the phone and sends it to your backend. The picture's web address goes into the value you name. It needs supabase: or server: in app.glide.",
+    "lines": [
+      "photo is \"\"",
+      "",
+      "Screen(Home)",
+      "  Upload(photo, to: \"pictures\", hint: \"Add a photo\")",
+      "  Image(photo, about: \"Your photo\") if photo is not \"\""
+    ],
+    "prev": "Toggle, Choice and Stars",
+    "next": "Meter",
+    "words": [
+      {
+        "word": "to:",
+        "means": "The folder it goes in, called a bucket in Supabase"
+      },
+      {
+        "word": "hint:",
+        "means": "The words on the button"
+      },
+      {
+        "word": "many",
+        "means": "Picks several pictures and keeps them as a list"
+      },
+      {
+        "word": "video",
+        "means": "Picks a video instead"
+      }
+    ],
+    "path": "/docs-upload",
+    "prevPath": "/docs-choices",
     "nextPath": "/docs-meter"
   },
   {
@@ -633,8 +927,8 @@
       "    Text(\"of 8 glasses\") {gray}",
       "  Button(\"Drink a glass\") → glasses is glasses + 1 if glasses is less than 8"
     ],
-    "prev": "Input",
-    "next": "Sheet",
+    "prev": "Upload",
+    "next": "Steps and Slides",
     "words": [
       {
         "word": "of:",
@@ -646,7 +940,43 @@
       }
     ],
     "path": "/docs-meter",
-    "prevPath": "/docs-input",
+    "prevPath": "/docs-upload",
+    "nextPath": "/docs-steps-and-slides"
+  },
+  {
+    "name": "Steps and Slides",
+    "group": "Parts",
+    "sum": "Steps shows how far along someone is. Slides shows one Card at a time and moves to the next by itself.",
+    "lines": [
+      "step is 1",
+      "",
+      "Screen(Home)",
+      "  Steps(step, \"Your name\", \"Your photo\", \"Done\")",
+      "  Button(\"Next\") → step is step + 1 if step is less than 3",
+      "  Slides(every: 5)",
+      "    Card {teal}",
+      "      Title(\"Write it\")",
+      "    Card {purple}",
+      "      Title(\"Run it\")"
+    ],
+    "prev": "Meter",
+    "next": "Sheet",
+    "words": [
+      {
+        "word": "Steps(step, …)",
+        "means": "The number of the step you are on, then the name of each one"
+      },
+      {
+        "word": "every: 5",
+        "means": "Changes the slide every 5 seconds"
+      },
+      {
+        "word": "at: page",
+        "means": "Keeps the slide's number in a value, so other parts can follow it"
+      }
+    ],
+    "path": "/docs-steps-and-slides",
+    "prevPath": "/docs-meter",
     "nextPath": "/docs-sheet"
   },
   {
@@ -658,8 +988,8 @@
       "  Title(\"How was it?\")",
       "  Button(\"Next\") {stay} → step is 2"
     ],
-    "prev": "Meter",
-    "next": "Style words",
+    "prev": "Steps and Slides",
+    "next": "Your own parts",
     "words": [
       {
         "word": "{popup}",
@@ -671,20 +1001,121 @@
       }
     ],
     "path": "/docs-sheet",
-    "prevPath": "/docs-meter",
+    "prevPath": "/docs-steps-and-slides",
+    "nextPath": "/docs-your-own-parts"
+  },
+  {
+    "name": "Your own parts",
+    "group": "Parts",
+    "sum": "Write the same few lines often? Give them a name with Part and use them like any other part. The words after its name are what it takes each time.",
+    "lines": [
+      "Part(Person, who, job)",
+      "  Card {drop}",
+      "    Title(who)",
+      "    Text(job) {gray}",
+      "",
+      "Screen(Home)",
+      "  Person(\"Ada\", \"Baker\")",
+      "  Person(\"Tola\", \"Driver\")"
+    ],
+    "prev": "Sheet",
+    "next": "3D: Model and Scene",
+    "words": [
+      {
+        "word": "Part(Person, who, job)",
+        "means": "Makes a part called Person that takes a who and a job"
+      },
+      {
+        "word": "parts folder",
+        "means": "A good home for them: one file for each part"
+      }
+    ],
+    "path": "/docs-your-own-parts",
+    "prevPath": "/docs-sheet",
+    "nextPath": "/docs-3d"
+  },
+  {
+    "name": "3D: Model and Scene",
+    "group": "Parts",
+    "sum": "A Model shows a 3D object you can turn with a finger. A Scene puts models together, with a light and a camera.",
+    "lines": [
+      "Screen(Home)",
+      "  Model(\"models/shoe.glb\", about: \"A running shoe\") {spin}",
+      "  Scene(about: \"Two chairs in the sun\")",
+      "    Model(\"models/chair.glb\", about: \"A chair\")",
+      "    Model(\"models/chair.glb\", about: \"Another chair\")",
+      "    Light(sun) {amber}",
+      "    Camera(orbit)"
+    ],
+    "prev": "Your own parts",
+    "next": "Run code in a page",
+    "words": [
+      {
+        "word": ".glb, .gltf",
+        "means": "The kinds of 3D file it opens"
+      },
+      {
+        "word": "{spin}",
+        "means": "Turns slowly by itself"
+      },
+      {
+        "word": "Light(sun)",
+        "means": "One bright light from above. soft lights every side"
+      },
+      {
+        "word": "Camera(orbit)",
+        "means": "Drag to turn, pinch to zoom. still stays where it is"
+      }
+    ],
+    "path": "/docs-3d",
+    "prevPath": "/docs-your-own-parts",
+    "nextPath": "/docs-run-code"
+  },
+  {
+    "name": "Run code in a page",
+    "group": "Parts",
+    "sum": "This is how the lessons here work: a box to type Glide in, and a phone that runs it. Use it to teach, or to show what you made.",
+    "lines": [
+      "myApp is \"\"",
+      "ranApp is \"\"",
+      "",
+      "Screen(Home)",
+      "  Input(myApp, hint: \"Type here…\") {code}",
+      "  Button(\"Run\") → ranApp is myApp",
+      "  Card {phone}",
+      "    Run(ranApp)"
+    ],
+    "prev": "3D: Model and Scene",
+    "next": "Style words",
+    "words": [
+      {
+        "word": "Input(…) {code}",
+        "means": "Colors the code, turns -> into → and marks a mistake in red"
+      },
+      {
+        "word": "Run(ranApp)",
+        "means": "Runs the code, or says what is wrong with it"
+      },
+      {
+        "word": "worked: goodApp",
+        "means": "Keeps the last code that worked in goodApp"
+      }
+    ],
+    "path": "/docs-run-code",
+    "prevPath": "/docs-3d",
     "nextPath": "/docs-style-words"
   },
   {
     "name": "Style words",
     "group": "Looks",
-    "sum": "Words in { } say how a part looks: sizes, colors, bold, ghost, drop, row, clear and more.",
+    "sum": "Words in { } say how a part looks. This is all of them, and you can put several together with commas.",
     "lines": [
       "Title(\"Hi\") {huge, teal}",
       "Card {row, clear}",
       "Button(\"Get\") {small, ghost, drop}"
     ],
-    "prev": "Sheet",
-    "next": "Board",
+    "prev": "Run code in a page",
+    "next": "Movement",
     "words": [
       {
         "word": "{drop}",
@@ -709,10 +1140,177 @@
       {
         "word": "{animate: pop}",
         "means": "Appears with motion: fade, slide-up or pop"
+      },
+      {
+        "word": "{small, normal, large, huge, giant}",
+        "means": "Sizes, from the smallest up. A number works too: {24}"
+      },
+      {
+        "word": "{teal, amber, red, blue, purple, coral, green, pink, gray, white, black}",
+        "means": "Colors. A code works too: {#00C9A7}"
+      },
+      {
+        "word": "{bold}",
+        "means": "Thicker words"
+      },
+      {
+        "word": "{ghost}",
+        "means": "A Button that is only an outline"
+      },
+      {
+        "word": "{row}",
+        "means": "A Card's parts sit side by side"
+      },
+      {
+        "word": "{columns}",
+        "means": "A Card's parts sit in two columns on a wide window"
+      },
+      {
+        "word": "{side}",
+        "means": "A Card's first part is a menu beside the rest"
+      },
+      {
+        "word": "{clear}",
+        "means": "A Card with no box around it"
+      },
+      {
+        "word": "{round}",
+        "means": "A round picture"
+      },
+      {
+        "word": "{icon}",
+        "means": "A picture shaped like an app's logo"
+      },
+      {
+        "word": "{whole}",
+        "means": "Shows all of a picture, with nothing cut off"
+      },
+      {
+        "word": "{tiles}",
+        "means": "A Choice or a List as a grid of tiles"
+      },
+      {
+        "word": "{outline}",
+        "means": "A Title drawn as outlines"
+      },
+      {
+        "word": "{receipt}",
+        "means": "A Card like a paper receipt, with a line under each row"
+      },
+      {
+        "word": "{story}",
+        "means": "A tall glowing Card"
+      },
+      {
+        "word": "{backdrop}",
+        "means": "On an Image in a {story} Card: fills it like a poster"
+      },
+      {
+        "word": "{orb}",
+        "means": "A soft glow in a Card's corner"
+      },
+      {
+        "word": "{live}",
+        "means": "A small glowing dot before a Text"
+      },
+      {
+        "word": "{copy}",
+        "means": "A copy button on a Card or a Title"
+      },
+      {
+        "word": "{phone}",
+        "means": "A Card that looks like a phone"
+      },
+      {
+        "word": "{code}",
+        "means": "A Card of code, or an Input to type code in"
+      },
+      {
+        "word": "{private}",
+        "means": "An Input that shows dots"
+      },
+      {
+        "word": "{number}",
+        "means": "An Input for numbers only"
+      },
+      {
+        "word": "{tall}",
+        "means": "An Input with room for many lines"
+      },
+      {
+        "word": "{ring}",
+        "means": "A round Meter"
+      },
+      {
+        "word": "{popup}",
+        "means": "A Sheet in the middle of the screen"
+      },
+      {
+        "word": "{stay}",
+        "means": "A Button that leaves its Sheet open"
+      },
+      {
+        "word": "{initials}",
+        "means": "A Badge with a name's first letters"
+      },
+      {
+        "word": "{sign}",
+        "means": "A Badge like a cardboard sign"
       }
     ],
     "path": "/docs-style-words",
-    "prevPath": "/docs-sheet",
+    "prevPath": "/docs-run-code",
+    "nextPath": "/docs-movement"
+  },
+  {
+    "name": "Movement",
+    "group": "Looks",
+    "sum": "Parts can move when they appear, when a mouse is on them and when they are tapped. A little goes a long way. Phones set to less motion stay still.",
+    "lines": [
+      "Screen(Home)",
+      "  Title(\"Welcome\") {huge, animate: slide-up}",
+      "  Card {teal, hover: lift, tap: press} → Toast(\"Hello\")",
+      "    Title(\"Tap me\")",
+      "  Card {flip}",
+      "    Card",
+      "      Title(\"Front\")",
+      "    Card",
+      "      Title(\"Back\")"
+    ],
+    "prev": "Style words",
+    "next": "Board",
+    "words": [
+      {
+        "word": "animate:",
+        "means": "How it appears: fade, slide-up or pop"
+      },
+      {
+        "word": "on: scroll",
+        "means": "Waits to move until it scrolls into view"
+      },
+      {
+        "word": "hover:",
+        "means": "With a mouse on it: lift, glow or none"
+      },
+      {
+        "word": "tap:",
+        "means": "When pressed: press or none"
+      },
+      {
+        "word": "{tilt}",
+        "means": "Leans toward your finger, in 3D"
+      },
+      {
+        "word": "{flip}",
+        "means": "Tap to turn it over: the first Card is the front, the second the back"
+      },
+      {
+        "word": "{depth}",
+        "means": "Floats, and drifts as you scroll"
+      }
+    ],
+    "path": "/docs-movement",
+    "prevPath": "/docs-style-words",
     "nextPath": "/docs-board"
   },
   {
@@ -734,11 +1332,11 @@
       "    Card {amber} → picked is \"yellow\"",
       "      Title(\"Yellow\")"
     ],
-    "prev": "Style words",
+    "prev": "Movement",
     "next": "Things that move",
     "words": [],
     "path": "/docs-board",
-    "prevPath": "/docs-style-words",
+    "prevPath": "/docs-movement",
     "nextPath": "/docs-things-that-move"
   },
   {
@@ -880,6 +1478,30 @@
       {
         "word": "No internet?",
         "means": "Lists everyone can read still show. What someone reads while signed in waits for the internet"
+      },
+      {
+        "word": "sort:",
+        "means": "The column to order by, smallest first"
+      },
+      {
+        "word": "newest, highest",
+        "means": "Turns the order around"
+      },
+      {
+        "word": "first: 3",
+        "means": "Only the first three"
+      },
+      {
+        "word": "where: done",
+        "means": "Only rows where the done column is yes"
+      },
+      {
+        "word": "one",
+        "means": "Just the first row, on its own"
+      },
+      {
+        "word": "by: id",
+        "means": "Reaches a row by its name, like words.title"
       }
     ],
     "path": "/docs-data",
@@ -895,10 +1517,68 @@
       "Button(\"Save\") → Save(\"profiles\", name: myName) catch: Toast(\"Could not save\")"
     ],
     "prev": "Data()",
-    "next": "Choose a backend",
-    "words": [],
+    "next": "Ask",
+    "words": [
+      {
+        "word": "Add(\"table\", …)",
+        "means": "Puts in a new row"
+      },
+      {
+        "word": "Save(\"table\", …)",
+        "means": "Adds your row, or changes it if you have one"
+      },
+      {
+        "word": "Change(\"table\", note.id, …)",
+        "means": "Changes the row with that id"
+      },
+      {
+        "word": "Delete(\"table\", note.id)",
+        "means": "Takes out the row with that id"
+      },
+      {
+        "word": "then:",
+        "means": "What to do once it worked"
+      },
+      {
+        "word": "catch:",
+        "means": "What to do if it failed"
+      }
+    ],
     "path": "/docs-saving",
     "prevPath": "/docs-data",
+    "nextPath": "/docs-ask"
+  },
+  {
+    "name": "Ask",
+    "group": "Data",
+    "sum": "Ask sends a question to a function on your backend and waits for the answer. Use it for work the phone should not do itself, like anything that needs a secret key.",
+    "lines": [
+      "link is \"\"",
+      "site is empty",
+      "",
+      "Screen(Home)",
+      "  Input(link, hint: \"Your app's address\")",
+      "  Button(\"Look it up\") → site is Ask(\"read-app\", link: link) catch: Toast(\"Try again\")",
+      "  Text(site.name | \"Nothing yet\")"
+    ],
+    "prev": "Saving",
+    "next": "Choose a backend",
+    "words": [
+      {
+        "word": "\"read-app\"",
+        "means": "The name of your function"
+      },
+      {
+        "word": "link: link",
+        "means": "What you send with the question"
+      },
+      {
+        "word": "site is …",
+        "means": "Keeps the answer in site"
+      }
+    ],
+    "path": "/docs-ask",
+    "prevPath": "/docs-saving",
     "nextPath": "/docs-choose-backend"
   },
   {
@@ -916,7 +1596,7 @@
       "-- 3. A server of your own",
       "server: \"https://api.example.com\""
     ],
-    "prev": "Saving",
+    "prev": "Ask",
     "next": "Connect Supabase",
     "words": [
       {
@@ -937,7 +1617,7 @@
       }
     ],
     "path": "/docs-choose-backend",
-    "prevPath": "/docs-saving",
+    "prevPath": "/docs-ask",
     "nextPath": "/docs-supabase"
   },
   {
@@ -1322,10 +2002,93 @@
       "  Button(\"‹\") → back"
     ],
     "prev": "Nav",
-    "next": "Toast and Notify",
+    "next": "What → can do",
     "words": [],
     "path": "/docs-open-screen",
     "prevPath": "/docs-nav",
+    "nextPath": "/docs-actions"
+  },
+  {
+    "name": "What → can do",
+    "group": "Actions and publishing",
+    "sum": "Everything that can come after an arrow, in one place. One tap can do several things: join them with then:.",
+    "lines": [
+      "count is 0",
+      "",
+      "Screen(Home)",
+      "  Title(count) {huge}",
+      "  Button(\"Add one\") → count is count + 1",
+      "  Button(\"Clear\") → count is 0 then: Toast(\"Cleared\")",
+      "  Button(\"More\") → Sheet",
+      "    Title(\"More\")",
+      "    Button(\"About\") → /about",
+      "",
+      "Screen(About)",
+      "  Title(\"About\") {huge}",
+      "  Button(\"Back\") → back"
+    ],
+    "prev": "Screens and [ ]",
+    "next": "Toast and Notify",
+    "words": [
+      {
+        "word": "→ /about",
+        "means": "Goes to a screen"
+      },
+      {
+        "word": "→ back",
+        "means": "Goes back to the screen before"
+      },
+      {
+        "word": "→ count is 0",
+        "means": "Changes a value"
+      },
+      {
+        "word": "→ Toast(\"…\")",
+        "means": "Shows a short message"
+      },
+      {
+        "word": "→ Notify(\"…\", \"…\")",
+        "means": "Sends a notification to the phone"
+      },
+      {
+        "word": "→ Sheet",
+        "means": "Slides up a drawer with the lines under it"
+      },
+      {
+        "word": "→ Add, Save, Change, Delete",
+        "means": "Changes a list or a table"
+      },
+      {
+        "word": "→ Ask(\"…\")",
+        "means": "Asks a function on your backend"
+      },
+      {
+        "word": "→ sendCode, signIn, signOut",
+        "means": "Signs people in and out"
+      },
+      {
+        "word": "→ install, open, remove, guide",
+        "means": "For a store of apps: adds, opens or removes one, or shows its steps"
+      },
+      {
+        "word": "then:",
+        "means": "Does this next, if the one before it worked"
+      },
+      {
+        "word": "catch:",
+        "means": "Does this if the one before it failed"
+      },
+      {
+        "word": "installed",
+        "means": "The apps → install has added, kept for you"
+      },
+      {
+        "word": "unfinished",
+        "means": "The added apps that are not on the home screen yet"
+      }
+    ],
+    "path": "/docs-actions",
+    "prevPath": "/docs-open-screen",
     "nextPath": "/docs-notify"
   },
   {
@@ -1336,11 +2099,47 @@
       "Button(\"Save\") → Toast(\"Saved\")",
       "Button(\"Remind me\") → Notify(\"Water\", \"Time for a glass\", in: \"30 minutes\")"
     ],
-    "prev": "Screens and [ ]",
-    "next": "Put it in Drop",
+    "prev": "What → can do",
+    "next": "When something is wrong",
     "words": [],
     "path": "/docs-notify",
-    "prevPath": "/docs-open-screen",
+    "prevPath": "/docs-actions",
+    "nextPath": "/docs-mistakes"
+  },
+  {
+    "name": "When something is wrong",
+    "group": "Actions and publishing",
+    "sum": "Glide tells you the line and what to change, in plain English. Red mistakes stop the app until they are fixed. Amber notes are advice, and the app still runs.",
+    "lines": [
+      "Line 4: I don't know \"Buton\". Did you mean Button?",
+      "Line 9: Sizes don't use px. Write {24} or {large}."
+    ],
+    "prev": "Toast and Notify",
+    "next": "Put it in Drop",
+    "words": [
+      {
+        "word": "Line 4",
+        "means": "Where to look, counting from the top of the file"
+      },
+      {
+        "word": "Did you mean …?",
+        "means": "Glide's best guess. It is often just a letter"
+      },
+      {
+        "word": "Capital letters",
+        "means": "Parts start with one: Title, not title"
+      },
+      {
+        "word": "Set it up first",
+        "means": "A value needs its first line, like count is 0, before you use it"
+      },
+      {
+        "word": "fallback: Oops",
+        "means": "On a Screen: the screen to show if this one fails"
+      }
+    ],
+    "path": "/docs-mistakes",
+    "prevPath": "/docs-notify",
     "nextPath": "/docs-put-it-in-drop"
   },
   {
@@ -1350,10 +2149,10 @@
     "lines": [
       "npm run build"
     ],
-    "prev": "Toast and Notify",
+    "prev": "When something is wrong",
     "next": "",
     "words": [],
     "path": "/docs-put-it-in-drop",
-    "prevPath": "/docs-notify"
+    "prevPath": "/docs-mistakes"
   }
 ]
