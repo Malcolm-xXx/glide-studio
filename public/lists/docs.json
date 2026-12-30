@@ -1502,7 +1502,7 @@
     ],
     "path": "/docs-your-own-parts",
     "prevPath": "/docs-sheet",
-    "nextPath": "/docs-3d",
+    "nextPath": "/docs3d",
     "runs": true
   },
   {
@@ -1538,7 +1538,7 @@
         "means": "Drag to turn, pinch to zoom. still stays where it is"
       }
     ],
-    "path": "/docs-3d",
+    "path": "/docs3d",
     "prevPath": "/docs-your-own-parts",
     "nextPath": "/docs-run-code",
     "later": "You don't need this for your first apps. Come back when you want more."
@@ -1574,7 +1574,7 @@
       }
     ],
     "path": "/docs-run-code",
-    "prevPath": "/docs-3d",
+    "prevPath": "/docs3d",
     "nextPath": "/docs-style-words",
     "later": "You don't need this for your first apps. Come back when you want more.",
     "runs": true
