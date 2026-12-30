@@ -2341,7 +2341,7 @@
     "then": [
       {
         "title": "While you try it",
-        "says": "Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in."
+        "says": "Supabase only emails people on your own Supabase team, about two emails an hour, with a link and no code. Opening the link signs you in. If you didn't ask for it on that device, Glide checks with you first."
       },
       {
         "title": "Before other people use it",

@@ -5,8 +5,8 @@
   "license": "SEE LICENSE IN README.md",
   "scripts": {
     "dev": "node ../Glide/packages/cli/bin/glide.mjs run",
-    "build": "node ../Glide/packages/cli/bin/glide.mjs build",
+    "build": "node ../Glide/packages/cli/bin/glide.mjs build && node headers.mjs",
     "preview": "node ../Glide/packages/cli/bin/glide.mjs preview",
-    "deploy": "npm run build && npx wrangler@4 pages deploy dist --project-name glide-studio --branch main"
+    "deploy": "npm run build && npx wrangler@4.177.0 pages deploy dist --project-name glide-studio --branch main"
   }
 }
